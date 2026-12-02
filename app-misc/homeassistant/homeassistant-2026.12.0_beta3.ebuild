@@ -25,7 +25,7 @@ RDEPEND="${PYTHON_DEPS} acct-group/${PN} acct-user/${PN}
 	dev-libs/xerces-c"
 REQUIRED_USE="bluetooth? ( ruuvi-gateway shelly )
 	homekit-controller? ( bluetooth )"
-# Home Assistant Core dependencies from /var/tmp/portage/app-misc/homeassistant-2026.12.0_beta2/work/package_constraints.txt
+# Home Assistant Core dependencies from /var/tmp/portage/app-misc/homeassistant-2026.12.0_beta3/work/package_constraints.txt
 RDEPEND="${RDEPEND}
 
 	~dev-python/aiodhcpwatcher-1.2.7
@@ -46,7 +46,7 @@ RDEPEND="${RDEPEND}
 	~dev-python/atomicwrites-1.4.1
 	~dev-python/attrs-26.1.0
 	~dev-python/audioop-lts-0.2.2
-	~dev-python/av-19.0.0
+	~dev-python/av-19.0.2
 	~dev-python/awesomeversion-25.8.0
 	~dev-python/bcrypt-5.0.0
 	~dev-python/bleak-retry-connector-4.7.1
@@ -59,13 +59,13 @@ RDEPEND="${RDEPEND}
 	~dev-python/ciso8601-2.4.1
 	~dev-python/cronsim-2.8
 	~dev-python/cryptography-50.0.2
-	~dev-python/dbus-fast-5.0.22
+	~dev-python/dbus-fast-5.2.0
 	~dev-python/file-read-backwards-2.0.0
 	~dev-python/fnv-hash-fast-2.0.3
 	~dev-python/gazetteer-matcher-1.1.0
 	~dev-python/go2rtc-client-0.4.0
 	~dev-python/ha-ffmpeg-3.2.2
-	~dev-python/habluetooth-7.1.2
+	~dev-python/habluetooth-7.2.1
 	~dev-python/hass-nabucasa-2.9.0
 	~dev-python/hassil-3.13.0
 	~dev-python/home-assistant-bluetooth-2.0.0
@@ -224,7 +224,7 @@ RDEPEND="${RDEPEND}
 	anova? (     ~dev-python/anova-wifi-1.0.1 )
 	anthemav? (     ~dev-python/anthemav-1.4.2 )
 	anthropic? (     ~dev-python/anthropic-2.3.0 )
-	any-list? (     ~dev-python/aioanylist-1.0.2 )
+	any-list? (     ~dev-python/aioanylist-1.0.3 )
 	aosmith? (     ~dev-python/py-aosmith-1.0.18 )
 	apache-kafka? (     ~dev-python/aiokafka-0.10.0 )
 	apcupsd? (     ~dev-python/aioapcaccess-1.0.0 )
@@ -284,7 +284,7 @@ RDEPEND="${RDEPEND}
 	blue-current? (     ~dev-python/bluecurrent-api-1.3.3 )
 	bluemaestro? (     ~dev-python/bluemaestro-ble-0.4.1 )
 	bluesound? (     ~dev-python/pyblu-2.2.0 )
-	bluetooth? (     ~dev-python/bleak-retry-connector-4.7.1     ~dev-python/bleak-3.0.2     ~dev-python/bluetooth-adapters-2.4.0     ~dev-python/bluetooth-auto-recovery-1.6.4     ~dev-python/bluetooth-data-tools-1.29.24     ~dev-python/dbus-fast-5.0.22     ~dev-python/habluetooth-7.1.2 )
+	bluetooth? (     ~dev-python/bleak-retry-connector-4.7.1     ~dev-python/bleak-3.0.2     ~dev-python/bluetooth-adapters-2.4.0     ~dev-python/bluetooth-auto-recovery-1.6.4     ~dev-python/bluetooth-data-tools-1.29.24     ~dev-python/dbus-fast-5.2.0     ~dev-python/habluetooth-7.2.1 )
 	bluetti-modbus? (     ~dev-python/bluetti-modbus-0.76.0 )
 	bond? (     ~dev-python/bond-async-0.2.1 )
 	bosch-alarm? (     ~dev-python/bosch-alarm-mode2-0.4.11 )
@@ -352,7 +352,7 @@ RDEPEND="${RDEPEND}
 	deluge? (     ~dev-python/deluge-client-1.10.2 )
 	denonavr? (     ~dev-python/denonavr-1.3.3 )
 	denon-rs232? (     ~dev-python/denon-rs232-4.3.1 )
-	devialet? (     ~dev-python/devialet-1.5.9 )
+	devialet? (     ~dev-python/devialet-1.6.0 )
 	devolo-home-control? (     ~dev-python/devolo-home-control-api-0.19.1 )
 	devolo-home-network? (     ~dev-python/devolo-plc-api-1.6.0 )
 	dexcom? (     ~dev-python/pydexcom-0.5.1 )
@@ -398,7 +398,7 @@ RDEPEND="${RDEPEND}
 	egauge? (     ~dev-python/egauge-async-0.6.0 )
 	eheimdigital? (     ~dev-python/eheimdigital-1.7.1 )
 	ekeybionyx? (     ~dev-python/ekey-bionyxpy-1.0.1 )
-	electrasmart? (     ~dev-python/pyelectra-1.2.14 )
+	electrasmart? (     ~dev-python/pyelectra-1.2.15 )
 	electric-kiwi? (     ~dev-python/electrickiwi-api-0.9.14 )
 	elevenlabs? (     ~dev-python/elevenlabs-2.51.0     ~dev-python/sentence-stream-1.3.0 )
 	elgato? (     ~dev-python/elgato-6.1.1 )
@@ -422,7 +422,7 @@ RDEPEND="${RDEPEND}
 	enphase-envoy? (     ~dev-python/pyenphase-6.1.0 )
 	entur-public-transport? (     ~dev-python/enturclient-0.2.4 )
 	envertech-evt800? (     ~dev-python/pyenvertechevt800-0.2.4 )
-	environment-canada? (     ~dev-python/env-canada-0.20.7 )
+	environment-canada? (     ~dev-python/env-canada-0.20.8 )
 	envisalink? (     ~dev-python/pyenvisalink-4.9 )
 	ephember? (     ~dev-python/pyephember2-0.4.15 )
 	epic-games-store? (     ~dev-python/epicstore-api-0.1.9 )
@@ -496,7 +496,7 @@ RDEPEND="${RDEPEND}
 	gatus? (     ~dev-python/gatus-api-1.2.0 )
 	gc100? (     ~dev-python/python-gc100-1.0.3_alpha0 )
 	gdacs? (     ~dev-python/aio-georss-gdacs-0.10 )
-	generic? (     ~dev-python/pillow-13.0.0     ~dev-python/av-19.0.0 )
+	generic? (     ~dev-python/pillow-13.0.0     ~dev-python/av-19.0.2 )
 	geniushub? (     ~dev-python/geniushub-client-0.7.4 )
 	gentex-homelink? (     ~dev-python/homelink-integration-api-0.1.0 )
 	geocaching? (     ~dev-python/geocachingapi-0.3.0 )
@@ -509,7 +509,7 @@ RDEPEND="${RDEPEND}
 	gios? (     ~dev-python/gios-7.1.1 )
 	github? (     ~dev-python/aiogithubapi-26.0.0 )
 	gitlab-ci? (     ~dev-vcs/python-gitlab-1.6.0 )
-	glances? (     ~dev-python/glances-api-0.10.0 )
+	glances? (     ~dev-python/glances-api-0.11.0 )
 	go2rtc? (     ~dev-python/go2rtc-client-0.4.0 )
 	goalzero? (     ~dev-python/goalzero-0.2.2 )
 	gogogate2? (     ~dev-python/ismartgate-5.0.2 )
@@ -617,7 +617,7 @@ RDEPEND="${RDEPEND}
 	imeon-inverter? (     ~dev-python/imeon-inverter-api-0.4.0 )
 	imgw-pib? (     ~dev-python/imgw-pib-2.5.3 )
 	immich? (     ~dev-python/aioimmich-0.18.0 )
-	imou? (     ~dev-python/pyimouapi-1.4.4 )
+	imou? (     ~dev-python/pyimouapi-1.4.5 )
 	improv-ble? (     ~dev-python/py-improv-ble-client-2.0.1 )
 	incomfort? (     ~dev-python/incomfort-client-0.7.1 )
 	indevolt? (     ~dev-python/indevolt-api-1.9.0 )
@@ -635,10 +635,10 @@ RDEPEND="${RDEPEND}
 	iotty? (     ~dev-python/iottycloud-0.3.0 )
 	iperf3? (     ~dev-python/iperf3-0.1.11 )
 	ipma? (     ~dev-python/pyipma-3.0.10 )
-	ipp? (     ~dev-python/aioipp-0.21.1 )
+	ipp? (     ~dev-python/aioipp-0.21.2 )
 	iqvia? (     >=dev-python/numpy-2.3.2     ~dev-python/pyiqvia-2022.4.0 )
 	irish-rail-transport? (     ~dev-python/pyirishrail-0.0.2 )
-	irm-kmi? (     ~dev-python/irm-kmi-api-1.1.2 )
+	irm-kmi? (     ~dev-python/irm-kmi-api-1.2.0 )
 	iron-os? (     ~dev-python/pynecil-4.2.1 )
 	isal? (     ~dev-python/isal-1.9.1 )
 	iseo-argo-ble? (     ~dev-python/iseo-argo-ble-0.9.10 )
@@ -650,7 +650,7 @@ RDEPEND="${RDEPEND}
 	isy994? (     ~dev-python/pyisy-3.8.0 )
 	itach? (     ~dev-python/pyitachip2ir2-0.0.8 )
 	ituran? (     ~dev-python/pyituran-0.1.6 )
-	izone? (     ~dev-python/python-izone-2.1.0 )
+	izone? (     ~dev-python/python-izone-2.1.2 )
 	jellyfin? (     ~dev-python/jellyfin-apiclient-python-1.21.0 )
 	jewish-calendar? (     ~dev-python/hdate-1.2.2[astral] )
 	joaoapps-join? (     ~dev-python/python-join-api-0.1.1 )
@@ -672,7 +672,7 @@ RDEPEND="${RDEPEND}
 	kiwi? (     ~dev-python/kiwiki-client-0.1.2 )
 	kmtronic? (     ~dev-python/pykmtronic-0.3.0 )
 	knocki? (     ~dev-python/knocki-0.4.2 )
-	knx? (     ~dev-python/knx-frontend-2026.11.25.154408     ~dev-python/knx-telegram-store-0.16.0[sqlite,postgres]     ~dev-python/xknx-4.1.1     ~dev-python/xknxproject-3.11.1 )
+	knx? (     ~dev-python/knx-frontend-2026.11.29.210756     ~dev-python/knx-telegram-store-0.16.0[sqlite,postgres]     ~dev-python/xknx-4.1.1     ~dev-python/xknxproject-3.12.0 )
 	kodi? (     ~dev-python/pykodi-0.4.0 )
 	kostal-plenticore? (     ~dev-python/pykoplenti-1.5.1 )
 	kraken? (     ~dev-python/krakenex-2.2.2     ~dev-python/pykrakenapi-0.1.9 )
@@ -697,7 +697,7 @@ RDEPEND="${RDEPEND}
 	lg-thinq? (     ~dev-python/thinqconnect-1.0.14 )
 	lg-tv-rs232? (     ~dev-python/lg-rs232-tv-1.3.2 )
 	libre-hardware-monitor? (     ~dev-python/librehardwaremonitor-api-1.12.0 )
-	librenms? (     ~dev-python/aiolibrenms-0.0.4 )
+	librenms? (     ~dev-python/aiolibrenms-0.0.5 )
 	libresync? (     ~dev-python/aiolibresync-0.5.3 )
 	lichess? (     ~dev-python/aiolichess-1.3.0 )
 	lidarr? (     ~dev-python/aiopyarr-23.4.0 )
@@ -761,7 +761,7 @@ RDEPEND="${RDEPEND}
 	mfi? (     ~dev-python/mficlient-0.5.0 )
 	microbees? (     ~dev-python/microbeespy-0.3.5 )
 	microsoft? (     ~dev-python/pycsspeechtts-1.0.8 )
-	midea? (     ~dev-python/midea-local-15.2.1 )
+	midea? (     ~dev-python/midea-local-15.3.0 )
 	miele? (     ~dev-python/pymiele-0.6.3 )
 	mijn-farmad-apotheek? (     ~dev-python/aiofarmad-0.6.7 )
 	mikrotik? (     ~dev-python/librouteros-4.2.2 )
@@ -796,7 +796,7 @@ RDEPEND="${RDEPEND}
 	mysensors? (     ~dev-python/pymysensors-0.26.0 )
 	mystrom? (     ~dev-python/python-mystrom-2.5.0 )
 	mythicbeastsdns? (     ~dev-python/mbddns-0.1.2 )
-	myuplink? (     ~dev-python/myuplink-0.7.0 )
+	myuplink? (     ~dev-python/myuplink-0.8.0 )
 	nad? (     ~dev-python/nad-receiver-0.4.0 )
 	nam? (     ~dev-python/nettigo-air-monitor-5.1.0 )
 	nanoleaf? (     ~dev-python/aionanoleaf2-1.2.1 )
@@ -871,7 +871,7 @@ RDEPEND="${RDEPEND}
 	openevse? (     ~dev-python/python-openevse-http-1.8.0 )
 	openexchangerates? (     ~dev-python/aioopenexchangerates-0.6.8 )
 	opengarage? (     ~dev-python/open-garage-0.3.1 )
-	openhome? (     ~dev-python/openhomedevice-2.5 )
+	openhome? (     ~dev-python/openhomedevice-2.8 )
 	open-meteo? (     ~dev-python/open-meteo-1.0.1 )
 	openrgb? (     ~dev-python/openrgb-python-0.3.8 )
 	open-router? (     ~dev-python/openai-3.26.0     ~dev-python/python-open-router-0.5.0 )
@@ -1046,7 +1046,7 @@ RDEPEND="${RDEPEND}
 	sfr-box? (     ~dev-python/sfrbox-api-0.2.1 )
 	sftp-storage? (     ~dev-python/asyncssh-2.24.1 )
 	sharkiq? (     ~dev-python/sharkiq-1.5.0 )
-	shelly? (     ~dev-python/aioshelly-14.6.0 )
+	shelly? (     ~dev-python/aioshelly-14.6.1 )
 	shodan? (     ~net-analyzer/shodan-1.28.0 )
 	sia? (     ~dev-python/pysiaalarm-3.2.2 )
 	sighthound? (     ~dev-python/pillow-13.0.0     ~dev-python/simplehound-0.3 )
@@ -1116,7 +1116,7 @@ RDEPEND="${RDEPEND}
 	stiebel-eltron? (     ~dev-python/pystiebeleltron-0.11.0 )
 	stookwijzer? (     ~dev-python/stookwijzer-1.7.1 )
 	streamlabswater? (     ~dev-python/streamlabswater-1.0.1 )
-	stream? (     ~dev-python/pyturbojpeg-1.8.3     ~dev-python/av-19.0.0     >=dev-python/numpy-2.3.2 )
+	stream? (     ~dev-python/pyturbojpeg-1.8.3     ~dev-python/av-19.0.2     >=dev-python/numpy-2.3.2 )
 	subaru? (     ~dev-python/subarulink-0.7.21 )
 	suez-water? (     ~dev-python/pysuezv2-2.0.8 )
 	sunricher-dali? (     ~dev-python/pysrdaligateway-0.21.0 )
@@ -1133,7 +1133,7 @@ RDEPEND="${RDEPEND}
 	switchmate? (     ~dev-python/pyswitchmate-0.5.1 )
 	syncthing? (     ~dev-python/aiosyncthing-0.7.1 )
 	syncthru? (     ~dev-python/pysyncthru-0.8.0     ~dev-python/url-normalize-3.1.0 )
-	synology-dsm? (     ~dev-python/py-synologydsm-api-2.12.0 )
+	synology-dsm? (     ~dev-python/py-synologydsm-api-2.12.2 )
 	synology-srm? (     ~dev-python/synology-srm-0.2.0 )
 	system-bridge? (     ~dev-python/systembridgeconnector-5.29.0 )
 	systemmonitor? (     ~dev-python/psutil-home-assistant-0.0.1     ~dev-python/psutil-7.2.2 )
@@ -1183,7 +1183,7 @@ RDEPEND="${RDEPEND}
 	totalconnect? (     ~dev-python/total-connect-client-2026.9 )
 	touchline? (     ~dev-python/pytouchline-extended-1.3.1 )
 	touchline-sl? (     ~dev-python/pytouchlinesl-0.6.0 )
-	tplink? (     ~dev-python/python-kasa-0.12.0[speedups] )
+	tplink? (     ~dev-python/python-kasa-0.13.0[speedups] )
 	tplink-omada? (     ~dev-python/tplink-omada-client-1.5.14 )
 	traccar? (     ~dev-python/pytraccar-3.0.0 )
 	traccar-server? (     ~dev-python/pytraccar-3.0.0 )
@@ -1200,7 +1200,7 @@ RDEPEND="${RDEPEND}
 	triggercmd? (     ~dev-python/triggercmd-0.0.36 )
 	trmnl? (     ~dev-python/trmnl-0.2.0 )
 	tts? (     ~media-libs/mutagen-1.48.1 )
-	tuya? (     ~dev-python/tuya-device-handlers-2026.12.1     ~dev-python/tuya-device-sharing-sdk-0.2.15 )
+	tuya? (     ~dev-python/tuya-device-handlers-2026.12.2     ~dev-python/tuya-device-sharing-sdk-0.2.15 )
 	twentemilieu? (     ~dev-python/twentemilieu-3.0.0 )
 	twilio? (     ~dev-python/twilio-6.32.0 )
 	twinkly? (     ~dev-python/ttls-1.11.1 )
@@ -1267,7 +1267,7 @@ RDEPEND="${RDEPEND}
 	weatherkit? (     ~dev-python/apple-weatherkit-1.1.3 )
 	webdav? (     ~dev-python/aiowebdav2-1.0.3 )
 	webmin? (     ~dev-python/webmin-xmlrpc-0.0.2 )
-	webostv? (     ~dev-python/aiowebostv-1.1.1 )
+	webostv? (     ~dev-python/aiowebostv-2.0.0 )
 	weheat? (     ~dev-python/weheat-2026.9.3 )
 	wemo? (     ~dev-python/pywemo-1.4.0 )
 	whirlpool? (     ~dev-python/whirlpool-sixth-sense-2.2.0 )
@@ -1315,7 +1315,7 @@ RDEPEND="${RDEPEND}
 	zeroconf? (     ~dev-python/zeroconf-0.154.0 )
 	zerproc? (     ~dev-python/pyzerproc-0.4.8 )
 	zeversolar? (     ~dev-python/zeversolar-0.3.2 )
-	zha? (     ~dev-python/zha-quirks-2.5.0     ~dev-python/zha-2.5.0 )
+	zha? (     ~dev-python/zha-quirks-2.5.0     ~dev-python/zha-2.5.1 )
 	zhong-hong? (     ~dev-python/zhong-hong-hvac-1.0.21 )
 	ziggo-mediabox-xl? (     ~dev-python/ziggo-mediabox-xl-1.1.0 )
 	zimi? (     ~dev-python/zcc-helper-3.8 )

@@ -19,11 +19,18 @@ RESTRICT="!test? ( test )"
 
 DOCS="README.rst"
 
-RDEPEND="!net-misc/wakeonlan"
 BDEPEND="
 	test? (
 		dev-python/pytest[${PYTHON_USEDEP}]
 	)"
+
+src_prepare() {
+	# /usr/bin/wakeonlan belongs to net-misc/wakeonlan: install the CLI as
+	# pywakeonlan, as Debian does, so that both packages can be installed
+	sed -i 's/^wakeonlan = "wakeonlan:main"$/pywakeonlan = "wakeonlan:main"/' pyproject.toml || die
+	grep -q '^pywakeonlan = "wakeonlan:main"$' pyproject.toml || die "the wakeonlan script was not renamed"
+	distutils-r1_src_prepare
+}
 
 python_test() {
 	py.test -v -v || die

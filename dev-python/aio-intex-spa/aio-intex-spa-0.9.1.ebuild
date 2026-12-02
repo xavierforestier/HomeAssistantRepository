@@ -5,19 +5,19 @@ EAPI=8
 
 DISTUTILS_USE_PEP517=setuptools
 PYTHON_COMPAT=( python3_{12..14} )
-
 inherit distutils-r1 pypi
 
-DESCRIPTION="Retrieve data from the Belgian IRM KMI in Python"
-HOMEPAGE="https://github.com/jdejaegh/irm-kmi-api https://pypi.org/project/irm-kmi-api/"
+DESCRIPTION="Python client for Intex Spa wifi interface"
+HOMEPAGE="https://github.com/mathieu-mp/aio-intex-spa https://pypi.org/project/aio-intex-spa/"
 
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
-
+PATCHES=( "${FILESDIR}/${PN}-tests.patch" )
 RDEPEND="
-	>=dev-python/aiohttp-3.11.0[${PYTHON_USEDEP}]
-	>=dev-python/svgwrite-1.4.3[${PYTHON_USEDEP}]
+	>=dev-python/pip-25.1.0[${PYTHON_USEDEP}]
+	>=dev-util/ruff-0.12.0
+	>=dev-python/pytest-8.4.0[${PYTHON_USEDEP}]
 "
 
 EPYTEST_PLUGINS=()

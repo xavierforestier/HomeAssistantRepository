@@ -14,7 +14,7 @@ for pkg in app-misc/homeassistant app-misc/zigbee2mqtt dev-embedded/esphome app-
   [ -n "$deleted" ] && find "${pkg}" -name '*.ebuild' -exec ebuild {} digest clean \;
 done
 
-for folder in app-crypt dev-python dev-vcs media-sound net-analyzer net-misc sci-geosciences sci-ml sys-apps; do
+for folder in app-crypt dev-python dev-vcs net-analyzer net-misc sci-geosciences sci-ml sys-apps; do
   pushd "${folder}" > /dev/null || exit
     for pkg in $( find '.' -type 'd' | cut -d/ -f2 | sort -u | grep -v '\..*' ); do
       deleted=""
@@ -34,10 +34,12 @@ for folder in app-crypt dev-python dev-vcs media-sound net-analyzer net-misc sci
       if ! grep -Irn "[~=]${folder}/${ver}" .. | cut -d: -f1 | grep -q '.ebuild$'; then
         # We don't have an exact match "~dev-python/home-assistant-frontend-20261125.1", nor an ">=dev-python/home-assistant-frontend-20261125.1"
         if ! grep -Irn "${folder}/${pkg}" .. | cut -d: -f1 | grep -q '.ebuild$'; then
-	  # we didn't find a match with no version "dev-python/home-assistant"
-	  echo -e "                                                                                          \r \e[0;32m*\e[0m ${folder}/${pkg} \e[1;31m🗑  DELETED 🗑\e[0m"
-          [ -z "$pretend" ] && rm -r "$pkg"
-          continue
+	  if ! grep -q "${folder}/${pkg}" /var/lib/portage/world; then
+            # we didn't find a match with no version "dev-python/home-assistant"
+	    echo -e "                                                                                          \r \e[0;32m*\e[0m ${folder}/${pkg} \e[1;31m🗑  DELETED 🗑\e[0m"
+            [ -z "$pretend" ] && rm -r "$pkg"
+            continue
+	  fi
         fi
       fi
       [ -n "$deleted" ] && ebuild "${pkg}/${ver}.ebuild" digest clean > /dev/null

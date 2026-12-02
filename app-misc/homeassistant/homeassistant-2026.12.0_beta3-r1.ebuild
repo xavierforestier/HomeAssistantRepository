@@ -1362,791 +1362,791 @@ src_prepare() {
 	# relax the manifests too, or the requirement check at startup rejects the installed numpy
 	grep -rlZ '"numpy==' "${WORKDIR}/${P/_beta/b}/homeassistant/components" --include=manifest.json |
 		xargs -0r sed -i 's/"numpy==/"numpy>=/' || die
-	use http || rm -r "${WORKDIR}/${P}/homeassistant/components/http/"
-	use somfy || rm -r "${WORKDIR}/${P}/homeassistant/components/somfy/"
-	use abode || rm -r "${WORKDIR}/${P}/homeassistant/components/abode/"
-	use abrp || rm -r "${WORKDIR}/${P}/homeassistant/components/abrp/"
-	use acaia || rm -r "${WORKDIR}/${P}/homeassistant/components/acaia/"
-	use accuweather || rm -r "${WORKDIR}/${P}/homeassistant/components/accuweather/"
-	use acmeda || rm -r "${WORKDIR}/${P}/homeassistant/components/acmeda/"
-	use adax || rm -r "${WORKDIR}/${P}/homeassistant/components/adax/"
-	use adguard || rm -r "${WORKDIR}/${P}/homeassistant/components/adguard/"
-	use ads || rm -r "${WORKDIR}/${P}/homeassistant/components/ads/"
-	use aemet || rm -r "${WORKDIR}/${P}/homeassistant/components/aemet/"
-	use aerosmart || rm -r "${WORKDIR}/${P}/homeassistant/components/aerosmart/"
-	use aftership || rm -r "${WORKDIR}/${P}/homeassistant/components/aftership/"
-	use aidot || rm -r "${WORKDIR}/${P}/homeassistant/components/aidot/"
-	use airgradient || rm -r "${WORKDIR}/${P}/homeassistant/components/airgradient/"
-	use airly || rm -r "${WORKDIR}/${P}/homeassistant/components/airly/"
-	use airnow || rm -r "${WORKDIR}/${P}/homeassistant/components/airnow/"
-	use airobot || rm -r "${WORKDIR}/${P}/homeassistant/components/airobot/"
-	use airos || rm -r "${WORKDIR}/${P}/homeassistant/components/airos/"
-	use airpatrol || rm -r "${WORKDIR}/${P}/homeassistant/components/airpatrol/"
-	use airq || rm -r "${WORKDIR}/${P}/homeassistant/components/airq/"
-	use airthings || rm -r "${WORKDIR}/${P}/homeassistant/components/airthings/"
-	use airtouch4 || rm -r "${WORKDIR}/${P}/homeassistant/components/airtouch4/"
-	use airtouch5 || rm -r "${WORKDIR}/${P}/homeassistant/components/airtouch5/"
-	use airvisual || rm -r "${WORKDIR}/${P}/homeassistant/components/airvisual/"
-	use airzone || rm -r "${WORKDIR}/${P}/homeassistant/components/airzone/"
-	use alarmdecoder || rm -r "${WORKDIR}/${P}/homeassistant/components/alarmdecoder/"
-	use altruist || rm -r "${WORKDIR}/${P}/homeassistant/components/altruist/"
-	use amberelectric || rm -r "${WORKDIR}/${P}/homeassistant/components/amberelectric/"
-	use amcrest || rm -r "${WORKDIR}/${P}/homeassistant/components/amcrest/"
-	use androidtv || rm -r "${WORKDIR}/${P}/homeassistant/components/androidtv/"
-	use anova || rm -r "${WORKDIR}/${P}/homeassistant/components/anova/"
-	use anthemav || rm -r "${WORKDIR}/${P}/homeassistant/components/anthemav/"
-	use anthropic || rm -r "${WORKDIR}/${P}/homeassistant/components/anthropic/"
-	use aosmith || rm -r "${WORKDIR}/${P}/homeassistant/components/aosmith/"
-	use apcupsd || rm -r "${WORKDIR}/${P}/homeassistant/components/apcupsd/"
-	use apprise || rm -r "${WORKDIR}/${P}/homeassistant/components/apprise/"
-	use aprilaire || rm -r "${WORKDIR}/${P}/homeassistant/components/aprilaire/"
-	use aprs || rm -r "${WORKDIR}/${P}/homeassistant/components/aprs/"
-	use apsystems || rm -r "${WORKDIR}/${P}/homeassistant/components/apsystems/"
-	use aquacell || rm -r "${WORKDIR}/${P}/homeassistant/components/aquacell/"
-	use aqualogic || rm -r "${WORKDIR}/${P}/homeassistant/components/aqualogic/"
-	use aquostv || rm -r "${WORKDIR}/${P}/homeassistant/components/aquostv/"
-	use aqvify || rm -r "${WORKDIR}/${P}/homeassistant/components/aqvify/"
-	use aranet || rm -r "${WORKDIR}/${P}/homeassistant/components/aranet/"
-	use aruba || rm -r "${WORKDIR}/${P}/homeassistant/components/aruba/"
-	use arve || rm -r "${WORKDIR}/${P}/homeassistant/components/arve/"
-	use arwn || rm -r "${WORKDIR}/${P}/homeassistant/components/arwn/"
-	use asuswrt || rm -r "${WORKDIR}/${P}/homeassistant/components/asuswrt/"
-	use atag || rm -r "${WORKDIR}/${P}/homeassistant/components/atag/"
-	use atome || rm -r "${WORKDIR}/${P}/homeassistant/components/atome/"
-	use august || rm -r "${WORKDIR}/${P}/homeassistant/components/august/"
-	use aurora || rm -r "${WORKDIR}/${P}/homeassistant/components/aurora/"
-	use autarco || rm -r "${WORKDIR}/${P}/homeassistant/components/autarco/"
-	use autoskope || rm -r "${WORKDIR}/${P}/homeassistant/components/autoskope/"
-	use avea || rm -r "${WORKDIR}/${P}/homeassistant/components/avea/"
-	use awair || rm -r "${WORKDIR}/${P}/homeassistant/components/awair/"
-	use aws || rm -r "${WORKDIR}/${P}/homeassistant/components/aws/"
-	use axis || rm -r "${WORKDIR}/${P}/homeassistant/components/axis/"
-	use backup || rm -r "${WORKDIR}/${P}/homeassistant/components/backup/"
-	use baf || rm -r "${WORKDIR}/${P}/homeassistant/components/baf/"
-	use baidu || rm -r "${WORKDIR}/${P}/homeassistant/components/baidu/"
-	use balboa || rm -r "${WORKDIR}/${P}/homeassistant/components/balboa/"
-	use bbox || rm -r "${WORKDIR}/${P}/homeassistant/components/bbox/"
-	use besen || rm -r "${WORKDIR}/${P}/homeassistant/components/besen/"
-	use bitcoin || rm -r "${WORKDIR}/${P}/homeassistant/components/bitcoin/"
-	use bitvis || rm -r "${WORKDIR}/${P}/homeassistant/components/bitvis/"
-	use bizkaibus || rm -r "${WORKDIR}/${P}/homeassistant/components/bizkaibus/"
-	use blackbird || rm -r "${WORKDIR}/${P}/homeassistant/components/blackbird/"
-	use blebox || rm -r "${WORKDIR}/${P}/homeassistant/components/blebox/"
-	use blink || rm -r "${WORKDIR}/${P}/homeassistant/components/blink/"
-	use blockchain || rm -r "${WORKDIR}/${P}/homeassistant/components/blockchain/"
-	use bluemaestro || rm -r "${WORKDIR}/${P}/homeassistant/components/bluemaestro/"
-	use bluesound || rm -r "${WORKDIR}/${P}/homeassistant/components/bluesound/"
-	use bluetooth || rm -r "${WORKDIR}/${P}/homeassistant/components/bluetooth/"
-	use bond || rm -r "${WORKDIR}/${P}/homeassistant/components/bond/"
-	use braviatv || rm -r "${WORKDIR}/${P}/homeassistant/components/braviatv/"
-	use bring || rm -r "${WORKDIR}/${P}/homeassistant/components/bring/"
-	use broadlink || rm -r "${WORKDIR}/${P}/homeassistant/components/broadlink/"
-	use brother || rm -r "${WORKDIR}/${P}/homeassistant/components/brother/"
-	use brottsplatskartan || rm -r "${WORKDIR}/${P}/homeassistant/components/brottsplatskartan/"
-	use brunt || rm -r "${WORKDIR}/${P}/homeassistant/components/brunt/"
-	use bsblan || rm -r "${WORKDIR}/${P}/homeassistant/components/bsblan/"
-	use bthome || rm -r "${WORKDIR}/${P}/homeassistant/components/bthome/"
-	use buienradar || rm -r "${WORKDIR}/${P}/homeassistant/components/buienradar/"
-	use caldav || rm -r "${WORKDIR}/${P}/homeassistant/components/caldav/"
-	use camera || rm -r "${WORKDIR}/${P}/homeassistant/components/camera/"
-	use canary || rm -r "${WORKDIR}/${P}/homeassistant/components/canary/"
-	use cast || rm -r "${WORKDIR}/${P}/homeassistant/components/cast/"
-	use ccm15 || rm -r "${WORKDIR}/${P}/homeassistant/components/ccm15/"
-	use centriconnect || rm -r "${WORKDIR}/${P}/homeassistant/components/centriconnect/"
-	use channels || rm -r "${WORKDIR}/${P}/homeassistant/components/channels/"
-	use chirpstack || rm -r "${WORKDIR}/${P}/homeassistant/components/chirpstack/"
-	use citybikes || rm -r "${WORKDIR}/${P}/homeassistant/components/citybikes/"
-	use cloudflare || rm -r "${WORKDIR}/${P}/homeassistant/components/cloudflare/"
-	use cloud || rm -r "${WORKDIR}/${P}/homeassistant/components/cloud/"
-	use cmus || rm -r "${WORKDIR}/${P}/homeassistant/components/cmus/"
-	use co2signal || rm -r "${WORKDIR}/${P}/homeassistant/components/co2signal/"
-	use coinbase || rm -r "${WORKDIR}/${P}/homeassistant/components/coinbase/"
-	use comelit || rm -r "${WORKDIR}/${P}/homeassistant/components/comelit/"
-	use comfoconnect || rm -r "${WORKDIR}/${P}/homeassistant/components/comfoconnect/"
-	use compensation || rm -r "${WORKDIR}/${P}/homeassistant/components/compensation/"
-	use compit || rm -r "${WORKDIR}/${P}/homeassistant/components/compit/"
-	use concord232 || rm -r "${WORKDIR}/${P}/homeassistant/components/concord232/"
-	use control4 || rm -r "${WORKDIR}/${P}/homeassistant/components/control4/"
-	use conversation || rm -r "${WORKDIR}/${P}/homeassistant/components/conversation/"
-	use cookidoo || rm -r "${WORKDIR}/${P}/homeassistant/components/cookidoo/"
-	use coolmaster || rm -r "${WORKDIR}/${P}/homeassistant/components/coolmaster/"
-	use cpuspeed || rm -r "${WORKDIR}/${P}/homeassistant/components/cpuspeed/"
-	use cync || rm -r "${WORKDIR}/${P}/homeassistant/components/cync/"
-	use daikin || rm -r "${WORKDIR}/${P}/homeassistant/components/daikin/"
-	use datadog || rm -r "${WORKDIR}/${P}/homeassistant/components/datadog/"
-	use deako || rm -r "${WORKDIR}/${P}/homeassistant/components/deako/"
-	use debugpy || rm -r "${WORKDIR}/${P}/homeassistant/components/debugpy/"
-	use deconz || rm -r "${WORKDIR}/${P}/homeassistant/components/deconz/"
-	use delijn || rm -r "${WORKDIR}/${P}/homeassistant/components/delijn/"
-	use deluge || rm -r "${WORKDIR}/${P}/homeassistant/components/deluge/"
-	use denonavr || rm -r "${WORKDIR}/${P}/homeassistant/components/denonavr/"
-	use devialet || rm -r "${WORKDIR}/${P}/homeassistant/components/devialet/"
-	use dexcom || rm -r "${WORKDIR}/${P}/homeassistant/components/dexcom/"
-	use dhcp || rm -r "${WORKDIR}/${P}/homeassistant/components/dhcp/"
-	use directv || rm -r "${WORKDIR}/${P}/homeassistant/components/directv/"
-	use discogs || rm -r "${WORKDIR}/${P}/homeassistant/components/discogs/"
-	use discord || rm -r "${WORKDIR}/${P}/homeassistant/components/discord/"
-	use discovergy || rm -r "${WORKDIR}/${P}/homeassistant/components/discovergy/"
-	use dlink || rm -r "${WORKDIR}/${P}/homeassistant/components/dlink/"
-	use dnsip || rm -r "${WORKDIR}/${P}/homeassistant/components/dnsip/"
-	use doods || rm -r "${WORKDIR}/${P}/homeassistant/components/doods/"
-	use doorbird || rm -r "${WORKDIR}/${P}/homeassistant/components/doorbird/"
-	use dropbox || rm -r "${WORKDIR}/${P}/homeassistant/components/dropbox/"
-	use droplet || rm -r "${WORKDIR}/${P}/homeassistant/components/droplet/"
-	use dsmr || rm -r "${WORKDIR}/${P}/homeassistant/components/dsmr/"
-	use duco || rm -r "${WORKDIR}/${P}/homeassistant/components/duco/"
-	use dunehd || rm -r "${WORKDIR}/${P}/homeassistant/components/dunehd/"
-	use duotecno || rm -r "${WORKDIR}/${P}/homeassistant/components/duotecno/"
-	use dynalite || rm -r "${WORKDIR}/${P}/homeassistant/components/dynalite/"
-	use eafm || rm -r "${WORKDIR}/${P}/homeassistant/components/eafm/"
-	use easyenergy || rm -r "${WORKDIR}/${P}/homeassistant/components/easyenergy/"
-	use ebox || rm -r "${WORKDIR}/${P}/homeassistant/components/ebox/"
-	use ebusd || rm -r "${WORKDIR}/${P}/homeassistant/components/ebusd/"
-	use ecobee || rm -r "${WORKDIR}/${P}/homeassistant/components/ecobee/"
-	use ecoforest || rm -r "${WORKDIR}/${P}/homeassistant/components/ecoforest/"
-	use econet || rm -r "${WORKDIR}/${P}/homeassistant/components/econet/"
-	use ecosmart || rm -r "${WORKDIR}/${P}/homeassistant/components/ecosmart/"
-	use ecovacs || rm -r "${WORKDIR}/${P}/homeassistant/components/ecovacs/"
-	use ecowitt || rm -r "${WORKDIR}/${P}/homeassistant/components/ecowitt/"
-	use edimax || rm -r "${WORKDIR}/${P}/homeassistant/components/edimax/"
-	use edl21 || rm -r "${WORKDIR}/${P}/homeassistant/components/edl21/"
-	use efergy || rm -r "${WORKDIR}/${P}/homeassistant/components/efergy/"
-	use egardia || rm -r "${WORKDIR}/${P}/homeassistant/components/egardia/"
-	use egauge || rm -r "${WORKDIR}/${P}/homeassistant/components/egauge/"
-	use eheimdigital || rm -r "${WORKDIR}/${P}/homeassistant/components/eheimdigital/"
-	use ekeybionyx || rm -r "${WORKDIR}/${P}/homeassistant/components/ekeybionyx/"
-	use electrasmart || rm -r "${WORKDIR}/${P}/homeassistant/components/electrasmart/"
-	use elevenlabs || rm -r "${WORKDIR}/${P}/homeassistant/components/elevenlabs/"
-	use elgato || rm -r "${WORKDIR}/${P}/homeassistant/components/elgato/"
-	use elkm1 || rm -r "${WORKDIR}/${P}/homeassistant/components/elkm1/"
-	use elmax || rm -r "${WORKDIR}/${P}/homeassistant/components/elmax/"
-	use elvia || rm -r "${WORKDIR}/${P}/homeassistant/components/elvia/"
-	use elv || rm -r "${WORKDIR}/${P}/homeassistant/components/elv/"
-	use emby || rm -r "${WORKDIR}/${P}/homeassistant/components/emby/"
-	use emoncms || rm -r "${WORKDIR}/${P}/homeassistant/components/emoncms/"
-	use emonitor || rm -r "${WORKDIR}/${P}/homeassistant/components/emonitor/"
-	use energieleser || rm -r "${WORKDIR}/${P}/homeassistant/components/energieleser/"
-	use energyid || rm -r "${WORKDIR}/${P}/homeassistant/components/energyid/"
-	use energyzero || rm -r "${WORKDIR}/${P}/homeassistant/components/energyzero/"
-	use enigma2 || rm -r "${WORKDIR}/${P}/homeassistant/components/enigma2/"
-	use enocean || rm -r "${WORKDIR}/${P}/homeassistant/components/enocean/"
-	use envisalink || rm -r "${WORKDIR}/${P}/homeassistant/components/envisalink/"
-	use ephember || rm -r "${WORKDIR}/${P}/homeassistant/components/ephember/"
-	use epion || rm -r "${WORKDIR}/${P}/homeassistant/components/epion/"
-	use epson || rm -r "${WORKDIR}/${P}/homeassistant/components/epson/"
-	use eq3btsmart || rm -r "${WORKDIR}/${P}/homeassistant/components/eq3btsmart/"
-	use escea || rm -r "${WORKDIR}/${P}/homeassistant/components/escea/"
-	use esphome || rm -r "${WORKDIR}/${P}/homeassistant/components/esphome/"
-	use essent || rm -r "${WORKDIR}/${P}/homeassistant/components/essent/"
-	use eufy || rm -r "${WORKDIR}/${P}/homeassistant/components/eufy/"
-	use everlights || rm -r "${WORKDIR}/${P}/homeassistant/components/everlights/"
-	use evohome || rm -r "${WORKDIR}/${P}/homeassistant/components/evohome/"
-	use ezviz || rm -r "${WORKDIR}/${P}/homeassistant/components/ezviz/"
-	use familyhub || rm -r "${WORKDIR}/${P}/homeassistant/components/familyhub/"
-	use fastdotcom || rm -r "${WORKDIR}/${P}/homeassistant/components/fastdotcom/"
-	use feedreader || rm -r "${WORKDIR}/${P}/homeassistant/components/feedreader/"
-	use ffmpeg || rm -r "${WORKDIR}/${P}/homeassistant/components/ffmpeg/"
-	use fibaro || rm -r "${WORKDIR}/${P}/homeassistant/components/fibaro/"
-	use fido || rm -r "${WORKDIR}/${P}/homeassistant/components/fido/"
-	use file || rm -r "${WORKDIR}/${P}/homeassistant/components/file/"
-	use fing || rm -r "${WORKDIR}/${P}/homeassistant/components/fing/"
-	use fints || rm -r "${WORKDIR}/${P}/homeassistant/components/fints/"
-	use fireservicerota || rm -r "${WORKDIR}/${P}/homeassistant/components/fireservicerota/"
-	use firmata || rm -r "${WORKDIR}/${P}/homeassistant/components/firmata/"
-	use fivem || rm -r "${WORKDIR}/${P}/homeassistant/components/fivem/"
-	use fixer || rm -r "${WORKDIR}/${P}/homeassistant/components/fixer/"
-	use fjaraskupan || rm -r "${WORKDIR}/${P}/homeassistant/components/fjaraskupan/"
-	use fleetgo || rm -r "${WORKDIR}/${P}/homeassistant/components/fleetgo/"
-	use flexit || rm -r "${WORKDIR}/${P}/homeassistant/components/flexit/"
-	use flic || rm -r "${WORKDIR}/${P}/homeassistant/components/flic/"
-	use flo || rm -r "${WORKDIR}/${P}/homeassistant/components/flo/"
-	use flume || rm -r "${WORKDIR}/${P}/homeassistant/components/flume/"
-	use fluss || rm -r "${WORKDIR}/${P}/homeassistant/components/fluss/"
-	use foobot || rm -r "${WORKDIR}/${P}/homeassistant/components/foobot/"
-	use foreca || rm -r "${WORKDIR}/${P}/homeassistant/components/foreca/"
-	use fortios || rm -r "${WORKDIR}/${P}/homeassistant/components/fortios/"
-	use foscam || rm -r "${WORKDIR}/${P}/homeassistant/components/foscam/"
-	use freebox || rm -r "${WORKDIR}/${P}/homeassistant/components/freebox/"
-	use freedompro || rm -r "${WORKDIR}/${P}/homeassistant/components/freedompro/"
-	use freshr || rm -r "${WORKDIR}/${P}/homeassistant/components/freshr/"
-	use fritzbox || rm -r "${WORKDIR}/${P}/homeassistant/components/fritzbox/"
-	use fritz || rm -r "${WORKDIR}/${P}/homeassistant/components/fritz/"
-	use fronius || rm -r "${WORKDIR}/${P}/homeassistant/components/fronius/"
-	use frontend || rm -r "${WORKDIR}/${P}/homeassistant/components/frontend/"
-	use fumis || rm -r "${WORKDIR}/${P}/homeassistant/components/fumis/"
-	use futurenow || rm -r "${WORKDIR}/${P}/homeassistant/components/futurenow/"
-	use fyta || rm -r "${WORKDIR}/${P}/homeassistant/components/fyta/"
-	use gatus || rm -r "${WORKDIR}/${P}/homeassistant/components/gatus/"
-	use gc100 || rm -r "${WORKDIR}/${P}/homeassistant/components/gc100/"
-	use gdacs || rm -r "${WORKDIR}/${P}/homeassistant/components/gdacs/"
-	use generic || rm -r "${WORKDIR}/${P}/homeassistant/components/generic/"
-	use geniushub || rm -r "${WORKDIR}/${P}/homeassistant/components/geniushub/"
-	use geocaching || rm -r "${WORKDIR}/${P}/homeassistant/components/geocaching/"
-	use ghost || rm -r "${WORKDIR}/${P}/homeassistant/components/ghost/"
-	use gios || rm -r "${WORKDIR}/${P}/homeassistant/components/gios/"
-	use github || rm -r "${WORKDIR}/${P}/homeassistant/components/github/"
-	use glances || rm -r "${WORKDIR}/${P}/homeassistant/components/glances/"
-	use go2rtc || rm -r "${WORKDIR}/${P}/homeassistant/components/go2rtc/"
-	use goalzero || rm -r "${WORKDIR}/${P}/homeassistant/components/goalzero/"
-	use gogogate2 || rm -r "${WORKDIR}/${P}/homeassistant/components/gogogate2/"
-	use goodwe || rm -r "${WORKDIR}/${P}/homeassistant/components/goodwe/"
-	use google || rm -r "${WORKDIR}/${P}/homeassistant/components/google/"
-	use gpsd || rm -r "${WORKDIR}/${P}/homeassistant/components/gpsd/"
-	use gree || rm -r "${WORKDIR}/${P}/homeassistant/components/gree/"
-	use greencell || rm -r "${WORKDIR}/${P}/homeassistant/components/greencell/"
-	use gtfs || rm -r "${WORKDIR}/${P}/homeassistant/components/gtfs/"
-	use guardian || rm -r "${WORKDIR}/${P}/homeassistant/components/guardian/"
-	use guntamatic || rm -r "${WORKDIR}/${P}/homeassistant/components/guntamatic/"
-	use habitica || rm -r "${WORKDIR}/${P}/homeassistant/components/habitica/"
-	use hanna || rm -r "${WORKDIR}/${P}/homeassistant/components/hanna/"
-	use harbor || rm -r "${WORKDIR}/${P}/homeassistant/components/harbor/"
-	use hardware || rm -r "${WORKDIR}/${P}/homeassistant/components/hardware/"
-	use harmony || rm -r "${WORKDIR}/${P}/homeassistant/components/harmony/"
-	use hassio || rm -r "${WORKDIR}/${P}/homeassistant/components/hassio/"
-	use hdfury || rm -r "${WORKDIR}/${P}/homeassistant/components/hdfury/"
-	use heatmiser || rm -r "${WORKDIR}/${P}/homeassistant/components/heatmiser/"
-	use hegel || rm -r "${WORKDIR}/${P}/homeassistant/components/hegel/"
-	use helty || rm -r "${WORKDIR}/${P}/homeassistant/components/helty/"
-	use heos || rm -r "${WORKDIR}/${P}/homeassistant/components/heos/"
-	use hikvisioncam || rm -r "${WORKDIR}/${P}/homeassistant/components/hikvisioncam/"
-	use hikvision || rm -r "${WORKDIR}/${P}/homeassistant/components/hikvision/"
-	use hive || rm -r "${WORKDIR}/${P}/homeassistant/components/hive/"
-	use hko || rm -r "${WORKDIR}/${P}/homeassistant/components/hko/"
-	use holiday || rm -r "${WORKDIR}/${P}/homeassistant/components/holiday/"
-	use homee || rm -r "${WORKDIR}/${P}/homeassistant/components/homee/"
-	use homekit || rm -r "${WORKDIR}/${P}/homeassistant/components/homekit/"
-	use homematic || rm -r "${WORKDIR}/${P}/homeassistant/components/homematic/"
-	use homevolt || rm -r "${WORKDIR}/${P}/homeassistant/components/homevolt/"
-	use homewizard || rm -r "${WORKDIR}/${P}/homeassistant/components/homewizard/"
-	use homeworks || rm -r "${WORKDIR}/${P}/homeassistant/components/homeworks/"
-	use honeywell || rm -r "${WORKDIR}/${P}/homeassistant/components/honeywell/"
-	use horizon || rm -r "${WORKDIR}/${P}/homeassistant/components/horizon/"
-	use hortimax || rm -r "${WORKDIR}/${P}/homeassistant/components/hortimax/"
-	use hotspring || rm -r "${WORKDIR}/${P}/homeassistant/components/hotspring/"
-	use html5 || rm -r "${WORKDIR}/${P}/homeassistant/components/html5/"
-	use hue || rm -r "${WORKDIR}/${P}/homeassistant/components/hue/"
-	use huisbaasje || rm -r "${WORKDIR}/${P}/homeassistant/components/huisbaasje/"
-	use huum || rm -r "${WORKDIR}/${P}/homeassistant/components/huum/"
-	use hydrawise || rm -r "${WORKDIR}/${P}/homeassistant/components/hydrawise/"
-	use hyperion || rm -r "${WORKDIR}/${P}/homeassistant/components/hyperion/"
-	use hypontech || rm -r "${WORKDIR}/${P}/homeassistant/components/hypontech/"
-	use ialarm || rm -r "${WORKDIR}/${P}/homeassistant/components/ialarm/"
-	use iammeter || rm -r "${WORKDIR}/${P}/homeassistant/components/iammeter/"
-	use iaqualink || rm -r "${WORKDIR}/${P}/homeassistant/components/iaqualink/"
-	use ibeacon || rm -r "${WORKDIR}/${P}/homeassistant/components/ibeacon/"
-	use icloud || rm -r "${WORKDIR}/${P}/homeassistant/components/icloud/"
-	use ifttt || rm -r "${WORKDIR}/${P}/homeassistant/components/ifttt/"
-	use iglo || rm -r "${WORKDIR}/${P}/homeassistant/components/iglo/"
-	use igloohome || rm -r "${WORKDIR}/${P}/homeassistant/components/igloohome/"
-	use ihc || rm -r "${WORKDIR}/${P}/homeassistant/components/ihc/"
-	use imap || rm -r "${WORKDIR}/${P}/homeassistant/components/imap/"
-	use immich || rm -r "${WORKDIR}/${P}/homeassistant/components/immich/"
-	use imou || rm -r "${WORKDIR}/${P}/homeassistant/components/imou/"
-	use incomfort || rm -r "${WORKDIR}/${P}/homeassistant/components/incomfort/"
-	use indevolt || rm -r "${WORKDIR}/${P}/homeassistant/components/indevolt/"
-	use inels || rm -r "${WORKDIR}/${P}/homeassistant/components/inels/"
-	use influxdb || rm -r "${WORKDIR}/${P}/homeassistant/components/influxdb/"
-	use infrared || rm -r "${WORKDIR}/${P}/homeassistant/components/infrared/"
-	use inkbird || rm -r "${WORKDIR}/${P}/homeassistant/components/inkbird/"
-	use insteon || rm -r "${WORKDIR}/${P}/homeassistant/components/insteon/"
-	use intelliclima || rm -r "${WORKDIR}/${P}/homeassistant/components/intelliclima/"
-	use intellifire || rm -r "${WORKDIR}/${P}/homeassistant/components/intellifire/"
-	use intesishome || rm -r "${WORKDIR}/${P}/homeassistant/components/intesishome/"
-	use iometer || rm -r "${WORKDIR}/${P}/homeassistant/components/iometer/"
-	use iotawatt || rm -r "${WORKDIR}/${P}/homeassistant/components/iotawatt/"
-	use iotty || rm -r "${WORKDIR}/${P}/homeassistant/components/iotty/"
-	use iperf3 || rm -r "${WORKDIR}/${P}/homeassistant/components/iperf3/"
-	use ipma || rm -r "${WORKDIR}/${P}/homeassistant/components/ipma/"
-	use ipp || rm -r "${WORKDIR}/${P}/homeassistant/components/ipp/"
-	use iqvia || rm -r "${WORKDIR}/${P}/homeassistant/components/iqvia/"
-	use isal || rm -r "${WORKDIR}/${P}/homeassistant/components/isal/"
-	use iskra || rm -r "${WORKDIR}/${P}/homeassistant/components/iskra/"
-	use iss || rm -r "${WORKDIR}/${P}/homeassistant/components/iss/"
-	use isy994 || rm -r "${WORKDIR}/${P}/homeassistant/components/isy994/"
-	use itach || rm -r "${WORKDIR}/${P}/homeassistant/components/itach/"
-	use ituran || rm -r "${WORKDIR}/${P}/homeassistant/components/ituran/"
-	use izone || rm -r "${WORKDIR}/${P}/homeassistant/components/izone/"
-	use jellyfin || rm -r "${WORKDIR}/${P}/homeassistant/components/jellyfin/"
-	use justnimbus || rm -r "${WORKDIR}/${P}/homeassistant/components/justnimbus/"
-	use kaiterra || rm -r "${WORKDIR}/${P}/homeassistant/components/kaiterra/"
-	use kaleidescape || rm -r "${WORKDIR}/${P}/homeassistant/components/kaleidescape/"
-	use karakeep || rm -r "${WORKDIR}/${P}/homeassistant/components/karakeep/"
-	use keba || rm -r "${WORKDIR}/${P}/homeassistant/components/keba/"
-	use kef || rm -r "${WORKDIR}/${P}/homeassistant/components/kef/"
-	use kegtron || rm -r "${WORKDIR}/${P}/homeassistant/components/kegtron/"
-	use kiosker || rm -r "${WORKDIR}/${P}/homeassistant/components/kiosker/"
-	use kira || rm -r "${WORKDIR}/${P}/homeassistant/components/kira/"
-	use kiwi || rm -r "${WORKDIR}/${P}/homeassistant/components/kiwi/"
-	use kmtronic || rm -r "${WORKDIR}/${P}/homeassistant/components/kmtronic/"
-	use knocki || rm -r "${WORKDIR}/${P}/homeassistant/components/knocki/"
-	use knx || rm -r "${WORKDIR}/${P}/homeassistant/components/knx/"
-	use kodi || rm -r "${WORKDIR}/${P}/homeassistant/components/kodi/"
-	use kraken || rm -r "${WORKDIR}/${P}/homeassistant/components/kraken/"
-	use kulersky || rm -r "${WORKDIR}/${P}/homeassistant/components/kulersky/"
-	use kwb || rm -r "${WORKDIR}/${P}/homeassistant/components/kwb/"
-	use lacrosse || rm -r "${WORKDIR}/${P}/homeassistant/components/lacrosse/"
-	use lamarzocco || rm -r "${WORKDIR}/${P}/homeassistant/components/lamarzocco/"
-	use lametric || rm -r "${WORKDIR}/${P}/homeassistant/components/lametric/"
-	use lastfm || rm -r "${WORKDIR}/${P}/homeassistant/components/lastfm/"
-	use laundrify || rm -r "${WORKDIR}/${P}/homeassistant/components/laundrify/"
-	use lcn || rm -r "${WORKDIR}/${P}/homeassistant/components/lcn/"
-	use leaone || rm -r "${WORKDIR}/${P}/homeassistant/components/leaone/"
-	use lektrico || rm -r "${WORKDIR}/${P}/homeassistant/components/lektrico/"
-	use letpot || rm -r "${WORKDIR}/${P}/homeassistant/components/letpot/"
-	use librenms || rm -r "${WORKDIR}/${P}/homeassistant/components/librenms/"
-	use libresync || rm -r "${WORKDIR}/${P}/homeassistant/components/libresync/"
-	use lichess || rm -r "${WORKDIR}/${P}/homeassistant/components/lichess/"
-	use lidarr || rm -r "${WORKDIR}/${P}/homeassistant/components/lidarr/"
-	use liebherr || rm -r "${WORKDIR}/${P}/homeassistant/components/liebherr/"
-	use lifx || rm -r "${WORKDIR}/${P}/homeassistant/components/lifx/"
-	use lightwave || rm -r "${WORKDIR}/${P}/homeassistant/components/lightwave/"
-	use limitlessled || rm -r "${WORKDIR}/${P}/homeassistant/components/limitlessled/"
-	use linkplay || rm -r "${WORKDIR}/${P}/homeassistant/components/linkplay/"
-	use litejet || rm -r "${WORKDIR}/${P}/homeassistant/components/litejet/"
-	use litellm || rm -r "${WORKDIR}/${P}/homeassistant/components/litellm/"
-	use litterrobot || rm -r "${WORKDIR}/${P}/homeassistant/components/litterrobot/"
-	use livisi || rm -r "${WORKDIR}/${P}/homeassistant/components/livisi/"
-	use lojack || rm -r "${WORKDIR}/${P}/homeassistant/components/lojack/"
-	use lookin || rm -r "${WORKDIR}/${P}/homeassistant/components/lookin/"
-	use loqed || rm -r "${WORKDIR}/${P}/homeassistant/components/loqed/"
-	use lorawan || rm -r "${WORKDIR}/${P}/homeassistant/components/lorawan/"
-	use luci || rm -r "${WORKDIR}/${P}/homeassistant/components/luci/"
-	use luftdaten || rm -r "${WORKDIR}/${P}/homeassistant/components/luftdaten/"
-	use lunatone || rm -r "${WORKDIR}/${P}/homeassistant/components/lunatone/"
-	use lupusec || rm -r "${WORKDIR}/${P}/homeassistant/components/lupusec/"
-	use lutron || rm -r "${WORKDIR}/${P}/homeassistant/components/lutron/"
-	use lw12wifi || rm -r "${WORKDIR}/${P}/homeassistant/components/lw12wifi/"
-	use lyngdorf || rm -r "${WORKDIR}/${P}/homeassistant/components/lyngdorf/"
-	use lyric || rm -r "${WORKDIR}/${P}/homeassistant/components/lyric/"
-	use madvr || rm -r "${WORKDIR}/${P}/homeassistant/components/madvr/"
-	use mailgun || rm -r "${WORKDIR}/${P}/homeassistant/components/mailgun/"
-	use marketplace || rm -r "${WORKDIR}/${P}/homeassistant/components/marketplace/"
-	use marytts || rm -r "${WORKDIR}/${P}/homeassistant/components/marytts/"
-	use mastodon || rm -r "${WORKDIR}/${P}/homeassistant/components/mastodon/"
-	use matrix || rm -r "${WORKDIR}/${P}/homeassistant/components/matrix/"
-	use matter || rm -r "${WORKDIR}/${P}/homeassistant/components/matter/"
-	use maxcube || rm -r "${WORKDIR}/${P}/homeassistant/components/maxcube/"
-	use mcp || rm -r "${WORKDIR}/${P}/homeassistant/components/mcp/"
-	use mealie || rm -r "${WORKDIR}/${P}/homeassistant/components/mealie/"
-	use meater || rm -r "${WORKDIR}/${P}/homeassistant/components/meater/"
-	use mediaroom || rm -r "${WORKDIR}/${P}/homeassistant/components/mediaroom/"
-	use melcloud || rm -r "${WORKDIR}/${P}/homeassistant/components/melcloud/"
-	use melissa || rm -r "${WORKDIR}/${P}/homeassistant/components/melissa/"
-	use melnor || rm -r "${WORKDIR}/${P}/homeassistant/components/melnor/"
-	use meraki || rm -r "${WORKDIR}/${P}/homeassistant/components/meraki/"
-	use meteoalarm || rm -r "${WORKDIR}/${P}/homeassistant/components/meteoalarm/"
-	use meteoclimatic || rm -r "${WORKDIR}/${P}/homeassistant/components/meteoclimatic/"
-	use met || rm -r "${WORKDIR}/${P}/homeassistant/components/met/"
-	use metoffice || rm -r "${WORKDIR}/${P}/homeassistant/components/metoffice/"
-	use mfi || rm -r "${WORKDIR}/${P}/homeassistant/components/mfi/"
-	use microbees || rm -r "${WORKDIR}/${P}/homeassistant/components/microbees/"
-	use microsoft || rm -r "${WORKDIR}/${P}/homeassistant/components/microsoft/"
-	use midea || rm -r "${WORKDIR}/${P}/homeassistant/components/midea/"
-	use miele || rm -r "${WORKDIR}/${P}/homeassistant/components/miele/"
-	use mikrotik || rm -r "${WORKDIR}/${P}/homeassistant/components/mikrotik/"
-	use mill || rm -r "${WORKDIR}/${P}/homeassistant/components/mill/"
-	use minio || rm -r "${WORKDIR}/${P}/homeassistant/components/minio/"
-	use moat || rm -r "${WORKDIR}/${P}/homeassistant/components/moat/"
-	use mochad || rm -r "${WORKDIR}/${P}/homeassistant/components/mochad/"
-	use modbus || rm -r "${WORKDIR}/${P}/homeassistant/components/modbus/"
-	use monoprice || rm -r "${WORKDIR}/${P}/homeassistant/components/monoprice/"
-	use monzo || rm -r "${WORKDIR}/${P}/homeassistant/components/monzo/"
-	use mopeka || rm -r "${WORKDIR}/${P}/homeassistant/components/mopeka/"
-	use motioneye || rm -r "${WORKDIR}/${P}/homeassistant/components/motioneye/"
-	use motionmount || rm -r "${WORKDIR}/${P}/homeassistant/components/motionmount/"
-	use mpd || rm -r "${WORKDIR}/${P}/homeassistant/components/mpd/"
-	use mqtt || rm -r "${WORKDIR}/${P}/homeassistant/components/mqtt/"
-	use mta || rm -r "${WORKDIR}/${P}/homeassistant/components/mta/"
-	use mullvad || rm -r "${WORKDIR}/${P}/homeassistant/components/mullvad/"
-	use mutesync || rm -r "${WORKDIR}/${P}/homeassistant/components/mutesync/"
-	use mvglive || rm -r "${WORKDIR}/${P}/homeassistant/components/mvglive/"
-	use myneomitis || rm -r "${WORKDIR}/${P}/homeassistant/components/myneomitis/"
-	use mysensors || rm -r "${WORKDIR}/${P}/homeassistant/components/mysensors/"
-	use mystrom || rm -r "${WORKDIR}/${P}/homeassistant/components/mystrom/"
-	use mythicbeastsdns || rm -r "${WORKDIR}/${P}/homeassistant/components/mythicbeastsdns/"
-	use myuplink || rm -r "${WORKDIR}/${P}/homeassistant/components/myuplink/"
-	use nad || rm -r "${WORKDIR}/${P}/homeassistant/components/nad/"
-	use nam || rm -r "${WORKDIR}/${P}/homeassistant/components/nam/"
-	use nanoleaf || rm -r "${WORKDIR}/${P}/homeassistant/components/nanoleaf/"
-	use nasweb || rm -r "${WORKDIR}/${P}/homeassistant/components/nasweb/"
-	use neato || rm -r "${WORKDIR}/${P}/homeassistant/components/neato/"
-	use neopool || rm -r "${WORKDIR}/${P}/homeassistant/components/neopool/"
-	use nest || rm -r "${WORKDIR}/${P}/homeassistant/components/nest/"
-	use netatmo || rm -r "${WORKDIR}/${P}/homeassistant/components/netatmo/"
-	use netdata || rm -r "${WORKDIR}/${P}/homeassistant/components/netdata/"
-	use netgear || rm -r "${WORKDIR}/${P}/homeassistant/components/netgear/"
-	use netio || rm -r "${WORKDIR}/${P}/homeassistant/components/netio/"
-	use network || rm -r "${WORKDIR}/${P}/homeassistant/components/network/"
-	use nexblue || rm -r "${WORKDIR}/${P}/homeassistant/components/nexblue/"
-	use nexia || rm -r "${WORKDIR}/${P}/homeassistant/components/nexia/"
-	use nextbus || rm -r "${WORKDIR}/${P}/homeassistant/components/nextbus/"
-	use nextcloud || rm -r "${WORKDIR}/${P}/homeassistant/components/nextcloud/"
-	use nextdns || rm -r "${WORKDIR}/${P}/homeassistant/components/nextdns/"
-	use nfandroidtv || rm -r "${WORKDIR}/${P}/homeassistant/components/nfandroidtv/"
-	use nightscout || rm -r "${WORKDIR}/${P}/homeassistant/components/nightscout/"
-	use nilu || rm -r "${WORKDIR}/${P}/homeassistant/components/nilu/"
-	use nina || rm -r "${WORKDIR}/${P}/homeassistant/components/nina/"
-	use nmbs || rm -r "${WORKDIR}/${P}/homeassistant/components/nmbs/"
-	use nordpool || rm -r "${WORKDIR}/${P}/homeassistant/components/nordpool/"
-	use notion || rm -r "${WORKDIR}/${P}/homeassistant/components/notion/"
-	use nrgkick || rm -r "${WORKDIR}/${P}/homeassistant/components/nrgkick/"
-	use ntfy || rm -r "${WORKDIR}/${P}/homeassistant/components/ntfy/"
-	use nuheat || rm -r "${WORKDIR}/${P}/homeassistant/components/nuheat/"
-	use nuki || rm -r "${WORKDIR}/${P}/homeassistant/components/nuki/"
-	use numato || rm -r "${WORKDIR}/${P}/homeassistant/components/numato/"
-	use nut || rm -r "${WORKDIR}/${P}/homeassistant/components/nut/"
-	use nws || rm -r "${WORKDIR}/${P}/homeassistant/components/nws/"
-	use nx584 || rm -r "${WORKDIR}/${P}/homeassistant/components/nx584/"
-	use nzbget || rm -r "${WORKDIR}/${P}/homeassistant/components/nzbget/"
-	use obihai || rm -r "${WORKDIR}/${P}/homeassistant/components/obihai/"
-	use octoprint || rm -r "${WORKDIR}/${P}/homeassistant/components/octoprint/"
-	use oem || rm -r "${WORKDIR}/${P}/homeassistant/components/oem/"
-	use ohmconnect || rm -r "${WORKDIR}/${P}/homeassistant/components/ohmconnect/"
-	use ohme || rm -r "${WORKDIR}/${P}/homeassistant/components/ohme/"
-	use ollama || rm -r "${WORKDIR}/${P}/homeassistant/components/ollama/"
-	use ombi || rm -r "${WORKDIR}/${P}/homeassistant/components/ombi/"
-	use omie || rm -r "${WORKDIR}/${P}/homeassistant/components/omie/"
-	use omnilogic || rm -r "${WORKDIR}/${P}/homeassistant/components/omnilogic/"
-	use onedrive || rm -r "${WORKDIR}/${P}/homeassistant/components/onedrive/"
-	use onewire || rm -r "${WORKDIR}/${P}/homeassistant/components/onewire/"
-	use onkyo || rm -r "${WORKDIR}/${P}/homeassistant/components/onkyo/"
-	use onvif || rm -r "${WORKDIR}/${P}/homeassistant/components/onvif/"
-	use opendisplay || rm -r "${WORKDIR}/${P}/homeassistant/components/opendisplay/"
-	use openerz || rm -r "${WORKDIR}/${P}/homeassistant/components/openerz/"
-	use openevse || rm -r "${WORKDIR}/${P}/homeassistant/components/openevse/"
-	use openexchangerates || rm -r "${WORKDIR}/${P}/homeassistant/components/openexchangerates/"
-	use opengarage || rm -r "${WORKDIR}/${P}/homeassistant/components/opengarage/"
-	use openhome || rm -r "${WORKDIR}/${P}/homeassistant/components/openhome/"
-	use openrgb || rm -r "${WORKDIR}/${P}/homeassistant/components/openrgb/"
-	use opensensemap || rm -r "${WORKDIR}/${P}/homeassistant/components/opensensemap/"
-	use opensky || rm -r "${WORKDIR}/${P}/homeassistant/components/opensky/"
-	use openuv || rm -r "${WORKDIR}/${P}/homeassistant/components/openuv/"
-	use openweathermap || rm -r "${WORKDIR}/${P}/homeassistant/components/openweathermap/"
-	use opnsense || rm -r "${WORKDIR}/${P}/homeassistant/components/opnsense/"
-	use opower || rm -r "${WORKDIR}/${P}/homeassistant/components/opower/"
-	use opple || rm -r "${WORKDIR}/${P}/homeassistant/components/opple/"
-	use oralb || rm -r "${WORKDIR}/${P}/homeassistant/components/oralb/"
-	use orvibo || rm -r "${WORKDIR}/${P}/homeassistant/components/orvibo/"
-	use osoenergy || rm -r "${WORKDIR}/${P}/homeassistant/components/osoenergy/"
-	use osramlightify || rm -r "${WORKDIR}/${P}/homeassistant/components/osramlightify/"
-	use otbr || rm -r "${WORKDIR}/${P}/homeassistant/components/otbr/"
-	use otp || rm -r "${WORKDIR}/${P}/homeassistant/components/otp/"
-	use ourgroceries || rm -r "${WORKDIR}/${P}/homeassistant/components/ourgroceries/"
-	use overkiz || rm -r "${WORKDIR}/${P}/homeassistant/components/overkiz/"
-	use overseerr || rm -r "${WORKDIR}/${P}/homeassistant/components/overseerr/"
-	use owntracks || rm -r "${WORKDIR}/${P}/homeassistant/components/owntracks/"
-	use palazzetti || rm -r "${WORKDIR}/${P}/homeassistant/components/palazzetti/"
-	use peblar || rm -r "${WORKDIR}/${P}/homeassistant/components/peblar/"
-	use peco || rm -r "${WORKDIR}/${P}/homeassistant/components/peco/"
-	use pencom || rm -r "${WORKDIR}/${P}/homeassistant/components/pencom/"
-	use pglab || rm -r "${WORKDIR}/${P}/homeassistant/components/pglab/"
-	use picnic || rm -r "${WORKDIR}/${P}/homeassistant/components/picnic/"
-	use picotts || rm -r "${WORKDIR}/${P}/homeassistant/components/picotts/"
-	use ping || rm -r "${WORKDIR}/${P}/homeassistant/components/ping/"
-	use pjlink || rm -r "${WORKDIR}/${P}/homeassistant/components/pjlink/"
-	use plaato || rm -r "${WORKDIR}/${P}/homeassistant/components/plaato/"
-	use plex || rm -r "${WORKDIR}/${P}/homeassistant/components/plex/"
-	use plugwise || rm -r "${WORKDIR}/${P}/homeassistant/components/plugwise/"
-	use pocketcasts || rm -r "${WORKDIR}/${P}/homeassistant/components/pocketcasts/"
-	use point || rm -r "${WORKDIR}/${P}/homeassistant/components/point/"
-	use pooldose || rm -r "${WORKDIR}/${P}/homeassistant/components/pooldose/"
-	use poolsense || rm -r "${WORKDIR}/${P}/homeassistant/components/poolsense/"
-	use portainer || rm -r "${WORKDIR}/${P}/homeassistant/components/portainer/"
-	use powerfox || rm -r "${WORKDIR}/${P}/homeassistant/components/powerfox/"
-	use powerwall || rm -r "${WORKDIR}/${P}/homeassistant/components/powerwall/"
-	use prana || rm -r "${WORKDIR}/${P}/homeassistant/components/prana/"
-	use profiler || rm -r "${WORKDIR}/${P}/homeassistant/components/profiler/"
-	use progettihwsw || rm -r "${WORKDIR}/${P}/homeassistant/components/progettihwsw/"
-	use proliphix || rm -r "${WORKDIR}/${P}/homeassistant/components/proliphix/"
-	use prometheus || rm -r "${WORKDIR}/${P}/homeassistant/components/prometheus/"
-	use prosegur || rm -r "${WORKDIR}/${P}/homeassistant/components/prosegur/"
-	use prowl || rm -r "${WORKDIR}/${P}/homeassistant/components/prowl/"
-	use proxmoxve || rm -r "${WORKDIR}/${P}/homeassistant/components/proxmoxve/"
-	use proxy || rm -r "${WORKDIR}/${P}/homeassistant/components/proxy/"
-	use prusalink || rm -r "${WORKDIR}/${P}/homeassistant/components/prusalink/"
-	use ps4 || rm -r "${WORKDIR}/${P}/homeassistant/components/ps4/"
-	use ptdevices || rm -r "${WORKDIR}/${P}/homeassistant/components/ptdevices/"
-	use pterodactyl || rm -r "${WORKDIR}/${P}/homeassistant/components/pterodactyl/"
-	use purpleair || rm -r "${WORKDIR}/${P}/homeassistant/components/purpleair/"
-	use pushbullet || rm -r "${WORKDIR}/${P}/homeassistant/components/pushbullet/"
-	use pushover || rm -r "${WORKDIR}/${P}/homeassistant/components/pushover/"
-	use pvoutput || rm -r "${WORKDIR}/${P}/homeassistant/components/pvoutput/"
-	use pyload || rm -r "${WORKDIR}/${P}/homeassistant/components/pyload/"
-	use qbittorrent || rm -r "${WORKDIR}/${P}/homeassistant/components/qbittorrent/"
-	use qbus || rm -r "${WORKDIR}/${P}/homeassistant/components/qbus/"
-	use qingping || rm -r "${WORKDIR}/${P}/homeassistant/components/qingping/"
-	use qnap || rm -r "${WORKDIR}/${P}/homeassistant/components/qnap/"
-	use qrcode || rm -r "${WORKDIR}/${P}/homeassistant/components/qrcode/"
-	use qwikswitch || rm -r "${WORKDIR}/${P}/homeassistant/components/qwikswitch/"
-	use rabbitair || rm -r "${WORKDIR}/${P}/homeassistant/components/rabbitair/"
-	use rachio || rm -r "${WORKDIR}/${P}/homeassistant/components/rachio/"
-	use radarr || rm -r "${WORKDIR}/${P}/homeassistant/components/radarr/"
-	use radiotherm || rm -r "${WORKDIR}/${P}/homeassistant/components/radiotherm/"
-	use rainbird || rm -r "${WORKDIR}/${P}/homeassistant/components/rainbird/"
-	use rainbowminer || rm -r "${WORKDIR}/${P}/homeassistant/components/rainbowminer/"
-	use rainmachine || rm -r "${WORKDIR}/${P}/homeassistant/components/rainmachine/"
-	use raspyrfm || rm -r "${WORKDIR}/${P}/homeassistant/components/raspyrfm/"
-	use rdw || rm -r "${WORKDIR}/${P}/homeassistant/components/rdw/"
-	use recorder || rm -r "${WORKDIR}/${P}/homeassistant/components/recorder/"
-	use recswitch || rm -r "${WORKDIR}/${P}/homeassistant/components/recswitch/"
-	use reddit || rm -r "${WORKDIR}/${P}/homeassistant/components/reddit/"
-	use redgtech || rm -r "${WORKDIR}/${P}/homeassistant/components/redgtech/"
-	use refoss || rm -r "${WORKDIR}/${P}/homeassistant/components/refoss/"
-	use rehlko || rm -r "${WORKDIR}/${P}/homeassistant/components/rehlko/"
-	use rejseplanen || rm -r "${WORKDIR}/${P}/homeassistant/components/rejseplanen/"
-	use renault || rm -r "${WORKDIR}/${P}/homeassistant/components/renault/"
-	use renson || rm -r "${WORKDIR}/${P}/homeassistant/components/renson/"
-	use reolink || rm -r "${WORKDIR}/${P}/homeassistant/components/reolink/"
-	use repetier || rm -r "${WORKDIR}/${P}/homeassistant/components/repetier/"
-	use rest || rm -r "${WORKDIR}/${P}/homeassistant/components/rest/"
-	use rflink || rm -r "${WORKDIR}/${P}/homeassistant/components/rflink/"
-	use rfxtrx || rm -r "${WORKDIR}/${P}/homeassistant/components/rfxtrx/"
-	use ridwell || rm -r "${WORKDIR}/${P}/homeassistant/components/ridwell/"
-	use ring || rm -r "${WORKDIR}/${P}/homeassistant/components/ring/"
-	use ripple || rm -r "${WORKDIR}/${P}/homeassistant/components/ripple/"
-	use risco || rm -r "${WORKDIR}/${P}/homeassistant/components/risco/"
-	use rmvtransport || rm -r "${WORKDIR}/${P}/homeassistant/components/rmvtransport/"
-	use roborock || rm -r "${WORKDIR}/${P}/homeassistant/components/roborock/"
-	use rocketchat || rm -r "${WORKDIR}/${P}/homeassistant/components/rocketchat/"
-	use roku || rm -r "${WORKDIR}/${P}/homeassistant/components/roku/"
-	use romy || rm -r "${WORKDIR}/${P}/homeassistant/components/romy/"
-	use roomba || rm -r "${WORKDIR}/${P}/homeassistant/components/roomba/"
-	use roon || rm -r "${WORKDIR}/${P}/homeassistant/components/roon/"
-	use route53 || rm -r "${WORKDIR}/${P}/homeassistant/components/route53/"
-	use rova || rm -r "${WORKDIR}/${P}/homeassistant/components/rova/"
-	use rympro || rm -r "${WORKDIR}/${P}/homeassistant/components/rympro/"
-	use sabnzbd || rm -r "${WORKDIR}/${P}/homeassistant/components/sabnzbd/"
-	use saj || rm -r "${WORKDIR}/${P}/homeassistant/components/saj/"
-	use samsungtv || rm -r "${WORKDIR}/${P}/homeassistant/components/samsungtv/"
-	use sanix || rm -r "${WORKDIR}/${P}/homeassistant/components/sanix/"
-	use saunum || rm -r "${WORKDIR}/${P}/homeassistant/components/saunum/"
-	use schlage || rm -r "${WORKDIR}/${P}/homeassistant/components/schlage/"
-	use schluter || rm -r "${WORKDIR}/${P}/homeassistant/components/schluter/"
-	use scorpiontrack || rm -r "${WORKDIR}/${P}/homeassistant/components/scorpiontrack/"
-	use scrape || rm -r "${WORKDIR}/${P}/homeassistant/components/scrape/"
-	use screenlogic || rm -r "${WORKDIR}/${P}/homeassistant/components/screenlogic/"
-	use seafile || rm -r "${WORKDIR}/${P}/homeassistant/components/seafile/"
-	use season || rm -r "${WORKDIR}/${P}/homeassistant/components/season/"
-	use sendgrid || rm -r "${WORKDIR}/${P}/homeassistant/components/sendgrid/"
-	use sense || rm -r "${WORKDIR}/${P}/homeassistant/components/sense/"
-	use sensibo || rm -r "${WORKDIR}/${P}/homeassistant/components/sensibo/"
-	use sensorpro || rm -r "${WORKDIR}/${P}/homeassistant/components/sensorpro/"
-	use sensorpush || rm -r "${WORKDIR}/${P}/homeassistant/components/sensorpush/"
-	use sensoterra || rm -r "${WORKDIR}/${P}/homeassistant/components/sensoterra/"
-	use sentry || rm -r "${WORKDIR}/${P}/homeassistant/components/sentry/"
-	use senz || rm -r "${WORKDIR}/${P}/homeassistant/components/senz/"
-	use serial || rm -r "${WORKDIR}/${P}/homeassistant/components/serial/"
-	use sesame || rm -r "${WORKDIR}/${P}/homeassistant/components/sesame/"
-	use seventeentrack || rm -r "${WORKDIR}/${P}/homeassistant/components/seventeentrack/"
-	use sharkiq || rm -r "${WORKDIR}/${P}/homeassistant/components/sharkiq/"
-	use shelly || rm -r "${WORKDIR}/${P}/homeassistant/components/shelly/"
-	use shodan || rm -r "${WORKDIR}/${P}/homeassistant/components/shodan/"
-	use sia || rm -r "${WORKDIR}/${P}/homeassistant/components/sia/"
-	use sighthound || rm -r "${WORKDIR}/${P}/homeassistant/components/sighthound/"
-	use simplefin || rm -r "${WORKDIR}/${P}/homeassistant/components/simplefin/"
-	use simplepush || rm -r "${WORKDIR}/${P}/homeassistant/components/simplepush/"
-	use simplisafe || rm -r "${WORKDIR}/${P}/homeassistant/components/simplisafe/"
-	use sinch || rm -r "${WORKDIR}/${P}/homeassistant/components/sinch/"
-	use sisyphus || rm -r "${WORKDIR}/${P}/homeassistant/components/sisyphus/"
-	use skoda || rm -r "${WORKDIR}/${P}/homeassistant/components/skoda/"
-	use skybeacon || rm -r "${WORKDIR}/${P}/homeassistant/components/skybeacon/"
-	use skybell || rm -r "${WORKDIR}/${P}/homeassistant/components/skybell/"
-	use slack || rm -r "${WORKDIR}/${P}/homeassistant/components/slack/"
-	use sleepiq || rm -r "${WORKDIR}/${P}/homeassistant/components/sleepiq/"
-	use slide || rm -r "${WORKDIR}/${P}/homeassistant/components/slide/"
-	use slimproto || rm -r "${WORKDIR}/${P}/homeassistant/components/slimproto/"
-	use sma || rm -r "${WORKDIR}/${P}/homeassistant/components/sma/"
-	use smappee || rm -r "${WORKDIR}/${P}/homeassistant/components/smappee/"
-	use smarla || rm -r "${WORKDIR}/${P}/homeassistant/components/smarla/"
-	use smartthings || rm -r "${WORKDIR}/${P}/homeassistant/components/smartthings/"
-	use smarttub || rm -r "${WORKDIR}/${P}/homeassistant/components/smarttub/"
-	use smarty || rm -r "${WORKDIR}/${P}/homeassistant/components/smarty/"
-	use smartyplants || rm -r "${WORKDIR}/${P}/homeassistant/components/smartyplants/"
-	use smhi || rm -r "${WORKDIR}/${P}/homeassistant/components/smhi/"
-	use smlight || rm -r "${WORKDIR}/${P}/homeassistant/components/smlight/"
-	use smtp || rm -r "${WORKDIR}/${P}/homeassistant/components/smtp/"
-	use snapcast || rm -r "${WORKDIR}/${P}/homeassistant/components/snapcast/"
-	use snmp || rm -r "${WORKDIR}/${P}/homeassistant/components/snmp/"
-	use snoo || rm -r "${WORKDIR}/${P}/homeassistant/components/snoo/"
-	use snooz || rm -r "${WORKDIR}/${P}/homeassistant/components/snooz/"
-	use sofar || rm -r "${WORKDIR}/${P}/homeassistant/components/sofar/"
-	use solaredge || rm -r "${WORKDIR}/${P}/homeassistant/components/solaredge/"
-	use solarlog || rm -r "${WORKDIR}/${P}/homeassistant/components/solarlog/"
-	use solarman || rm -r "${WORKDIR}/${P}/homeassistant/components/solarman/"
-	use solax || rm -r "${WORKDIR}/${P}/homeassistant/components/solax/"
-	use soma || rm -r "${WORKDIR}/${P}/homeassistant/components/soma/"
-	use sonarr || rm -r "${WORKDIR}/${P}/homeassistant/components/sonarr/"
-	use songpal || rm -r "${WORKDIR}/${P}/homeassistant/components/songpal/"
-	use sonos || rm -r "${WORKDIR}/${P}/homeassistant/components/sonos/"
-	use soundtouch || rm -r "${WORKDIR}/${P}/homeassistant/components/soundtouch/"
-	use spc || rm -r "${WORKDIR}/${P}/homeassistant/components/spc/"
-	use speedtestdotnet || rm -r "${WORKDIR}/${P}/homeassistant/components/speedtestdotnet/"
-	use splunk || rm -r "${WORKDIR}/${P}/homeassistant/components/splunk/"
-	use spotify || rm -r "${WORKDIR}/${P}/homeassistant/components/spotify/"
-	use sql || rm -r "${WORKDIR}/${P}/homeassistant/components/sql/"
-	use squeezebox || rm -r "${WORKDIR}/${P}/homeassistant/components/squeezebox/"
-	use ssdp || rm -r "${WORKDIR}/${P}/homeassistant/components/ssdp/"
-	use starline || rm -r "${WORKDIR}/${P}/homeassistant/components/starline/"
-	use starlingbank || rm -r "${WORKDIR}/${P}/homeassistant/components/starlingbank/"
-	use starlink || rm -r "${WORKDIR}/${P}/homeassistant/components/starlink/"
-	use startca || rm -r "${WORKDIR}/${P}/homeassistant/components/startca/"
-	use statsd || rm -r "${WORKDIR}/${P}/homeassistant/components/statsd/"
-	use steamist || rm -r "${WORKDIR}/${P}/homeassistant/components/steamist/"
-	use stookwijzer || rm -r "${WORKDIR}/${P}/homeassistant/components/stookwijzer/"
-	use streamlabswater || rm -r "${WORKDIR}/${P}/homeassistant/components/streamlabswater/"
-	use stream || rm -r "${WORKDIR}/${P}/homeassistant/components/stream/"
-	use subaru || rm -r "${WORKDIR}/${P}/homeassistant/components/subaru/"
-	use sunsynk || rm -r "${WORKDIR}/${P}/homeassistant/components/sunsynk/"
-	use supla || rm -r "${WORKDIR}/${P}/homeassistant/components/supla/"
-	use surepetcare || rm -r "${WORKDIR}/${P}/homeassistant/components/surepetcare/"
-	use swisscom || rm -r "${WORKDIR}/${P}/homeassistant/components/swisscom/"
-	use switchbee || rm -r "${WORKDIR}/${P}/homeassistant/components/switchbee/"
-	use switchbot || rm -r "${WORKDIR}/${P}/homeassistant/components/switchbot/"
-	use switchmate || rm -r "${WORKDIR}/${P}/homeassistant/components/switchmate/"
-	use syncthing || rm -r "${WORKDIR}/${P}/homeassistant/components/syncthing/"
-	use syncthru || rm -r "${WORKDIR}/${P}/homeassistant/components/syncthru/"
-	use systemmonitor || rm -r "${WORKDIR}/${P}/homeassistant/components/systemmonitor/"
-	use systemnexa2 || rm -r "${WORKDIR}/${P}/homeassistant/components/systemnexa2/"
-	use tado || rm -r "${WORKDIR}/${P}/homeassistant/components/tado/"
-	use tailscale || rm -r "${WORKDIR}/${P}/homeassistant/components/tailscale/"
-	use tailwind || rm -r "${WORKDIR}/${P}/homeassistant/components/tailwind/"
-	use tami4 || rm -r "${WORKDIR}/${P}/homeassistant/components/tami4/"
-	use tankerkoenig || rm -r "${WORKDIR}/${P}/homeassistant/components/tankerkoenig/"
-	use tapsaff || rm -r "${WORKDIR}/${P}/homeassistant/components/tapsaff/"
-	use tasmota || rm -r "${WORKDIR}/${P}/homeassistant/components/tasmota/"
-	use tautulli || rm -r "${WORKDIR}/${P}/homeassistant/components/tautulli/"
-	use technove || rm -r "${WORKDIR}/${P}/homeassistant/components/technove/"
-	use ted5000 || rm -r "${WORKDIR}/${P}/homeassistant/components/ted5000/"
-	use tedee || rm -r "${WORKDIR}/${P}/homeassistant/components/tedee/"
-	use teleinfo || rm -r "${WORKDIR}/${P}/homeassistant/components/teleinfo/"
-	use tellduslive || rm -r "${WORKDIR}/${P}/homeassistant/components/tellduslive/"
-	use tellstick || rm -r "${WORKDIR}/${P}/homeassistant/components/tellstick/"
-	use teltonika || rm -r "${WORKDIR}/${P}/homeassistant/components/teltonika/"
-	use temper || rm -r "${WORKDIR}/${P}/homeassistant/components/temper/"
-	use teslemetry || rm -r "${WORKDIR}/${P}/homeassistant/components/teslemetry/"
-	use tessie || rm -r "${WORKDIR}/${P}/homeassistant/components/tessie/"
-	use thermobeacon || rm -r "${WORKDIR}/${P}/homeassistant/components/thermobeacon/"
-	use thermopro || rm -r "${WORKDIR}/${P}/homeassistant/components/thermopro/"
-	use thethingsnetwork || rm -r "${WORKDIR}/${P}/homeassistant/components/thethingsnetwork/"
-	use thingspeak || rm -r "${WORKDIR}/${P}/homeassistant/components/thingspeak/"
-	use thinkingcleaner || rm -r "${WORKDIR}/${P}/homeassistant/components/thinkingcleaner/"
-	use thread || rm -r "${WORKDIR}/${P}/homeassistant/components/thread/"
-	use threema || rm -r "${WORKDIR}/${P}/homeassistant/components/threema/"
-	use tibber || rm -r "${WORKDIR}/${P}/homeassistant/components/tibber/"
-	use tile || rm -r "${WORKDIR}/${P}/homeassistant/components/tile/"
-	use tmb || rm -r "${WORKDIR}/${P}/homeassistant/components/tmb/"
-	use todoist || rm -r "${WORKDIR}/${P}/homeassistant/components/todoist/"
-	use togrill || rm -r "${WORKDIR}/${P}/homeassistant/components/togrill/"
-	use tolo || rm -r "${WORKDIR}/${P}/homeassistant/components/tolo/"
-	use tomorrowio || rm -r "${WORKDIR}/${P}/homeassistant/components/tomorrowio/"
-	use tonewinner || rm -r "${WORKDIR}/${P}/homeassistant/components/tonewinner/"
-	use toon || rm -r "${WORKDIR}/${P}/homeassistant/components/toon/"
-	use totalconnect || rm -r "${WORKDIR}/${P}/homeassistant/components/totalconnect/"
-	use touchline || rm -r "${WORKDIR}/${P}/homeassistant/components/touchline/"
-	use tplink || rm -r "${WORKDIR}/${P}/homeassistant/components/tplink/"
-	use traccar || rm -r "${WORKDIR}/${P}/homeassistant/components/traccar/"
-	use tractive || rm -r "${WORKDIR}/${P}/homeassistant/components/tractive/"
-	use tradfri || rm -r "${WORKDIR}/${P}/homeassistant/components/tradfri/"
-	use trane || rm -r "${WORKDIR}/${P}/homeassistant/components/trane/"
-	use transmission || rm -r "${WORKDIR}/${P}/homeassistant/components/transmission/"
-	use trend || rm -r "${WORKDIR}/${P}/homeassistant/components/trend/"
-	use triggercmd || rm -r "${WORKDIR}/${P}/homeassistant/components/triggercmd/"
-	use trmnl || rm -r "${WORKDIR}/${P}/homeassistant/components/trmnl/"
-	use tts || rm -r "${WORKDIR}/${P}/homeassistant/components/tts/"
-	use tuya || rm -r "${WORKDIR}/${P}/homeassistant/components/tuya/"
-	use twentemilieu || rm -r "${WORKDIR}/${P}/homeassistant/components/twentemilieu/"
-	use twilio || rm -r "${WORKDIR}/${P}/homeassistant/components/twilio/"
-	use twinkly || rm -r "${WORKDIR}/${P}/homeassistant/components/twinkly/"
-	use twitch || rm -r "${WORKDIR}/${P}/homeassistant/components/twitch/"
-	use twitter || rm -r "${WORKDIR}/${P}/homeassistant/components/twitter/"
-	use ubus || rm -r "${WORKDIR}/${P}/homeassistant/components/ubus/"
-	use uhoo || rm -r "${WORKDIR}/${P}/homeassistant/components/uhoo/"
-	use unifi || rm -r "${WORKDIR}/${P}/homeassistant/components/unifi/"
-	use unifiprotect || rm -r "${WORKDIR}/${P}/homeassistant/components/unifiprotect/"
-	use upb || rm -r "${WORKDIR}/${P}/homeassistant/components/upb/"
-	use upcloud || rm -r "${WORKDIR}/${P}/homeassistant/components/upcloud/"
-	use upnp || rm -r "${WORKDIR}/${P}/homeassistant/components/upnp/"
-	use uptimerobot || rm -r "${WORKDIR}/${P}/homeassistant/components/uptimerobot/"
-	use usb || rm -r "${WORKDIR}/${P}/homeassistant/components/usb/"
-	use uvc || rm -r "${WORKDIR}/${P}/homeassistant/components/uvc/"
-	use v2c || rm -r "${WORKDIR}/${P}/homeassistant/components/v2c/"
-	use vallox || rm -r "${WORKDIR}/${P}/homeassistant/components/vallox/"
-	use vasttrafik || rm -r "${WORKDIR}/${P}/homeassistant/components/vasttrafik/"
-	use vegehub || rm -r "${WORKDIR}/${P}/homeassistant/components/vegehub/"
-	use velbus || rm -r "${WORKDIR}/${P}/homeassistant/components/velbus/"
-	use velux || rm -r "${WORKDIR}/${P}/homeassistant/components/velux/"
-	use venstar || rm -r "${WORKDIR}/${P}/homeassistant/components/venstar/"
-	use vera || rm -r "${WORKDIR}/${P}/homeassistant/components/vera/"
-	use verisure || rm -r "${WORKDIR}/${P}/homeassistant/components/verisure/"
-	use versasense || rm -r "${WORKDIR}/${P}/homeassistant/components/versasense/"
-	use version || rm -r "${WORKDIR}/${P}/homeassistant/components/version/"
-	use vesync || rm -r "${WORKDIR}/${P}/homeassistant/components/vesync/"
-	use viaggiatreno || rm -r "${WORKDIR}/${P}/homeassistant/components/viaggiatreno/"
-	use vicare || rm -r "${WORKDIR}/${P}/homeassistant/components/vicare/"
-	use vilfo || rm -r "${WORKDIR}/${P}/homeassistant/components/vilfo/"
-	use vistapool || rm -r "${WORKDIR}/${P}/homeassistant/components/vistapool/"
-	use vitesy || rm -r "${WORKDIR}/${P}/homeassistant/components/vitesy/"
-	use vivotek || rm -r "${WORKDIR}/${P}/homeassistant/components/vivotek/"
-	use vizio || rm -r "${WORKDIR}/${P}/homeassistant/components/vizio/"
-	use voip || rm -r "${WORKDIR}/${P}/homeassistant/components/voip/"
-	use volkszaehler || rm -r "${WORKDIR}/${P}/homeassistant/components/volkszaehler/"
-	use volumio || rm -r "${WORKDIR}/${P}/homeassistant/components/volumio/"
-	use volvo || rm -r "${WORKDIR}/${P}/homeassistant/components/volvo/"
-	use w800rf32 || rm -r "${WORKDIR}/${P}/homeassistant/components/w800rf32/"
-	use wallbox || rm -r "${WORKDIR}/${P}/homeassistant/components/wallbox/"
-	use waqi || rm -r "${WORKDIR}/${P}/homeassistant/components/waqi/"
-	use waterfurnace || rm -r "${WORKDIR}/${P}/homeassistant/components/waterfurnace/"
-	use watergate || rm -r "${WORKDIR}/${P}/homeassistant/components/watergate/"
-	use watts || rm -r "${WORKDIR}/${P}/homeassistant/components/watts/"
-	use watttime || rm -r "${WORKDIR}/${P}/homeassistant/components/watttime/"
-	use wattwaechter || rm -r "${WORKDIR}/${P}/homeassistant/components/wattwaechter/"
-	use weatherflow || rm -r "${WORKDIR}/${P}/homeassistant/components/weatherflow/"
-	use weatherkit || rm -r "${WORKDIR}/${P}/homeassistant/components/weatherkit/"
-	use webdav || rm -r "${WORKDIR}/${P}/homeassistant/components/webdav/"
-	use webmin || rm -r "${WORKDIR}/${P}/homeassistant/components/webmin/"
-	use webostv || rm -r "${WORKDIR}/${P}/homeassistant/components/webostv/"
-	use weheat || rm -r "${WORKDIR}/${P}/homeassistant/components/weheat/"
-	use wemo || rm -r "${WORKDIR}/${P}/homeassistant/components/wemo/"
-	use whirlpool || rm -r "${WORKDIR}/${P}/homeassistant/components/whirlpool/"
-	use whois || rm -r "${WORKDIR}/${P}/homeassistant/components/whois/"
-	use wiffi || rm -r "${WORKDIR}/${P}/homeassistant/components/wiffi/"
-	use wiim || rm -r "${WORKDIR}/${P}/homeassistant/components/wiim/"
-	use wilight || rm -r "${WORKDIR}/${P}/homeassistant/components/wilight/"
-	use willow || rm -r "${WORKDIR}/${P}/homeassistant/components/willow/"
-	use wirelesstag || rm -r "${WORKDIR}/${P}/homeassistant/components/wirelesstag/"
-	use withings || rm -r "${WORKDIR}/${P}/homeassistant/components/withings/"
-	use wiz || rm -r "${WORKDIR}/${P}/homeassistant/components/wiz/"
-	use wled || rm -r "${WORKDIR}/${P}/homeassistant/components/wled/"
-	use wmspro || rm -r "${WORKDIR}/${P}/homeassistant/components/wmspro/"
-	use wolflink || rm -r "${WORKDIR}/${P}/homeassistant/components/wolflink/"
-	use workday || rm -r "${WORKDIR}/${P}/homeassistant/components/workday/"
-	use ws66i || rm -r "${WORKDIR}/${P}/homeassistant/components/ws66i/"
-	use wsdot || rm -r "${WORKDIR}/${P}/homeassistant/components/wsdot/"
-	use wyoming || rm -r "${WORKDIR}/${P}/homeassistant/components/wyoming/"
-	use xbox || rm -r "${WORKDIR}/${P}/homeassistant/components/xbox/"
-	use xeoma || rm -r "${WORKDIR}/${P}/homeassistant/components/xeoma/"
-	use xmpp || rm -r "${WORKDIR}/${P}/homeassistant/components/xmpp/"
-	use xs1 || rm -r "${WORKDIR}/${P}/homeassistant/components/xs1/"
-	use yale || rm -r "${WORKDIR}/${P}/homeassistant/components/yale/"
-	use yamaha || rm -r "${WORKDIR}/${P}/homeassistant/components/yamaha/"
-	use yardian || rm -r "${WORKDIR}/${P}/homeassistant/components/yardian/"
-	use yeelight || rm -r "${WORKDIR}/${P}/homeassistant/components/yeelight/"
-	use yeelightsunflower || rm -r "${WORKDIR}/${P}/homeassistant/components/yeelightsunflower/"
-	use yi || rm -r "${WORKDIR}/${P}/homeassistant/components/yi/"
-	use yolink || rm -r "${WORKDIR}/${P}/homeassistant/components/yolink/"
-	use yoto || rm -r "${WORKDIR}/${P}/homeassistant/components/yoto/"
-	use youless || rm -r "${WORKDIR}/${P}/homeassistant/components/youless/"
-	use youtube || rm -r "${WORKDIR}/${P}/homeassistant/components/youtube/"
-	use zabbix || rm -r "${WORKDIR}/${P}/homeassistant/components/zabbix/"
-	use zamg || rm -r "${WORKDIR}/${P}/homeassistant/components/zamg/"
-	use zeroconf || rm -r "${WORKDIR}/${P}/homeassistant/components/zeroconf/"
-	use zerproc || rm -r "${WORKDIR}/${P}/homeassistant/components/zerproc/"
-	use zeversolar || rm -r "${WORKDIR}/${P}/homeassistant/components/zeversolar/"
-	use zha || rm -r "${WORKDIR}/${P}/homeassistant/components/zha/"
-	use zimi || rm -r "${WORKDIR}/${P}/homeassistant/components/zimi/"
-	use zinvolt || rm -r "${WORKDIR}/${P}/homeassistant/components/zinvolt/"
-	use zoneminder || rm -r "${WORKDIR}/${P}/homeassistant/components/zoneminder/"
-	use zonneplan || rm -r "${WORKDIR}/${P}/homeassistant/components/zonneplan/"
+	use http || rm -r "${S}/homeassistant/components/http/" || die
+	use somfy || rm -r "${S}/homeassistant/components/somfy/" || die
+	use abode || rm -r "${S}/homeassistant/components/abode/" || die
+	use abrp || rm -r "${S}/homeassistant/components/abrp/" || die
+	use acaia || rm -r "${S}/homeassistant/components/acaia/" || die
+	use accuweather || rm -r "${S}/homeassistant/components/accuweather/" || die
+	use acmeda || rm -r "${S}/homeassistant/components/acmeda/" || die
+	use adax || rm -r "${S}/homeassistant/components/adax/" || die
+	use adguard || rm -r "${S}/homeassistant/components/adguard/" || die
+	use ads || rm -r "${S}/homeassistant/components/ads/" || die
+	use aemet || rm -r "${S}/homeassistant/components/aemet/" || die
+	use aerosmart || rm -r "${S}/homeassistant/components/aerosmart/" || die
+	use aftership || rm -r "${S}/homeassistant/components/aftership/" || die
+	use aidot || rm -r "${S}/homeassistant/components/aidot/" || die
+	use airgradient || rm -r "${S}/homeassistant/components/airgradient/" || die
+	use airly || rm -r "${S}/homeassistant/components/airly/" || die
+	use airnow || rm -r "${S}/homeassistant/components/airnow/" || die
+	use airobot || rm -r "${S}/homeassistant/components/airobot/" || die
+	use airos || rm -r "${S}/homeassistant/components/airos/" || die
+	use airpatrol || rm -r "${S}/homeassistant/components/airpatrol/" || die
+	use airq || rm -r "${S}/homeassistant/components/airq/" || die
+	use airthings || rm -r "${S}/homeassistant/components/airthings/" || die
+	use airtouch4 || rm -r "${S}/homeassistant/components/airtouch4/" || die
+	use airtouch5 || rm -r "${S}/homeassistant/components/airtouch5/" || die
+	use airvisual || rm -r "${S}/homeassistant/components/airvisual/" || die
+	use airzone || rm -r "${S}/homeassistant/components/airzone/" || die
+	use alarmdecoder || rm -r "${S}/homeassistant/components/alarmdecoder/" || die
+	use altruist || rm -r "${S}/homeassistant/components/altruist/" || die
+	use amberelectric || rm -r "${S}/homeassistant/components/amberelectric/" || die
+	use amcrest || rm -r "${S}/homeassistant/components/amcrest/" || die
+	use androidtv || rm -r "${S}/homeassistant/components/androidtv/" || die
+	use anova || rm -r "${S}/homeassistant/components/anova/" || die
+	use anthemav || rm -r "${S}/homeassistant/components/anthemav/" || die
+	use anthropic || rm -r "${S}/homeassistant/components/anthropic/" || die
+	use aosmith || rm -r "${S}/homeassistant/components/aosmith/" || die
+	use apcupsd || rm -r "${S}/homeassistant/components/apcupsd/" || die
+	use apprise || rm -r "${S}/homeassistant/components/apprise/" || die
+	use aprilaire || rm -r "${S}/homeassistant/components/aprilaire/" || die
+	use aprs || rm -r "${S}/homeassistant/components/aprs/" || die
+	use apsystems || rm -r "${S}/homeassistant/components/apsystems/" || die
+	use aquacell || rm -r "${S}/homeassistant/components/aquacell/" || die
+	use aqualogic || rm -r "${S}/homeassistant/components/aqualogic/" || die
+	use aquostv || rm -r "${S}/homeassistant/components/aquostv/" || die
+	use aqvify || rm -r "${S}/homeassistant/components/aqvify/" || die
+	use aranet || rm -r "${S}/homeassistant/components/aranet/" || die
+	use aruba || rm -r "${S}/homeassistant/components/aruba/" || die
+	use arve || rm -r "${S}/homeassistant/components/arve/" || die
+	use arwn || rm -r "${S}/homeassistant/components/arwn/" || die
+	use asuswrt || rm -r "${S}/homeassistant/components/asuswrt/" || die
+	use atag || rm -r "${S}/homeassistant/components/atag/" || die
+	use atome || rm -r "${S}/homeassistant/components/atome/" || die
+	use august || rm -r "${S}/homeassistant/components/august/" || die
+	use aurora || rm -r "${S}/homeassistant/components/aurora/" || die
+	use autarco || rm -r "${S}/homeassistant/components/autarco/" || die
+	use autoskope || rm -r "${S}/homeassistant/components/autoskope/" || die
+	use avea || rm -r "${S}/homeassistant/components/avea/" || die
+	use awair || rm -r "${S}/homeassistant/components/awair/" || die
+	use aws || rm -r "${S}/homeassistant/components/aws/" || die
+	use axis || rm -r "${S}/homeassistant/components/axis/" || die
+	use backup || rm -r "${S}/homeassistant/components/backup/" || die
+	use baf || rm -r "${S}/homeassistant/components/baf/" || die
+	use baidu || rm -r "${S}/homeassistant/components/baidu/" || die
+	use balboa || rm -r "${S}/homeassistant/components/balboa/" || die
+	use bbox || rm -r "${S}/homeassistant/components/bbox/" || die
+	use besen || rm -r "${S}/homeassistant/components/besen/" || die
+	use bitcoin || rm -r "${S}/homeassistant/components/bitcoin/" || die
+	use bitvis || rm -r "${S}/homeassistant/components/bitvis/" || die
+	use bizkaibus || rm -r "${S}/homeassistant/components/bizkaibus/" || die
+	use blackbird || rm -r "${S}/homeassistant/components/blackbird/" || die
+	use blebox || rm -r "${S}/homeassistant/components/blebox/" || die
+	use blink || rm -r "${S}/homeassistant/components/blink/" || die
+	use blockchain || rm -r "${S}/homeassistant/components/blockchain/" || die
+	use bluemaestro || rm -r "${S}/homeassistant/components/bluemaestro/" || die
+	use bluesound || rm -r "${S}/homeassistant/components/bluesound/" || die
+	use bluetooth || rm -r "${S}/homeassistant/components/bluetooth/" || die
+	use bond || rm -r "${S}/homeassistant/components/bond/" || die
+	use braviatv || rm -r "${S}/homeassistant/components/braviatv/" || die
+	use bring || rm -r "${S}/homeassistant/components/bring/" || die
+	use broadlink || rm -r "${S}/homeassistant/components/broadlink/" || die
+	use brother || rm -r "${S}/homeassistant/components/brother/" || die
+	use brottsplatskartan || rm -r "${S}/homeassistant/components/brottsplatskartan/" || die
+	use brunt || rm -r "${S}/homeassistant/components/brunt/" || die
+	use bsblan || rm -r "${S}/homeassistant/components/bsblan/" || die
+	use bthome || rm -r "${S}/homeassistant/components/bthome/" || die
+	use buienradar || rm -r "${S}/homeassistant/components/buienradar/" || die
+	use caldav || rm -r "${S}/homeassistant/components/caldav/" || die
+	use camera || rm -r "${S}/homeassistant/components/camera/" || die
+	use canary || rm -r "${S}/homeassistant/components/canary/" || die
+	use cast || rm -r "${S}/homeassistant/components/cast/" || die
+	use ccm15 || rm -r "${S}/homeassistant/components/ccm15/" || die
+	use centriconnect || rm -r "${S}/homeassistant/components/centriconnect/" || die
+	use channels || rm -r "${S}/homeassistant/components/channels/" || die
+	use chirpstack || rm -r "${S}/homeassistant/components/chirpstack/" || die
+	use citybikes || rm -r "${S}/homeassistant/components/citybikes/" || die
+	use cloudflare || rm -r "${S}/homeassistant/components/cloudflare/" || die
+	use cloud || rm -r "${S}/homeassistant/components/cloud/" || die
+	use cmus || rm -r "${S}/homeassistant/components/cmus/" || die
+	use co2signal || rm -r "${S}/homeassistant/components/co2signal/" || die
+	use coinbase || rm -r "${S}/homeassistant/components/coinbase/" || die
+	use comelit || rm -r "${S}/homeassistant/components/comelit/" || die
+	use comfoconnect || rm -r "${S}/homeassistant/components/comfoconnect/" || die
+	use compensation || rm -r "${S}/homeassistant/components/compensation/" || die
+	use compit || rm -r "${S}/homeassistant/components/compit/" || die
+	use concord232 || rm -r "${S}/homeassistant/components/concord232/" || die
+	use control4 || rm -r "${S}/homeassistant/components/control4/" || die
+	use conversation || rm -r "${S}/homeassistant/components/conversation/" || die
+	use cookidoo || rm -r "${S}/homeassistant/components/cookidoo/" || die
+	use coolmaster || rm -r "${S}/homeassistant/components/coolmaster/" || die
+	use cpuspeed || rm -r "${S}/homeassistant/components/cpuspeed/" || die
+	use cync || rm -r "${S}/homeassistant/components/cync/" || die
+	use daikin || rm -r "${S}/homeassistant/components/daikin/" || die
+	use datadog || rm -r "${S}/homeassistant/components/datadog/" || die
+	use deako || rm -r "${S}/homeassistant/components/deako/" || die
+	use debugpy || rm -r "${S}/homeassistant/components/debugpy/" || die
+	use deconz || rm -r "${S}/homeassistant/components/deconz/" || die
+	use delijn || rm -r "${S}/homeassistant/components/delijn/" || die
+	use deluge || rm -r "${S}/homeassistant/components/deluge/" || die
+	use denonavr || rm -r "${S}/homeassistant/components/denonavr/" || die
+	use devialet || rm -r "${S}/homeassistant/components/devialet/" || die
+	use dexcom || rm -r "${S}/homeassistant/components/dexcom/" || die
+	use dhcp || rm -r "${S}/homeassistant/components/dhcp/" || die
+	use directv || rm -r "${S}/homeassistant/components/directv/" || die
+	use discogs || rm -r "${S}/homeassistant/components/discogs/" || die
+	use discord || rm -r "${S}/homeassistant/components/discord/" || die
+	use discovergy || rm -r "${S}/homeassistant/components/discovergy/" || die
+	use dlink || rm -r "${S}/homeassistant/components/dlink/" || die
+	use dnsip || rm -r "${S}/homeassistant/components/dnsip/" || die
+	use doods || rm -r "${S}/homeassistant/components/doods/" || die
+	use doorbird || rm -r "${S}/homeassistant/components/doorbird/" || die
+	use dropbox || rm -r "${S}/homeassistant/components/dropbox/" || die
+	use droplet || rm -r "${S}/homeassistant/components/droplet/" || die
+	use dsmr || rm -r "${S}/homeassistant/components/dsmr/" || die
+	use duco || rm -r "${S}/homeassistant/components/duco/" || die
+	use dunehd || rm -r "${S}/homeassistant/components/dunehd/" || die
+	use duotecno || rm -r "${S}/homeassistant/components/duotecno/" || die
+	use dynalite || rm -r "${S}/homeassistant/components/dynalite/" || die
+	use eafm || rm -r "${S}/homeassistant/components/eafm/" || die
+	use easyenergy || rm -r "${S}/homeassistant/components/easyenergy/" || die
+	use ebox || rm -r "${S}/homeassistant/components/ebox/" || die
+	use ebusd || rm -r "${S}/homeassistant/components/ebusd/" || die
+	use ecobee || rm -r "${S}/homeassistant/components/ecobee/" || die
+	use ecoforest || rm -r "${S}/homeassistant/components/ecoforest/" || die
+	use econet || rm -r "${S}/homeassistant/components/econet/" || die
+	use ecosmart || rm -r "${S}/homeassistant/components/ecosmart/" || die
+	use ecovacs || rm -r "${S}/homeassistant/components/ecovacs/" || die
+	use ecowitt || rm -r "${S}/homeassistant/components/ecowitt/" || die
+	use edimax || rm -r "${S}/homeassistant/components/edimax/" || die
+	use edl21 || rm -r "${S}/homeassistant/components/edl21/" || die
+	use efergy || rm -r "${S}/homeassistant/components/efergy/" || die
+	use egardia || rm -r "${S}/homeassistant/components/egardia/" || die
+	use egauge || rm -r "${S}/homeassistant/components/egauge/" || die
+	use eheimdigital || rm -r "${S}/homeassistant/components/eheimdigital/" || die
+	use ekeybionyx || rm -r "${S}/homeassistant/components/ekeybionyx/" || die
+	use electrasmart || rm -r "${S}/homeassistant/components/electrasmart/" || die
+	use elevenlabs || rm -r "${S}/homeassistant/components/elevenlabs/" || die
+	use elgato || rm -r "${S}/homeassistant/components/elgato/" || die
+	use elkm1 || rm -r "${S}/homeassistant/components/elkm1/" || die
+	use elmax || rm -r "${S}/homeassistant/components/elmax/" || die
+	use elvia || rm -r "${S}/homeassistant/components/elvia/" || die
+	use elv || rm -r "${S}/homeassistant/components/elv/" || die
+	use emby || rm -r "${S}/homeassistant/components/emby/" || die
+	use emoncms || rm -r "${S}/homeassistant/components/emoncms/" || die
+	use emonitor || rm -r "${S}/homeassistant/components/emonitor/" || die
+	use energieleser || rm -r "${S}/homeassistant/components/energieleser/" || die
+	use energyid || rm -r "${S}/homeassistant/components/energyid/" || die
+	use energyzero || rm -r "${S}/homeassistant/components/energyzero/" || die
+	use enigma2 || rm -r "${S}/homeassistant/components/enigma2/" || die
+	use enocean || rm -r "${S}/homeassistant/components/enocean/" || die
+	use envisalink || rm -r "${S}/homeassistant/components/envisalink/" || die
+	use ephember || rm -r "${S}/homeassistant/components/ephember/" || die
+	use epion || rm -r "${S}/homeassistant/components/epion/" || die
+	use epson || rm -r "${S}/homeassistant/components/epson/" || die
+	use eq3btsmart || rm -r "${S}/homeassistant/components/eq3btsmart/" || die
+	use escea || rm -r "${S}/homeassistant/components/escea/" || die
+	use esphome || rm -r "${S}/homeassistant/components/esphome/" || die
+	use essent || rm -r "${S}/homeassistant/components/essent/" || die
+	use eufy || rm -r "${S}/homeassistant/components/eufy/" || die
+	use everlights || rm -r "${S}/homeassistant/components/everlights/" || die
+	use evohome || rm -r "${S}/homeassistant/components/evohome/" || die
+	use ezviz || rm -r "${S}/homeassistant/components/ezviz/" || die
+	use familyhub || rm -r "${S}/homeassistant/components/familyhub/" || die
+	use fastdotcom || rm -r "${S}/homeassistant/components/fastdotcom/" || die
+	use feedreader || rm -r "${S}/homeassistant/components/feedreader/" || die
+	use ffmpeg || rm -r "${S}/homeassistant/components/ffmpeg/" || die
+	use fibaro || rm -r "${S}/homeassistant/components/fibaro/" || die
+	use fido || rm -r "${S}/homeassistant/components/fido/" || die
+	use file || rm -r "${S}/homeassistant/components/file/" || die
+	use fing || rm -r "${S}/homeassistant/components/fing/" || die
+	use fints || rm -r "${S}/homeassistant/components/fints/" || die
+	use fireservicerota || rm -r "${S}/homeassistant/components/fireservicerota/" || die
+	use firmata || rm -r "${S}/homeassistant/components/firmata/" || die
+	use fivem || rm -r "${S}/homeassistant/components/fivem/" || die
+	use fixer || rm -r "${S}/homeassistant/components/fixer/" || die
+	use fjaraskupan || rm -r "${S}/homeassistant/components/fjaraskupan/" || die
+	use fleetgo || rm -r "${S}/homeassistant/components/fleetgo/" || die
+	use flexit || rm -r "${S}/homeassistant/components/flexit/" || die
+	use flic || rm -r "${S}/homeassistant/components/flic/" || die
+	use flo || rm -r "${S}/homeassistant/components/flo/" || die
+	use flume || rm -r "${S}/homeassistant/components/flume/" || die
+	use fluss || rm -r "${S}/homeassistant/components/fluss/" || die
+	use foobot || rm -r "${S}/homeassistant/components/foobot/" || die
+	use foreca || rm -r "${S}/homeassistant/components/foreca/" || die
+	use fortios || rm -r "${S}/homeassistant/components/fortios/" || die
+	use foscam || rm -r "${S}/homeassistant/components/foscam/" || die
+	use freebox || rm -r "${S}/homeassistant/components/freebox/" || die
+	use freedompro || rm -r "${S}/homeassistant/components/freedompro/" || die
+	use freshr || rm -r "${S}/homeassistant/components/freshr/" || die
+	use fritzbox || rm -r "${S}/homeassistant/components/fritzbox/" || die
+	use fritz || rm -r "${S}/homeassistant/components/fritz/" || die
+	use fronius || rm -r "${S}/homeassistant/components/fronius/" || die
+	use frontend || rm -r "${S}/homeassistant/components/frontend/" || die
+	use fumis || rm -r "${S}/homeassistant/components/fumis/" || die
+	use futurenow || rm -r "${S}/homeassistant/components/futurenow/" || die
+	use fyta || rm -r "${S}/homeassistant/components/fyta/" || die
+	use gatus || rm -r "${S}/homeassistant/components/gatus/" || die
+	use gc100 || rm -r "${S}/homeassistant/components/gc100/" || die
+	use gdacs || rm -r "${S}/homeassistant/components/gdacs/" || die
+	use generic || rm -r "${S}/homeassistant/components/generic/" || die
+	use geniushub || rm -r "${S}/homeassistant/components/geniushub/" || die
+	use geocaching || rm -r "${S}/homeassistant/components/geocaching/" || die
+	use ghost || rm -r "${S}/homeassistant/components/ghost/" || die
+	use gios || rm -r "${S}/homeassistant/components/gios/" || die
+	use github || rm -r "${S}/homeassistant/components/github/" || die
+	use glances || rm -r "${S}/homeassistant/components/glances/" || die
+	use go2rtc || rm -r "${S}/homeassistant/components/go2rtc/" || die
+	use goalzero || rm -r "${S}/homeassistant/components/goalzero/" || die
+	use gogogate2 || rm -r "${S}/homeassistant/components/gogogate2/" || die
+	use goodwe || rm -r "${S}/homeassistant/components/goodwe/" || die
+	use google || rm -r "${S}/homeassistant/components/google/" || die
+	use gpsd || rm -r "${S}/homeassistant/components/gpsd/" || die
+	use gree || rm -r "${S}/homeassistant/components/gree/" || die
+	use greencell || rm -r "${S}/homeassistant/components/greencell/" || die
+	use gtfs || rm -r "${S}/homeassistant/components/gtfs/" || die
+	use guardian || rm -r "${S}/homeassistant/components/guardian/" || die
+	use guntamatic || rm -r "${S}/homeassistant/components/guntamatic/" || die
+	use habitica || rm -r "${S}/homeassistant/components/habitica/" || die
+	use hanna || rm -r "${S}/homeassistant/components/hanna/" || die
+	use harbor || rm -r "${S}/homeassistant/components/harbor/" || die
+	use hardware || rm -r "${S}/homeassistant/components/hardware/" || die
+	use harmony || rm -r "${S}/homeassistant/components/harmony/" || die
+	use hassio || rm -r "${S}/homeassistant/components/hassio/" || die
+	use hdfury || rm -r "${S}/homeassistant/components/hdfury/" || die
+	use heatmiser || rm -r "${S}/homeassistant/components/heatmiser/" || die
+	use hegel || rm -r "${S}/homeassistant/components/hegel/" || die
+	use helty || rm -r "${S}/homeassistant/components/helty/" || die
+	use heos || rm -r "${S}/homeassistant/components/heos/" || die
+	use hikvisioncam || rm -r "${S}/homeassistant/components/hikvisioncam/" || die
+	use hikvision || rm -r "${S}/homeassistant/components/hikvision/" || die
+	use hive || rm -r "${S}/homeassistant/components/hive/" || die
+	use hko || rm -r "${S}/homeassistant/components/hko/" || die
+	use holiday || rm -r "${S}/homeassistant/components/holiday/" || die
+	use homee || rm -r "${S}/homeassistant/components/homee/" || die
+	use homekit || rm -r "${S}/homeassistant/components/homekit/" || die
+	use homematic || rm -r "${S}/homeassistant/components/homematic/" || die
+	use homevolt || rm -r "${S}/homeassistant/components/homevolt/" || die
+	use homewizard || rm -r "${S}/homeassistant/components/homewizard/" || die
+	use homeworks || rm -r "${S}/homeassistant/components/homeworks/" || die
+	use honeywell || rm -r "${S}/homeassistant/components/honeywell/" || die
+	use horizon || rm -r "${S}/homeassistant/components/horizon/" || die
+	use hortimax || rm -r "${S}/homeassistant/components/hortimax/" || die
+	use hotspring || rm -r "${S}/homeassistant/components/hotspring/" || die
+	use html5 || rm -r "${S}/homeassistant/components/html5/" || die
+	use hue || rm -r "${S}/homeassistant/components/hue/" || die
+	use huisbaasje || rm -r "${S}/homeassistant/components/huisbaasje/" || die
+	use huum || rm -r "${S}/homeassistant/components/huum/" || die
+	use hydrawise || rm -r "${S}/homeassistant/components/hydrawise/" || die
+	use hyperion || rm -r "${S}/homeassistant/components/hyperion/" || die
+	use hypontech || rm -r "${S}/homeassistant/components/hypontech/" || die
+	use ialarm || rm -r "${S}/homeassistant/components/ialarm/" || die
+	use iammeter || rm -r "${S}/homeassistant/components/iammeter/" || die
+	use iaqualink || rm -r "${S}/homeassistant/components/iaqualink/" || die
+	use ibeacon || rm -r "${S}/homeassistant/components/ibeacon/" || die
+	use icloud || rm -r "${S}/homeassistant/components/icloud/" || die
+	use ifttt || rm -r "${S}/homeassistant/components/ifttt/" || die
+	use iglo || rm -r "${S}/homeassistant/components/iglo/" || die
+	use igloohome || rm -r "${S}/homeassistant/components/igloohome/" || die
+	use ihc || rm -r "${S}/homeassistant/components/ihc/" || die
+	use imap || rm -r "${S}/homeassistant/components/imap/" || die
+	use immich || rm -r "${S}/homeassistant/components/immich/" || die
+	use imou || rm -r "${S}/homeassistant/components/imou/" || die
+	use incomfort || rm -r "${S}/homeassistant/components/incomfort/" || die
+	use indevolt || rm -r "${S}/homeassistant/components/indevolt/" || die
+	use inels || rm -r "${S}/homeassistant/components/inels/" || die
+	use influxdb || rm -r "${S}/homeassistant/components/influxdb/" || die
+	use infrared || rm -r "${S}/homeassistant/components/infrared/" || die
+	use inkbird || rm -r "${S}/homeassistant/components/inkbird/" || die
+	use insteon || rm -r "${S}/homeassistant/components/insteon/" || die
+	use intelliclima || rm -r "${S}/homeassistant/components/intelliclima/" || die
+	use intellifire || rm -r "${S}/homeassistant/components/intellifire/" || die
+	use intesishome || rm -r "${S}/homeassistant/components/intesishome/" || die
+	use iometer || rm -r "${S}/homeassistant/components/iometer/" || die
+	use iotawatt || rm -r "${S}/homeassistant/components/iotawatt/" || die
+	use iotty || rm -r "${S}/homeassistant/components/iotty/" || die
+	use iperf3 || rm -r "${S}/homeassistant/components/iperf3/" || die
+	use ipma || rm -r "${S}/homeassistant/components/ipma/" || die
+	use ipp || rm -r "${S}/homeassistant/components/ipp/" || die
+	use iqvia || rm -r "${S}/homeassistant/components/iqvia/" || die
+	use isal || rm -r "${S}/homeassistant/components/isal/" || die
+	use iskra || rm -r "${S}/homeassistant/components/iskra/" || die
+	use iss || rm -r "${S}/homeassistant/components/iss/" || die
+	use isy994 || rm -r "${S}/homeassistant/components/isy994/" || die
+	use itach || rm -r "${S}/homeassistant/components/itach/" || die
+	use ituran || rm -r "${S}/homeassistant/components/ituran/" || die
+	use izone || rm -r "${S}/homeassistant/components/izone/" || die
+	use jellyfin || rm -r "${S}/homeassistant/components/jellyfin/" || die
+	use justnimbus || rm -r "${S}/homeassistant/components/justnimbus/" || die
+	use kaiterra || rm -r "${S}/homeassistant/components/kaiterra/" || die
+	use kaleidescape || rm -r "${S}/homeassistant/components/kaleidescape/" || die
+	use karakeep || rm -r "${S}/homeassistant/components/karakeep/" || die
+	use keba || rm -r "${S}/homeassistant/components/keba/" || die
+	use kef || rm -r "${S}/homeassistant/components/kef/" || die
+	use kegtron || rm -r "${S}/homeassistant/components/kegtron/" || die
+	use kiosker || rm -r "${S}/homeassistant/components/kiosker/" || die
+	use kira || rm -r "${S}/homeassistant/components/kira/" || die
+	use kiwi || rm -r "${S}/homeassistant/components/kiwi/" || die
+	use kmtronic || rm -r "${S}/homeassistant/components/kmtronic/" || die
+	use knocki || rm -r "${S}/homeassistant/components/knocki/" || die
+	use knx || rm -r "${S}/homeassistant/components/knx/" || die
+	use kodi || rm -r "${S}/homeassistant/components/kodi/" || die
+	use kraken || rm -r "${S}/homeassistant/components/kraken/" || die
+	use kulersky || rm -r "${S}/homeassistant/components/kulersky/" || die
+	use kwb || rm -r "${S}/homeassistant/components/kwb/" || die
+	use lacrosse || rm -r "${S}/homeassistant/components/lacrosse/" || die
+	use lamarzocco || rm -r "${S}/homeassistant/components/lamarzocco/" || die
+	use lametric || rm -r "${S}/homeassistant/components/lametric/" || die
+	use lastfm || rm -r "${S}/homeassistant/components/lastfm/" || die
+	use laundrify || rm -r "${S}/homeassistant/components/laundrify/" || die
+	use lcn || rm -r "${S}/homeassistant/components/lcn/" || die
+	use leaone || rm -r "${S}/homeassistant/components/leaone/" || die
+	use lektrico || rm -r "${S}/homeassistant/components/lektrico/" || die
+	use letpot || rm -r "${S}/homeassistant/components/letpot/" || die
+	use librenms || rm -r "${S}/homeassistant/components/librenms/" || die
+	use libresync || rm -r "${S}/homeassistant/components/libresync/" || die
+	use lichess || rm -r "${S}/homeassistant/components/lichess/" || die
+	use lidarr || rm -r "${S}/homeassistant/components/lidarr/" || die
+	use liebherr || rm -r "${S}/homeassistant/components/liebherr/" || die
+	use lifx || rm -r "${S}/homeassistant/components/lifx/" || die
+	use lightwave || rm -r "${S}/homeassistant/components/lightwave/" || die
+	use limitlessled || rm -r "${S}/homeassistant/components/limitlessled/" || die
+	use linkplay || rm -r "${S}/homeassistant/components/linkplay/" || die
+	use litejet || rm -r "${S}/homeassistant/components/litejet/" || die
+	use litellm || rm -r "${S}/homeassistant/components/litellm/" || die
+	use litterrobot || rm -r "${S}/homeassistant/components/litterrobot/" || die
+	use livisi || rm -r "${S}/homeassistant/components/livisi/" || die
+	use lojack || rm -r "${S}/homeassistant/components/lojack/" || die
+	use lookin || rm -r "${S}/homeassistant/components/lookin/" || die
+	use loqed || rm -r "${S}/homeassistant/components/loqed/" || die
+	use lorawan || rm -r "${S}/homeassistant/components/lorawan/" || die
+	use luci || rm -r "${S}/homeassistant/components/luci/" || die
+	use luftdaten || rm -r "${S}/homeassistant/components/luftdaten/" || die
+	use lunatone || rm -r "${S}/homeassistant/components/lunatone/" || die
+	use lupusec || rm -r "${S}/homeassistant/components/lupusec/" || die
+	use lutron || rm -r "${S}/homeassistant/components/lutron/" || die
+	use lw12wifi || rm -r "${S}/homeassistant/components/lw12wifi/" || die
+	use lyngdorf || rm -r "${S}/homeassistant/components/lyngdorf/" || die
+	use lyric || rm -r "${S}/homeassistant/components/lyric/" || die
+	use madvr || rm -r "${S}/homeassistant/components/madvr/" || die
+	use mailgun || rm -r "${S}/homeassistant/components/mailgun/" || die
+	use marketplace || rm -r "${S}/homeassistant/components/marketplace/" || die
+	use marytts || rm -r "${S}/homeassistant/components/marytts/" || die
+	use mastodon || rm -r "${S}/homeassistant/components/mastodon/" || die
+	use matrix || rm -r "${S}/homeassistant/components/matrix/" || die
+	use matter || rm -r "${S}/homeassistant/components/matter/" || die
+	use maxcube || rm -r "${S}/homeassistant/components/maxcube/" || die
+	use mcp || rm -r "${S}/homeassistant/components/mcp/" || die
+	use mealie || rm -r "${S}/homeassistant/components/mealie/" || die
+	use meater || rm -r "${S}/homeassistant/components/meater/" || die
+	use mediaroom || rm -r "${S}/homeassistant/components/mediaroom/" || die
+	use melcloud || rm -r "${S}/homeassistant/components/melcloud/" || die
+	use melissa || rm -r "${S}/homeassistant/components/melissa/" || die
+	use melnor || rm -r "${S}/homeassistant/components/melnor/" || die
+	use meraki || rm -r "${S}/homeassistant/components/meraki/" || die
+	use meteoalarm || rm -r "${S}/homeassistant/components/meteoalarm/" || die
+	use meteoclimatic || rm -r "${S}/homeassistant/components/meteoclimatic/" || die
+	use met || rm -r "${S}/homeassistant/components/met/" || die
+	use metoffice || rm -r "${S}/homeassistant/components/metoffice/" || die
+	use mfi || rm -r "${S}/homeassistant/components/mfi/" || die
+	use microbees || rm -r "${S}/homeassistant/components/microbees/" || die
+	use microsoft || rm -r "${S}/homeassistant/components/microsoft/" || die
+	use midea || rm -r "${S}/homeassistant/components/midea/" || die
+	use miele || rm -r "${S}/homeassistant/components/miele/" || die
+	use mikrotik || rm -r "${S}/homeassistant/components/mikrotik/" || die
+	use mill || rm -r "${S}/homeassistant/components/mill/" || die
+	use minio || rm -r "${S}/homeassistant/components/minio/" || die
+	use moat || rm -r "${S}/homeassistant/components/moat/" || die
+	use mochad || rm -r "${S}/homeassistant/components/mochad/" || die
+	use modbus || rm -r "${S}/homeassistant/components/modbus/" || die
+	use monoprice || rm -r "${S}/homeassistant/components/monoprice/" || die
+	use monzo || rm -r "${S}/homeassistant/components/monzo/" || die
+	use mopeka || rm -r "${S}/homeassistant/components/mopeka/" || die
+	use motioneye || rm -r "${S}/homeassistant/components/motioneye/" || die
+	use motionmount || rm -r "${S}/homeassistant/components/motionmount/" || die
+	use mpd || rm -r "${S}/homeassistant/components/mpd/" || die
+	use mqtt || rm -r "${S}/homeassistant/components/mqtt/" || die
+	use mta || rm -r "${S}/homeassistant/components/mta/" || die
+	use mullvad || rm -r "${S}/homeassistant/components/mullvad/" || die
+	use mutesync || rm -r "${S}/homeassistant/components/mutesync/" || die
+	use mvglive || rm -r "${S}/homeassistant/components/mvglive/" || die
+	use myneomitis || rm -r "${S}/homeassistant/components/myneomitis/" || die
+	use mysensors || rm -r "${S}/homeassistant/components/mysensors/" || die
+	use mystrom || rm -r "${S}/homeassistant/components/mystrom/" || die
+	use mythicbeastsdns || rm -r "${S}/homeassistant/components/mythicbeastsdns/" || die
+	use myuplink || rm -r "${S}/homeassistant/components/myuplink/" || die
+	use nad || rm -r "${S}/homeassistant/components/nad/" || die
+	use nam || rm -r "${S}/homeassistant/components/nam/" || die
+	use nanoleaf || rm -r "${S}/homeassistant/components/nanoleaf/" || die
+	use nasweb || rm -r "${S}/homeassistant/components/nasweb/" || die
+	use neato || rm -r "${S}/homeassistant/components/neato/" || die
+	use neopool || rm -r "${S}/homeassistant/components/neopool/" || die
+	use nest || rm -r "${S}/homeassistant/components/nest/" || die
+	use netatmo || rm -r "${S}/homeassistant/components/netatmo/" || die
+	use netdata || rm -r "${S}/homeassistant/components/netdata/" || die
+	use netgear || rm -r "${S}/homeassistant/components/netgear/" || die
+	use netio || rm -r "${S}/homeassistant/components/netio/" || die
+	use network || rm -r "${S}/homeassistant/components/network/" || die
+	use nexblue || rm -r "${S}/homeassistant/components/nexblue/" || die
+	use nexia || rm -r "${S}/homeassistant/components/nexia/" || die
+	use nextbus || rm -r "${S}/homeassistant/components/nextbus/" || die
+	use nextcloud || rm -r "${S}/homeassistant/components/nextcloud/" || die
+	use nextdns || rm -r "${S}/homeassistant/components/nextdns/" || die
+	use nfandroidtv || rm -r "${S}/homeassistant/components/nfandroidtv/" || die
+	use nightscout || rm -r "${S}/homeassistant/components/nightscout/" || die
+	use nilu || rm -r "${S}/homeassistant/components/nilu/" || die
+	use nina || rm -r "${S}/homeassistant/components/nina/" || die
+	use nmbs || rm -r "${S}/homeassistant/components/nmbs/" || die
+	use nordpool || rm -r "${S}/homeassistant/components/nordpool/" || die
+	use notion || rm -r "${S}/homeassistant/components/notion/" || die
+	use nrgkick || rm -r "${S}/homeassistant/components/nrgkick/" || die
+	use ntfy || rm -r "${S}/homeassistant/components/ntfy/" || die
+	use nuheat || rm -r "${S}/homeassistant/components/nuheat/" || die
+	use nuki || rm -r "${S}/homeassistant/components/nuki/" || die
+	use numato || rm -r "${S}/homeassistant/components/numato/" || die
+	use nut || rm -r "${S}/homeassistant/components/nut/" || die
+	use nws || rm -r "${S}/homeassistant/components/nws/" || die
+	use nx584 || rm -r "${S}/homeassistant/components/nx584/" || die
+	use nzbget || rm -r "${S}/homeassistant/components/nzbget/" || die
+	use obihai || rm -r "${S}/homeassistant/components/obihai/" || die
+	use octoprint || rm -r "${S}/homeassistant/components/octoprint/" || die
+	use oem || rm -r "${S}/homeassistant/components/oem/" || die
+	use ohmconnect || rm -r "${S}/homeassistant/components/ohmconnect/" || die
+	use ohme || rm -r "${S}/homeassistant/components/ohme/" || die
+	use ollama || rm -r "${S}/homeassistant/components/ollama/" || die
+	use ombi || rm -r "${S}/homeassistant/components/ombi/" || die
+	use omie || rm -r "${S}/homeassistant/components/omie/" || die
+	use omnilogic || rm -r "${S}/homeassistant/components/omnilogic/" || die
+	use onedrive || rm -r "${S}/homeassistant/components/onedrive/" || die
+	use onewire || rm -r "${S}/homeassistant/components/onewire/" || die
+	use onkyo || rm -r "${S}/homeassistant/components/onkyo/" || die
+	use onvif || rm -r "${S}/homeassistant/components/onvif/" || die
+	use opendisplay || rm -r "${S}/homeassistant/components/opendisplay/" || die
+	use openerz || rm -r "${S}/homeassistant/components/openerz/" || die
+	use openevse || rm -r "${S}/homeassistant/components/openevse/" || die
+	use openexchangerates || rm -r "${S}/homeassistant/components/openexchangerates/" || die
+	use opengarage || rm -r "${S}/homeassistant/components/opengarage/" || die
+	use openhome || rm -r "${S}/homeassistant/components/openhome/" || die
+	use openrgb || rm -r "${S}/homeassistant/components/openrgb/" || die
+	use opensensemap || rm -r "${S}/homeassistant/components/opensensemap/" || die
+	use opensky || rm -r "${S}/homeassistant/components/opensky/" || die
+	use openuv || rm -r "${S}/homeassistant/components/openuv/" || die
+	use openweathermap || rm -r "${S}/homeassistant/components/openweathermap/" || die
+	use opnsense || rm -r "${S}/homeassistant/components/opnsense/" || die
+	use opower || rm -r "${S}/homeassistant/components/opower/" || die
+	use opple || rm -r "${S}/homeassistant/components/opple/" || die
+	use oralb || rm -r "${S}/homeassistant/components/oralb/" || die
+	use orvibo || rm -r "${S}/homeassistant/components/orvibo/" || die
+	use osoenergy || rm -r "${S}/homeassistant/components/osoenergy/" || die
+	use osramlightify || rm -r "${S}/homeassistant/components/osramlightify/" || die
+	use otbr || rm -r "${S}/homeassistant/components/otbr/" || die
+	use otp || rm -r "${S}/homeassistant/components/otp/" || die
+	use ourgroceries || rm -r "${S}/homeassistant/components/ourgroceries/" || die
+	use overkiz || rm -r "${S}/homeassistant/components/overkiz/" || die
+	use overseerr || rm -r "${S}/homeassistant/components/overseerr/" || die
+	use owntracks || rm -r "${S}/homeassistant/components/owntracks/" || die
+	use palazzetti || rm -r "${S}/homeassistant/components/palazzetti/" || die
+	use peblar || rm -r "${S}/homeassistant/components/peblar/" || die
+	use peco || rm -r "${S}/homeassistant/components/peco/" || die
+	use pencom || rm -r "${S}/homeassistant/components/pencom/" || die
+	use pglab || rm -r "${S}/homeassistant/components/pglab/" || die
+	use picnic || rm -r "${S}/homeassistant/components/picnic/" || die
+	use picotts || rm -r "${S}/homeassistant/components/picotts/" || die
+	use ping || rm -r "${S}/homeassistant/components/ping/" || die
+	use pjlink || rm -r "${S}/homeassistant/components/pjlink/" || die
+	use plaato || rm -r "${S}/homeassistant/components/plaato/" || die
+	use plex || rm -r "${S}/homeassistant/components/plex/" || die
+	use plugwise || rm -r "${S}/homeassistant/components/plugwise/" || die
+	use pocketcasts || rm -r "${S}/homeassistant/components/pocketcasts/" || die
+	use point || rm -r "${S}/homeassistant/components/point/" || die
+	use pooldose || rm -r "${S}/homeassistant/components/pooldose/" || die
+	use poolsense || rm -r "${S}/homeassistant/components/poolsense/" || die
+	use portainer || rm -r "${S}/homeassistant/components/portainer/" || die
+	use powerfox || rm -r "${S}/homeassistant/components/powerfox/" || die
+	use powerwall || rm -r "${S}/homeassistant/components/powerwall/" || die
+	use prana || rm -r "${S}/homeassistant/components/prana/" || die
+	use profiler || rm -r "${S}/homeassistant/components/profiler/" || die
+	use progettihwsw || rm -r "${S}/homeassistant/components/progettihwsw/" || die
+	use proliphix || rm -r "${S}/homeassistant/components/proliphix/" || die
+	use prometheus || rm -r "${S}/homeassistant/components/prometheus/" || die
+	use prosegur || rm -r "${S}/homeassistant/components/prosegur/" || die
+	use prowl || rm -r "${S}/homeassistant/components/prowl/" || die
+	use proxmoxve || rm -r "${S}/homeassistant/components/proxmoxve/" || die
+	use proxy || rm -r "${S}/homeassistant/components/proxy/" || die
+	use prusalink || rm -r "${S}/homeassistant/components/prusalink/" || die
+	use ps4 || rm -r "${S}/homeassistant/components/ps4/" || die
+	use ptdevices || rm -r "${S}/homeassistant/components/ptdevices/" || die
+	use pterodactyl || rm -r "${S}/homeassistant/components/pterodactyl/" || die
+	use purpleair || rm -r "${S}/homeassistant/components/purpleair/" || die
+	use pushbullet || rm -r "${S}/homeassistant/components/pushbullet/" || die
+	use pushover || rm -r "${S}/homeassistant/components/pushover/" || die
+	use pvoutput || rm -r "${S}/homeassistant/components/pvoutput/" || die
+	use pyload || rm -r "${S}/homeassistant/components/pyload/" || die
+	use qbittorrent || rm -r "${S}/homeassistant/components/qbittorrent/" || die
+	use qbus || rm -r "${S}/homeassistant/components/qbus/" || die
+	use qingping || rm -r "${S}/homeassistant/components/qingping/" || die
+	use qnap || rm -r "${S}/homeassistant/components/qnap/" || die
+	use qrcode || rm -r "${S}/homeassistant/components/qrcode/" || die
+	use qwikswitch || rm -r "${S}/homeassistant/components/qwikswitch/" || die
+	use rabbitair || rm -r "${S}/homeassistant/components/rabbitair/" || die
+	use rachio || rm -r "${S}/homeassistant/components/rachio/" || die
+	use radarr || rm -r "${S}/homeassistant/components/radarr/" || die
+	use radiotherm || rm -r "${S}/homeassistant/components/radiotherm/" || die
+	use rainbird || rm -r "${S}/homeassistant/components/rainbird/" || die
+	use rainbowminer || rm -r "${S}/homeassistant/components/rainbowminer/" || die
+	use rainmachine || rm -r "${S}/homeassistant/components/rainmachine/" || die
+	use raspyrfm || rm -r "${S}/homeassistant/components/raspyrfm/" || die
+	use rdw || rm -r "${S}/homeassistant/components/rdw/" || die
+	use recorder || rm -r "${S}/homeassistant/components/recorder/" || die
+	use recswitch || rm -r "${S}/homeassistant/components/recswitch/" || die
+	use reddit || rm -r "${S}/homeassistant/components/reddit/" || die
+	use redgtech || rm -r "${S}/homeassistant/components/redgtech/" || die
+	use refoss || rm -r "${S}/homeassistant/components/refoss/" || die
+	use rehlko || rm -r "${S}/homeassistant/components/rehlko/" || die
+	use rejseplanen || rm -r "${S}/homeassistant/components/rejseplanen/" || die
+	use renault || rm -r "${S}/homeassistant/components/renault/" || die
+	use renson || rm -r "${S}/homeassistant/components/renson/" || die
+	use reolink || rm -r "${S}/homeassistant/components/reolink/" || die
+	use repetier || rm -r "${S}/homeassistant/components/repetier/" || die
+	use rest || rm -r "${S}/homeassistant/components/rest/" || die
+	use rflink || rm -r "${S}/homeassistant/components/rflink/" || die
+	use rfxtrx || rm -r "${S}/homeassistant/components/rfxtrx/" || die
+	use ridwell || rm -r "${S}/homeassistant/components/ridwell/" || die
+	use ring || rm -r "${S}/homeassistant/components/ring/" || die
+	use ripple || rm -r "${S}/homeassistant/components/ripple/" || die
+	use risco || rm -r "${S}/homeassistant/components/risco/" || die
+	use rmvtransport || rm -r "${S}/homeassistant/components/rmvtransport/" || die
+	use roborock || rm -r "${S}/homeassistant/components/roborock/" || die
+	use rocketchat || rm -r "${S}/homeassistant/components/rocketchat/" || die
+	use roku || rm -r "${S}/homeassistant/components/roku/" || die
+	use romy || rm -r "${S}/homeassistant/components/romy/" || die
+	use roomba || rm -r "${S}/homeassistant/components/roomba/" || die
+	use roon || rm -r "${S}/homeassistant/components/roon/" || die
+	use route53 || rm -r "${S}/homeassistant/components/route53/" || die
+	use rova || rm -r "${S}/homeassistant/components/rova/" || die
+	use rympro || rm -r "${S}/homeassistant/components/rympro/" || die
+	use sabnzbd || rm -r "${S}/homeassistant/components/sabnzbd/" || die
+	use saj || rm -r "${S}/homeassistant/components/saj/" || die
+	use samsungtv || rm -r "${S}/homeassistant/components/samsungtv/" || die
+	use sanix || rm -r "${S}/homeassistant/components/sanix/" || die
+	use saunum || rm -r "${S}/homeassistant/components/saunum/" || die
+	use schlage || rm -r "${S}/homeassistant/components/schlage/" || die
+	use schluter || rm -r "${S}/homeassistant/components/schluter/" || die
+	use scorpiontrack || rm -r "${S}/homeassistant/components/scorpiontrack/" || die
+	use scrape || rm -r "${S}/homeassistant/components/scrape/" || die
+	use screenlogic || rm -r "${S}/homeassistant/components/screenlogic/" || die
+	use seafile || rm -r "${S}/homeassistant/components/seafile/" || die
+	use season || rm -r "${S}/homeassistant/components/season/" || die
+	use sendgrid || rm -r "${S}/homeassistant/components/sendgrid/" || die
+	use sense || rm -r "${S}/homeassistant/components/sense/" || die
+	use sensibo || rm -r "${S}/homeassistant/components/sensibo/" || die
+	use sensorpro || rm -r "${S}/homeassistant/components/sensorpro/" || die
+	use sensorpush || rm -r "${S}/homeassistant/components/sensorpush/" || die
+	use sensoterra || rm -r "${S}/homeassistant/components/sensoterra/" || die
+	use sentry || rm -r "${S}/homeassistant/components/sentry/" || die
+	use senz || rm -r "${S}/homeassistant/components/senz/" || die
+	use serial || rm -r "${S}/homeassistant/components/serial/" || die
+	use sesame || rm -r "${S}/homeassistant/components/sesame/" || die
+	use seventeentrack || rm -r "${S}/homeassistant/components/seventeentrack/" || die
+	use sharkiq || rm -r "${S}/homeassistant/components/sharkiq/" || die
+	use shelly || rm -r "${S}/homeassistant/components/shelly/" || die
+	use shodan || rm -r "${S}/homeassistant/components/shodan/" || die
+	use sia || rm -r "${S}/homeassistant/components/sia/" || die
+	use sighthound || rm -r "${S}/homeassistant/components/sighthound/" || die
+	use simplefin || rm -r "${S}/homeassistant/components/simplefin/" || die
+	use simplepush || rm -r "${S}/homeassistant/components/simplepush/" || die
+	use simplisafe || rm -r "${S}/homeassistant/components/simplisafe/" || die
+	use sinch || rm -r "${S}/homeassistant/components/sinch/" || die
+	use sisyphus || rm -r "${S}/homeassistant/components/sisyphus/" || die
+	use skoda || rm -r "${S}/homeassistant/components/skoda/" || die
+	use skybeacon || rm -r "${S}/homeassistant/components/skybeacon/" || die
+	use skybell || rm -r "${S}/homeassistant/components/skybell/" || die
+	use slack || rm -r "${S}/homeassistant/components/slack/" || die
+	use sleepiq || rm -r "${S}/homeassistant/components/sleepiq/" || die
+	use slide || rm -r "${S}/homeassistant/components/slide/" || die
+	use slimproto || rm -r "${S}/homeassistant/components/slimproto/" || die
+	use sma || rm -r "${S}/homeassistant/components/sma/" || die
+	use smappee || rm -r "${S}/homeassistant/components/smappee/" || die
+	use smarla || rm -r "${S}/homeassistant/components/smarla/" || die
+	use smartthings || rm -r "${S}/homeassistant/components/smartthings/" || die
+	use smarttub || rm -r "${S}/homeassistant/components/smarttub/" || die
+	use smarty || rm -r "${S}/homeassistant/components/smarty/" || die
+	use smartyplants || rm -r "${S}/homeassistant/components/smartyplants/" || die
+	use smhi || rm -r "${S}/homeassistant/components/smhi/" || die
+	use smlight || rm -r "${S}/homeassistant/components/smlight/" || die
+	use smtp || rm -r "${S}/homeassistant/components/smtp/" || die
+	use snapcast || rm -r "${S}/homeassistant/components/snapcast/" || die
+	use snmp || rm -r "${S}/homeassistant/components/snmp/" || die
+	use snoo || rm -r "${S}/homeassistant/components/snoo/" || die
+	use snooz || rm -r "${S}/homeassistant/components/snooz/" || die
+	use sofar || rm -r "${S}/homeassistant/components/sofar/" || die
+	use solaredge || rm -r "${S}/homeassistant/components/solaredge/" || die
+	use solarlog || rm -r "${S}/homeassistant/components/solarlog/" || die
+	use solarman || rm -r "${S}/homeassistant/components/solarman/" || die
+	use solax || rm -r "${S}/homeassistant/components/solax/" || die
+	use soma || rm -r "${S}/homeassistant/components/soma/" || die
+	use sonarr || rm -r "${S}/homeassistant/components/sonarr/" || die
+	use songpal || rm -r "${S}/homeassistant/components/songpal/" || die
+	use sonos || rm -r "${S}/homeassistant/components/sonos/" || die
+	use soundtouch || rm -r "${S}/homeassistant/components/soundtouch/" || die
+	use spc || rm -r "${S}/homeassistant/components/spc/" || die
+	use speedtestdotnet || rm -r "${S}/homeassistant/components/speedtestdotnet/" || die
+	use splunk || rm -r "${S}/homeassistant/components/splunk/" || die
+	use spotify || rm -r "${S}/homeassistant/components/spotify/" || die
+	use sql || rm -r "${S}/homeassistant/components/sql/" || die
+	use squeezebox || rm -r "${S}/homeassistant/components/squeezebox/" || die
+	use ssdp || rm -r "${S}/homeassistant/components/ssdp/" || die
+	use starline || rm -r "${S}/homeassistant/components/starline/" || die
+	use starlingbank || rm -r "${S}/homeassistant/components/starlingbank/" || die
+	use starlink || rm -r "${S}/homeassistant/components/starlink/" || die
+	use startca || rm -r "${S}/homeassistant/components/startca/" || die
+	use statsd || rm -r "${S}/homeassistant/components/statsd/" || die
+	use steamist || rm -r "${S}/homeassistant/components/steamist/" || die
+	use stookwijzer || rm -r "${S}/homeassistant/components/stookwijzer/" || die
+	use streamlabswater || rm -r "${S}/homeassistant/components/streamlabswater/" || die
+	use stream || rm -r "${S}/homeassistant/components/stream/" || die
+	use subaru || rm -r "${S}/homeassistant/components/subaru/" || die
+	use sunsynk || rm -r "${S}/homeassistant/components/sunsynk/" || die
+	use supla || rm -r "${S}/homeassistant/components/supla/" || die
+	use surepetcare || rm -r "${S}/homeassistant/components/surepetcare/" || die
+	use swisscom || rm -r "${S}/homeassistant/components/swisscom/" || die
+	use switchbee || rm -r "${S}/homeassistant/components/switchbee/" || die
+	use switchbot || rm -r "${S}/homeassistant/components/switchbot/" || die
+	use switchmate || rm -r "${S}/homeassistant/components/switchmate/" || die
+	use syncthing || rm -r "${S}/homeassistant/components/syncthing/" || die
+	use syncthru || rm -r "${S}/homeassistant/components/syncthru/" || die
+	use systemmonitor || rm -r "${S}/homeassistant/components/systemmonitor/" || die
+	use systemnexa2 || rm -r "${S}/homeassistant/components/systemnexa2/" || die
+	use tado || rm -r "${S}/homeassistant/components/tado/" || die
+	use tailscale || rm -r "${S}/homeassistant/components/tailscale/" || die
+	use tailwind || rm -r "${S}/homeassistant/components/tailwind/" || die
+	use tami4 || rm -r "${S}/homeassistant/components/tami4/" || die
+	use tankerkoenig || rm -r "${S}/homeassistant/components/tankerkoenig/" || die
+	use tapsaff || rm -r "${S}/homeassistant/components/tapsaff/" || die
+	use tasmota || rm -r "${S}/homeassistant/components/tasmota/" || die
+	use tautulli || rm -r "${S}/homeassistant/components/tautulli/" || die
+	use technove || rm -r "${S}/homeassistant/components/technove/" || die
+	use ted5000 || rm -r "${S}/homeassistant/components/ted5000/" || die
+	use tedee || rm -r "${S}/homeassistant/components/tedee/" || die
+	use teleinfo || rm -r "${S}/homeassistant/components/teleinfo/" || die
+	use tellduslive || rm -r "${S}/homeassistant/components/tellduslive/" || die
+	use tellstick || rm -r "${S}/homeassistant/components/tellstick/" || die
+	use teltonika || rm -r "${S}/homeassistant/components/teltonika/" || die
+	use temper || rm -r "${S}/homeassistant/components/temper/" || die
+	use teslemetry || rm -r "${S}/homeassistant/components/teslemetry/" || die
+	use tessie || rm -r "${S}/homeassistant/components/tessie/" || die
+	use thermobeacon || rm -r "${S}/homeassistant/components/thermobeacon/" || die
+	use thermopro || rm -r "${S}/homeassistant/components/thermopro/" || die
+	use thethingsnetwork || rm -r "${S}/homeassistant/components/thethingsnetwork/" || die
+	use thingspeak || rm -r "${S}/homeassistant/components/thingspeak/" || die
+	use thinkingcleaner || rm -r "${S}/homeassistant/components/thinkingcleaner/" || die
+	use thread || rm -r "${S}/homeassistant/components/thread/" || die
+	use threema || rm -r "${S}/homeassistant/components/threema/" || die
+	use tibber || rm -r "${S}/homeassistant/components/tibber/" || die
+	use tile || rm -r "${S}/homeassistant/components/tile/" || die
+	use tmb || rm -r "${S}/homeassistant/components/tmb/" || die
+	use todoist || rm -r "${S}/homeassistant/components/todoist/" || die
+	use togrill || rm -r "${S}/homeassistant/components/togrill/" || die
+	use tolo || rm -r "${S}/homeassistant/components/tolo/" || die
+	use tomorrowio || rm -r "${S}/homeassistant/components/tomorrowio/" || die
+	use tonewinner || rm -r "${S}/homeassistant/components/tonewinner/" || die
+	use toon || rm -r "${S}/homeassistant/components/toon/" || die
+	use totalconnect || rm -r "${S}/homeassistant/components/totalconnect/" || die
+	use touchline || rm -r "${S}/homeassistant/components/touchline/" || die
+	use tplink || rm -r "${S}/homeassistant/components/tplink/" || die
+	use traccar || rm -r "${S}/homeassistant/components/traccar/" || die
+	use tractive || rm -r "${S}/homeassistant/components/tractive/" || die
+	use tradfri || rm -r "${S}/homeassistant/components/tradfri/" || die
+	use trane || rm -r "${S}/homeassistant/components/trane/" || die
+	use transmission || rm -r "${S}/homeassistant/components/transmission/" || die
+	use trend || rm -r "${S}/homeassistant/components/trend/" || die
+	use triggercmd || rm -r "${S}/homeassistant/components/triggercmd/" || die
+	use trmnl || rm -r "${S}/homeassistant/components/trmnl/" || die
+	use tts || rm -r "${S}/homeassistant/components/tts/" || die
+	use tuya || rm -r "${S}/homeassistant/components/tuya/" || die
+	use twentemilieu || rm -r "${S}/homeassistant/components/twentemilieu/" || die
+	use twilio || rm -r "${S}/homeassistant/components/twilio/" || die
+	use twinkly || rm -r "${S}/homeassistant/components/twinkly/" || die
+	use twitch || rm -r "${S}/homeassistant/components/twitch/" || die
+	use twitter || rm -r "${S}/homeassistant/components/twitter/" || die
+	use ubus || rm -r "${S}/homeassistant/components/ubus/" || die
+	use uhoo || rm -r "${S}/homeassistant/components/uhoo/" || die
+	use unifi || rm -r "${S}/homeassistant/components/unifi/" || die
+	use unifiprotect || rm -r "${S}/homeassistant/components/unifiprotect/" || die
+	use upb || rm -r "${S}/homeassistant/components/upb/" || die
+	use upcloud || rm -r "${S}/homeassistant/components/upcloud/" || die
+	use upnp || rm -r "${S}/homeassistant/components/upnp/" || die
+	use uptimerobot || rm -r "${S}/homeassistant/components/uptimerobot/" || die
+	use usb || rm -r "${S}/homeassistant/components/usb/" || die
+	use uvc || rm -r "${S}/homeassistant/components/uvc/" || die
+	use v2c || rm -r "${S}/homeassistant/components/v2c/" || die
+	use vallox || rm -r "${S}/homeassistant/components/vallox/" || die
+	use vasttrafik || rm -r "${S}/homeassistant/components/vasttrafik/" || die
+	use vegehub || rm -r "${S}/homeassistant/components/vegehub/" || die
+	use velbus || rm -r "${S}/homeassistant/components/velbus/" || die
+	use velux || rm -r "${S}/homeassistant/components/velux/" || die
+	use venstar || rm -r "${S}/homeassistant/components/venstar/" || die
+	use vera || rm -r "${S}/homeassistant/components/vera/" || die
+	use verisure || rm -r "${S}/homeassistant/components/verisure/" || die
+	use versasense || rm -r "${S}/homeassistant/components/versasense/" || die
+	use version || rm -r "${S}/homeassistant/components/version/" || die
+	use vesync || rm -r "${S}/homeassistant/components/vesync/" || die
+	use viaggiatreno || rm -r "${S}/homeassistant/components/viaggiatreno/" || die
+	use vicare || rm -r "${S}/homeassistant/components/vicare/" || die
+	use vilfo || rm -r "${S}/homeassistant/components/vilfo/" || die
+	use vistapool || rm -r "${S}/homeassistant/components/vistapool/" || die
+	use vitesy || rm -r "${S}/homeassistant/components/vitesy/" || die
+	use vivotek || rm -r "${S}/homeassistant/components/vivotek/" || die
+	use vizio || rm -r "${S}/homeassistant/components/vizio/" || die
+	use voip || rm -r "${S}/homeassistant/components/voip/" || die
+	use volkszaehler || rm -r "${S}/homeassistant/components/volkszaehler/" || die
+	use volumio || rm -r "${S}/homeassistant/components/volumio/" || die
+	use volvo || rm -r "${S}/homeassistant/components/volvo/" || die
+	use w800rf32 || rm -r "${S}/homeassistant/components/w800rf32/" || die
+	use wallbox || rm -r "${S}/homeassistant/components/wallbox/" || die
+	use waqi || rm -r "${S}/homeassistant/components/waqi/" || die
+	use waterfurnace || rm -r "${S}/homeassistant/components/waterfurnace/" || die
+	use watergate || rm -r "${S}/homeassistant/components/watergate/" || die
+	use watts || rm -r "${S}/homeassistant/components/watts/" || die
+	use watttime || rm -r "${S}/homeassistant/components/watttime/" || die
+	use wattwaechter || rm -r "${S}/homeassistant/components/wattwaechter/" || die
+	use weatherflow || rm -r "${S}/homeassistant/components/weatherflow/" || die
+	use weatherkit || rm -r "${S}/homeassistant/components/weatherkit/" || die
+	use webdav || rm -r "${S}/homeassistant/components/webdav/" || die
+	use webmin || rm -r "${S}/homeassistant/components/webmin/" || die
+	use webostv || rm -r "${S}/homeassistant/components/webostv/" || die
+	use weheat || rm -r "${S}/homeassistant/components/weheat/" || die
+	use wemo || rm -r "${S}/homeassistant/components/wemo/" || die
+	use whirlpool || rm -r "${S}/homeassistant/components/whirlpool/" || die
+	use whois || rm -r "${S}/homeassistant/components/whois/" || die
+	use wiffi || rm -r "${S}/homeassistant/components/wiffi/" || die
+	use wiim || rm -r "${S}/homeassistant/components/wiim/" || die
+	use wilight || rm -r "${S}/homeassistant/components/wilight/" || die
+	use willow || rm -r "${S}/homeassistant/components/willow/" || die
+	use wirelesstag || rm -r "${S}/homeassistant/components/wirelesstag/" || die
+	use withings || rm -r "${S}/homeassistant/components/withings/" || die
+	use wiz || rm -r "${S}/homeassistant/components/wiz/" || die
+	use wled || rm -r "${S}/homeassistant/components/wled/" || die
+	use wmspro || rm -r "${S}/homeassistant/components/wmspro/" || die
+	use wolflink || rm -r "${S}/homeassistant/components/wolflink/" || die
+	use workday || rm -r "${S}/homeassistant/components/workday/" || die
+	use ws66i || rm -r "${S}/homeassistant/components/ws66i/" || die
+	use wsdot || rm -r "${S}/homeassistant/components/wsdot/" || die
+	use wyoming || rm -r "${S}/homeassistant/components/wyoming/" || die
+	use xbox || rm -r "${S}/homeassistant/components/xbox/" || die
+	use xeoma || rm -r "${S}/homeassistant/components/xeoma/" || die
+	use xmpp || rm -r "${S}/homeassistant/components/xmpp/" || die
+	use xs1 || rm -r "${S}/homeassistant/components/xs1/" || die
+	use yale || rm -r "${S}/homeassistant/components/yale/" || die
+	use yamaha || rm -r "${S}/homeassistant/components/yamaha/" || die
+	use yardian || rm -r "${S}/homeassistant/components/yardian/" || die
+	use yeelight || rm -r "${S}/homeassistant/components/yeelight/" || die
+	use yeelightsunflower || rm -r "${S}/homeassistant/components/yeelightsunflower/" || die
+	use yi || rm -r "${S}/homeassistant/components/yi/" || die
+	use yolink || rm -r "${S}/homeassistant/components/yolink/" || die
+	use yoto || rm -r "${S}/homeassistant/components/yoto/" || die
+	use youless || rm -r "${S}/homeassistant/components/youless/" || die
+	use youtube || rm -r "${S}/homeassistant/components/youtube/" || die
+	use zabbix || rm -r "${S}/homeassistant/components/zabbix/" || die
+	use zamg || rm -r "${S}/homeassistant/components/zamg/" || die
+	use zeroconf || rm -r "${S}/homeassistant/components/zeroconf/" || die
+	use zerproc || rm -r "${S}/homeassistant/components/zerproc/" || die
+	use zeversolar || rm -r "${S}/homeassistant/components/zeversolar/" || die
+	use zha || rm -r "${S}/homeassistant/components/zha/" || die
+	use zimi || rm -r "${S}/homeassistant/components/zimi/" || die
+	use zinvolt || rm -r "${S}/homeassistant/components/zinvolt/" || die
+	use zoneminder || rm -r "${S}/homeassistant/components/zoneminder/" || die
+	use zonneplan || rm -r "${S}/homeassistant/components/zonneplan/" || die
 	distutils-r1_src_prepare
 }
 INSTALL_DIR="/opt/${PN}"

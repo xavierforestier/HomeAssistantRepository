@@ -2145,6 +2145,9 @@ src_prepare() {
 	use zinvolt || rm -r "${WORKDIR}/${P}/homeassistant/components/zinvolt/"
 	use zoneminder || rm -r "${WORKDIR}/${P}/homeassistant/components/zoneminder/"
 	use zonneplan || rm -r "${WORKDIR}/${P}/homeassistant/components/zonneplan/"
+	# the removed integrations stay in the discovery tables of homeassistant/generated,
+	# and every device discovered for one of them logs "Cannot find integration"
+	"${EPYTHON}" "${FILESDIR}/${PN}-prune-discovery.py" "${S}/homeassistant" || die
 	distutils-r1_src_prepare
 }
 INSTALL_DIR="/opt/${PN}"

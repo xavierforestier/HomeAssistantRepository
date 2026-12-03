@@ -9,7 +9,7 @@ PYPI_NO_NORMALIZE=1
 inherit distutils-r1 pypi
 
 DESCRIPTION="Intents for Home Assistant"
-HOMEPAGE="https://github.com/home-assistant/intents https://pypi.org/project/home-assistant-intents/"
+HOMEPAGE="https://github.com/OHF-Voice/intents https://pypi.org/project/home-assistant-intents/"
 SRC_URI="$(pypi_wheel_url home_assistant_intents)"
 S=${WORKDIR}
 
@@ -20,7 +20,7 @@ IUSE="test"
 RESTRICT="!test? ( test )"
 
 RDEPEND="
-	>=dev-python/hassil-3.13.0[${PYTHON_USEDEP}]
+	>=dev-python/hassil-3.13.1[${PYTHON_USEDEP}]
 	>=dev-python/pyyaml-6.0.3[${PYTHON_USEDEP}]
 	>=dev-python/voluptuous-0.16.0[${PYTHON_USEDEP}]
 	>=dev-python/regex-2026.11.19[${PYTHON_USEDEP}]

@@ -88,12 +88,12 @@ python_test() {
 			;;
 	esac
 
-	cp -r "${BUILD_DIR}"/{install,test} || die
+	cp -R "${BUILD_DIR}"/{install,test} || die
 	local -x PATH="${BUILD_DIR}/test${EPREFIX}/usr/bin:${PATH}"
 	cd "${BUILD_DIR}/test$(python_get_sitedir)" || die
 
 	# copy test files from the source tree
-	cp -r "${WORKDIR}/test/${GH_P}/python/google/protobuf/internal/." \
+	cp -R "${WORKDIR}/test/${GH_P}/python/google/protobuf/internal/." \
 		google/protobuf/internal/ || die
 	# link the test data for text_format_test.py
 	# (it traverses directories upwards until to finds src/google...)

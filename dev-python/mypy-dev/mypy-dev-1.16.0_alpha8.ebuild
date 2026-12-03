@@ -97,7 +97,7 @@ python_test() {
 	# See: https://github.com/python/mypy/issues/16143
 	local -x MYPY_TEST_PREFIX="${S}"
 	cd "${BUILD_DIR}/install$(python_get_sitedir)" || die
-	cp -r "${S}"/{conftest.py,pyproject.toml} . || die
+	cp -R "${S}"/{conftest.py,pyproject.toml} . || die
 
 	local failed=
 	local -x PYTEST_DISABLE_PLUGIN_AUTOLOAD=1

@@ -17,7 +17,7 @@ KEYWORDS="amd64 arm arm64 x86"
 
 RDEPEND="
 	>=dev-python/yarl-1.25.1[${PYTHON_USEDEP}]
-	>=dev-python/platformdirs-4.14.8[${PYTHON_USEDEP}]
+	>=dev-python/platformdirs-4.14.9[${PYTHON_USEDEP}]
 	>=dev-python/pycryptodome-3.24.1[${PYTHON_USEDEP}]
 	>=dev-python/ifaddr-0.2.0[${PYTHON_USEDEP}]
 	>=dev-python/defusedxml-0.7.1[${PYTHON_USEDEP}]

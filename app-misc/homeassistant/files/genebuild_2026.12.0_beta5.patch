@@ -8,7 +8,7 @@
 +aioambient==2024.8.0
  
  # homeassistant.components.any_list
- aioanylist==1.0.2
+ aioanylist==1.0.3
 @@ -273,7 +273,7 @@
  aioengiebelgium==0.14.0
  
@@ -205,8 +205,8 @@
  python-overseerr==0.10.1
  
  # homeassistant.components.picnic
--python-picnic-api2==2.0.1
-+python-picnic-api==2.0.1
+-python-picnic-api2==2.0.2
++python-picnic-api==2.0.2
  
  # homeassistant.components.pooldose
  python-pooldose==0.9.10
@@ -255,7 +255,7 @@
  # Constrain multidict to avoid typing issues
  # https://github.com/home-assistant/core/pull/67046
 @@ -147,7 +147,7 @@
- pydantic==2.14.3
+ pydantic==2.14.4
  
  # Required for Python 3.14.0 compatibility (#119223).
 -mashumaro>=3.17.0

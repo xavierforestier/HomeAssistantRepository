@@ -6,5 +6,5 @@
 
   03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   +httpx2-2.14.0.ebuild, +metadata.xml:
-  app-misc/homeassistant 2026.12.0
+  app-misc/homeassistant t2026.12.0
 

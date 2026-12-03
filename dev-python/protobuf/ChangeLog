@@ -4,7 +4,7 @@
 
   03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   protobuf-7.36.0.ebuild:
-  app-misc/homeassistant 2026.12.0
+  app-misc/homeassistant t2026.12.0
 
 *protobuf-7.36.0 (03 Oct 2026)
 

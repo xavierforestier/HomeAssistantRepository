@@ -24,7 +24,7 @@ RDEPEND="
 	>=dev-python/botocore-1.43.115[${PYTHON_USEDEP}] <dev-python/botocore-1.43.118[${PYTHON_USEDEP}]
 	>=dev-python/python-dateutil-2.1[${PYTHON_USEDEP}] <dev-python/python-dateutil-3.0.0[${PYTHON_USEDEP}]
 	>=dev-python/jmespath-0.7.1[${PYTHON_USEDEP}] <dev-python/jmespath-2.0.0[${PYTHON_USEDEP}]
-	>=dev-python/multidict-6.0.0[${PYTHON_USEDEP}] <dev-python/multidict-7.0.0[${PYTHON_USEDEP}]
+	>=dev-python/multidict-6.0.0[${PYTHON_USEDEP}]
 	>=dev-python/wrapt-1.10.10[${PYTHON_USEDEP}] <dev-python/wrapt-2.0.0[${PYTHON_USEDEP}]
 "
 

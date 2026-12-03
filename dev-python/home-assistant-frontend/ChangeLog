@@ -7,7 +7,7 @@
   03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   -home-assistant-frontend-20261125.2.ebuild,
   +home-assistant-frontend-20261125.4.ebuild:
-  app-misc/homeassistant 2026.12.0
+  app-misc/homeassistant t2026.12.0
 
   03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   -home-assistant-frontend-20261125.1.ebuild:

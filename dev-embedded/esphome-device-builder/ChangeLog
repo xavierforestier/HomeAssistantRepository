@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -esphome-device-builder-1.26.0.ebuild:
+  1.29.0
+
 *esphome-device-builder-1.29.0 (03 Dec 2026)
 
   03 Dec 2026; xavier.forestier

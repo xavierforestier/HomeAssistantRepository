@@ -4,6 +4,10 @@
 
   03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   aiocentriconnect-0.2.3.ebuild:
+  dev-embedded/esphome-device-builder 1.29.0
+
+  03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  aiocentriconnect-0.2.3.ebuild:
   app-misc/homeassistant t2026.12.0
 
   25 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

@@ -13,7 +13,7 @@ app-misc/home-assistant-cli 1.0.0: The Home Assistant Command-line Interface (ha
 app-misc/homeassistant 2026.11.2 2026.11.3-r2 2026.12.0: Open-source home automation platform running on Python.
 app-misc/mosquitto 2.1.2: An Open Source MQTT v3 Broker
 app-misc/node-red 5.0.8 5.0.9 5.0.10: A visual tool for wiring the Internet of Things
-app-misc/zigbee2mqtt 2.14.1 2.14.2 2.14.3: It bridges events and allows you to control your Zigbee devices via MQTT
+app-misc/zigbee2mqtt 2.14.2 2.14.3 2.14.4: It bridges events and allows you to control your Zigbee devices via MQTT
 dev-embedded/esphome 2026.11.0 2026.11.1 2026.11.2: Make creating custom firmwares for ESP32/ESP8266 super easy.
 dev-embedded/esphome-device-builder 1.28.0 1.28.1 1.29.0: ESPHome Device Builder Dashboard
 dev-embedded/platformio 6.1.19-r2: An open source ecosystem for IoT development

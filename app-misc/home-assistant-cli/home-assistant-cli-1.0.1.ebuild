@@ -26,18 +26,18 @@ RESTRICT="!test? ( test )"
 
 RDEPEND="
 	>=dev-python/zeroconf-0.148.0[${PYTHON_USEDEP}]
-	~dev-python/aiohttp-3.13.3[${PYTHON_USEDEP}]
-	~dev-python/dateparser-1.2.0[${PYTHON_USEDEP}]
-	~dev-python/jsonpath-ng-1.6.1[${PYTHON_USEDEP}]
-	~dev-python/jinja2-3.1.4[${PYTHON_USEDEP}]
-	~dev-python/requests-2.31.0[${PYTHON_USEDEP}]
-	~dev-python/tabulate-0.9.0[${PYTHON_USEDEP}]
+	>=dev-python/aiohttp-3.13.3[${PYTHON_USEDEP}]
+	>=dev-python/dateparser-1.2.0[${PYTHON_USEDEP}]
+	>=dev-python/jsonpath-ng-1.6.1[${PYTHON_USEDEP}]
+	>=dev-python/jinja2-3.1.4[${PYTHON_USEDEP}]
+	>=dev-python/requests-2.31.0[${PYTHON_USEDEP}]
+	>=dev-python/tabulate-0.9.0[${PYTHON_USEDEP}]
 	>=dev-python/regex-2024.5.10[${PYTHON_USEDEP}]
-	~dev-python/ruamel-yaml-0.19.0[${PYTHON_USEDEP}]
-	~dev-python/click-8.1.7[${PYTHON_USEDEP}]
-	~dev-python/click-log-0.4.0[${PYTHON_USEDEP}]
-	~dev-python/netdisco-3.0.0[${PYTHON_USEDEP}]
-	~dev-python/packaging-25.0[${PYTHON_USEDEP}]
+	>=dev-python/ruamel-yaml-0.19.0[${PYTHON_USEDEP}]
+	>=dev-python/click-8.1.7[${PYTHON_USEDEP}]
+	>=dev-python/click-log-0.4.0[${PYTHON_USEDEP}]
+	>=dev-python/netdisco-3.0.0[${PYTHON_USEDEP}]
+	>=dev-python/packaging-25.0[${PYTHON_USEDEP}]
 "
 BDEPEND="
 	test? (

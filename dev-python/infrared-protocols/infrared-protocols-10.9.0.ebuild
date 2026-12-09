@@ -3,13 +3,13 @@
 
 EAPI=8
 
-DISTUTILS_USE_PEP517=hatchling
+DISTUTILS_USE_PEP517=setuptools
 PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Async Python library for communicating with EARN-E P1 energy meters via UDP"
-HOMEPAGE="https://github.com/Miggets7/earn-e-p1 https://pypi.org/project/earn-e-p1/"
+DESCRIPTION="Library to decode and encode infrared signals"
+HOMEPAGE="https://github.com/home-assistant-libs/infrared-protocols https://pypi.org/project/infrared-protocols/"
 
 LICENSE="MIT"
 SLOT="0"

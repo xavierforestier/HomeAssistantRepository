@@ -18,7 +18,6 @@ S="${WORKDIR}/frontend-${PV}"
 
 PATCHES=(
 	"${FILESDIR}/${PN}-disable-age-check-mts.patch"
-	"${FILESDIR}/${PN}-cover-positions.patch"
 )
 
 LICENSE="Apache-2.0"
@@ -27,8 +26,10 @@ KEYWORDS="amd64 arm arm64 x86"
 IUSE="test"
 RESTRICT="!test? ( test )"
 DOCS="README.md"
+BDEPEND="
+	=sys-apps/pnpm-12.23.0
+"
 RDEPEND="
-	=sys-apps/pnpm-12.15.0
 	net-libs/nodejs[npm]
 	=dev-python/user-agents-2.0-r2[${PYTHON_USEDEP}]
 "

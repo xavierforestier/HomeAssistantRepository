@@ -8,15 +8,15 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Modern async Python client and CLI for Vizio SmartCast devices"
-HOMEPAGE="https://github.com/raman325/vizaio https://pypi.org/project/vizaio"
+DESCRIPTION="Async Python client library for Bosch Smart Home Camera cloud + local (RCP) APIs"
+HOMEPAGE="https://github.com/mosandlt/bosch-shc-camera-client https://pypi.org/project/bosch-shc-camera-client"
 
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
 RDEPEND="
-	>=dev-python/aiohttp-3.9[${PYTHON_USEDEP}]
+	>=dev-python/defusedxml-0.7.1[${PYTHON_USEDEP}]
 "
 
 EPYTEST_PLUGINS=()

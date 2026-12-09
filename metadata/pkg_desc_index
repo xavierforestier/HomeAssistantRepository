@@ -9,8 +9,8 @@ acct-user/node-red 0: A user for node-red
 acct-user/zigbee2mqtt 0-r2: A user for zigbee2mqtt
 acct-user/zwavejs2mqtt 0: zwavejs2mqtt User
 app-crypt/acme 5.7.0: An implementation of the ACME protocol
-app-misc/home-assistant-cli 1.0.0: The Home Assistant Command-line Interface (hass-cli)
-app-misc/homeassistant 2026.11.2 2026.11.3-r2 2026.12.0: Open-source home automation platform running on Python.
+app-misc/home-assistant-cli 1.0.0 1.0.1: The Home Assistant Command-line Interface (hass-cli)
+app-misc/homeassistant 2026.11.3-r2 2026.12.0 2026.12.1: Open-source home automation platform running on Python.
 app-misc/mosquitto 2.1.2: An Open Source MQTT v3 Broker
 app-misc/node-red 5.0.8 5.0.9 5.0.10: A visual tool for wiring the Internet of Things
 app-misc/zigbee2mqtt 2.14.2 2.14.3 2.14.4: It bridges events and allows you to control your Zigbee devices via MQTT
@@ -53,7 +53,7 @@ dev-python/aioacaia 0.2.2: An async implementation of PyAcaia
 dev-python/aioairq 0.4.8: Asynchronous library to retrieve data from air-Q devices
 dev-python/aioairzone 1.0.5 1.1.1: Library to control Airzone devices
 dev-python/aioairzone-cloud 0.7.2 0.7.4: Library to control Airzone Cloud devices
-dev-python/aioamazondevices 17.2.7 17.3.2 18.0.4: Python library to control Amazon devices
+dev-python/aioamazondevices 17.3.2 18.0.4: Python library to control Amazon devices
 dev-python/aioambient 2024.8.0: A clean, async-friendly library for the Ambient Weather API
 dev-python/aioanylist 1.0.2 1.0.3: Async-first pure-Python client for AnyList, reconstructed from the official web application
 dev-python/aioapcaccess 1.0.0: Async version of apcaccess library implemented in python
@@ -104,11 +104,11 @@ dev-python/aiohttp-retry 2.9.1: Simple retry client for aiohttp
 dev-python/aiohttp-sse 2.2.0: Server-sent events support for aiohttp
 dev-python/aiohttp-sse-client2 0.3.0: A Server-Sent Event python client base on aiohttp
 dev-python/aiohttp-zlib-ng 0.3.1: Enable zlib_ng on aiohttp
-dev-python/aiohue 4.9.0 4.9.2: Python module to talk to Philips Hue
+dev-python/aiohue 4.9.0 4.9.2 4.9.3: Python module to talk to Philips Hue
 dev-python/aioimaplib 2.0.3: Python asyncio IMAP4rev1 client library
-dev-python/aioimmich 0.18.0: Asynchronous library to fetch albums and assests from immich
+dev-python/aioimmich 0.18.0 0.19.0: Asynchronous library to fetch albums and assests from immich
 dev-python/aioindiallsky 0.1.8: Library for communicating with indi-allsky over HTTP and WebSocket event streams
-dev-python/aioipp 0.20.0 0.21.2: Asynchronous Python client for Internet Printing Protocol (IPP)
+dev-python/aioipp 0.20.0 0.21.2 0.22.0: Asynchronous Python client for Internet Printing Protocol (IPP)
 dev-python/aiokafka 0.10.0: Kafka integration with asyncio
 dev-python/aiokarakeep 0.3.0: Async Python client for the Karakeep API
 dev-python/aiokef 0.2.16: Asyncio Python API for KEF speakers
@@ -135,7 +135,7 @@ dev-python/aiooui 0.1.9 0.1.11: Async OUI lookups
 dev-python/aiopegelonline 0.1.1: Asynchronous library to retrieve data from PEGELONLINE
 dev-python/aiopnsense 1.0.10: Async Python client library for OPNsense
 dev-python/aiopowerwall 0.10.0: Async Tesla Powerwall 3 client over the TEDAPI v1r RSA-signed LAN protocol
-dev-python/aioproxmox 0.1.5: Asynchronous Python library for Proxmox
+dev-python/aioproxmox 0.1.5 0.2.1: Asynchronous Python library for Proxmox
 dev-python/aioptdevices 2026.3.2 2026.11.1: Fetch your PTDevice information from the PTDevices servers
 dev-python/aiopulse 0.4.7: Python module for Rollease Acmeda Automate integration
 dev-python/aiopurpleair 2025.8.1: A Python 3, asyncio-based library to interact with the PurpleAir API
@@ -155,7 +155,7 @@ dev-python/aioruuvigateway 0.1.0: An asyncio-native library for requesting data 
 dev-python/aiosaj 0.2.2: Async library to read data from SAJ solar inverters (Ethernet and WiFi modules)
 dev-python/aioseafile 0.1.1 0.1.3: Asynchronous Python client for the Seafile Web API
 dev-python/aioserial 1.3.0: An asynchronous serial port library of Python
-dev-python/aioshelly 14.0.1 14.7.0: Asynchronous library to control Shelly devices
+dev-python/aioshelly 14.0.1 14.7.0 14.8.0: Asynchronous library to control Shelly devices
 dev-python/aioskybell 23.12.0: A Skybell HD Python library running on Python 3
 dev-python/aioslimproto 3.3.0: Module to talk to Logitech Squeezebox players (without Logitech server)
 dev-python/aiosmtplib 5.1.3: asyncio SMTP client
@@ -164,7 +164,7 @@ dev-python/aiosomecomfort 0.0.38: A client for Honeywell's US-based cloud device
 dev-python/aiospinel 1.2.0: Asyncio implementation of the Spinel protocol for OpenThread RCPs
 dev-python/aiosteamist 1.0.1: Control Steamist steam systems
 dev-python/aiostreammagic 2.13.2: Package for interfacing with Cambridge Audio / Stream Magic compatible streamers
-dev-python/aioswitcher 6.5.0 6.7.0: Switcher Python Integration
+dev-python/aioswitcher 6.5.0 6.7.0 6.8.0: Switcher Python Integration
 dev-python/aiosyncthing 0.7.1: Asynchronous Python client for the Syncthing REST API
 dev-python/aiotankerkoenig 0.5.5: Async Python 3 client for tankerkoenig.de
 dev-python/aiotedee 0.3.0: A package to interact with Tedee locks using asyncio
@@ -174,11 +174,11 @@ dev-python/aiounifi 98 102: Python library for communicating with UniFi Network 
 dev-python/aiousbwatcher 1.1.2: Watch for USB devices to be plugged and unplugged
 dev-python/aiovitesy 1.4.8: Python library to control Vitesy devices
 dev-python/aiovlc 0.8.0: A package for talking to vlc over its telnet interface using asyncio
-dev-python/aiovodafone 3.3.11 3.3.14: Python library to control Vodafone Station
+dev-python/aiovodafone 3.3.14: Python library to control Vodafone Station
 dev-python/aiowaqi 3.1.0: Asynchronous Python client for WAQI API
 dev-python/aiowatttime 2024.6.0: An asyncio-based Python3 library for interacting with WattTime
 dev-python/aiowebdav2 0.6.2 1.0.3: Async Python 3 client for WebDAV, based on aiowebdav
-dev-python/aiowebostv 1.1.0 1.1.1 2.0.1: Library to control webOS based LG TV devices
+dev-python/aiowebostv 1.1.1 2.0.1: Library to control webOS based LG TV devices
 dev-python/aiowithings 3.1.6 4.0.1: Asynchronous Python client for Withings
 dev-python/aioymaps 1.2.5: Async client for Yandex Maps
 dev-python/aiozoneinfo 0.2.3: Tools to fetch zoneinfo with asyncio
@@ -297,7 +297,7 @@ dev-python/bme280spi 0.2.0: Library for BME280 sensor through spidev
 dev-python/bme680 2.0.0: Python library for driving the Pimoroni BME680 Breakout
 dev-python/bond-async 0.2.1: Asynchronous Python wrapper library over Bond Local API
 dev-python/bosch-alarm-mode2 0.4.11: Library for interacting with Bosch Alarm Panels supporting the 'Mode 2' API
-dev-python/bosch-shc-camera-client 0.6.2 0.7.0: Async Python client library for Bosch Smart Home Camera cloud + local (RCP) APIs
+dev-python/bosch-shc-camera-client 0.6.2 0.7.0 0.8.3: Async Python client library for Bosch Smart Home Camera cloud + local (RCP) APIs
 dev-python/boschshcpy 0.6.25 0.6.27: Bosch Smart Home Controller API Python Library
 dev-python/boto3 1.42.97 1.43.117: The AWS SDK for Python
 dev-python/botocore 1.42.97 1.43.117: Low-level, data-driven core of boto 3
@@ -388,7 +388,7 @@ dev-python/discogs-client 2.3.0: Official Python API client for Discogs
 dev-python/discovery30303 0.3.3: Discover devices that respond on port 30303
 dev-python/dlms-cosem 21.3.2: A Python library for DLMS/COSEM
 dev-python/docstring-parser 0.15: Parse Python docstrings in reST, Google and Numpydoc format
-dev-python/doorbirdpy 3.0.12 3.0.13: Python wrapper for the DoorBird LAN API v0.21
+dev-python/doorbirdpy 3.0.12 3.0.13 3.0.14: Python wrapper for the DoorBird LAN API v0.21
 dev-python/dpkt 1.9.8: packet creation / parsing, with definitions for the basic TCP/IP protocols
 dev-python/dremel3dpy 2.1.1: A Dremel 3D Printer Python Library running on Python 3
 dev-python/dropmqttapi 1.0.3: MQTT API for DROP water management products
@@ -398,7 +398,7 @@ dev-python/dwdwfsapi 1.1.0 1.2.0: Python client to retrieve data provided by DWD
 dev-python/dynalite-devices 0.1.47: An unofficial Dynalite DyNET interface creating devices
 dev-python/dynalite-panel 0.0.4: Dynalite panel for Home Assistant
 dev-python/eagle100 0.1.1: Tool to read data from Rainforest Legacy Eagle
-dev-python/earn-e-p1 0.3.0 0.4.2: Async Python library for communicating with EARN-E P1 energy meters via UDP
+dev-python/earn-e-p1 0.4.2: Async Python library for communicating with EARN-E P1 energy meters via UDP
 dev-python/easyenergy 3.0.1: Asynchronous Python client providing energy/gas prices from easyEnergy
 dev-python/ebusdpy 0.0.17: eBusd python integration library
 dev-python/ecoaliface 0.4.0: Interface to eSterownik.pl eCoal water boiler controller
@@ -582,7 +582,7 @@ dev-python/hole 0.9.2: Python API for interacting with *hole
 dev-python/holidays 0.108 0.109: Generate and work with holidays in Python
 dev-python/home-assistant-bluetooth 2.0.0: Home Assistant Bluetooth Models and Helpers
 dev-python/home-assistant-chip-clusters 2025.7.0: Python-base APIs and tools for CHIP
-dev-python/home-assistant-frontend 20261028.6 20261028.8 20261125.4: The Home Assistant frontend
+dev-python/home-assistant-frontend 20261028.8 20261125.4 20261125.5: The Home Assistant frontend
 dev-python/home-assistant-intents 2026.10.27 2026.12.1: Intents for Home Assistant
 dev-python/homekit-audio-proxy 1.2.1: SRTP audio proxy for HomeKit camera streaming
 dev-python/homelink-integration-api 0.1.0: API to interact with Homelink cloud for MQTT-enabled smart home platforms
@@ -600,7 +600,7 @@ dev-python/huawei-lte-api 1.11.0: API For huawei LAN/WAN LTE Modems
 dev-python/hueble 2.3.0 2.4.1: Python module for controlling and monitoring Bluetooth Philips Hue bulbs
 dev-python/humanfriendly 10.0-r2: Human friendly output for text interfaces using Python
 dev-python/huum 0.8.2 0.8.4: Python library for Huum saunas
-dev-python/hydropeak-opendata 0.2.0 0.3.0: Async client for Hydro-Québec's public peak events (pointes hivernales) open data
+dev-python/hydropeak-opendata 0.3.0: Async client for Hydro-Québec's public peak events (pointes hivernales) open data
 dev-python/hyperion-py 0.7.6: Hyperion Ambient Lighting Python Package
 dev-python/hyponcloud 1.0.2: Python library for Hypontech Cloud API
 dev-python/i2csense 0.0.4: A library to handle i2c sensors with the Raspberry Pi
@@ -628,7 +628,7 @@ dev-python/indevolt-api 1.8.8 1.9.0: Python API client for Indevolt devices
 dev-python/inflate64 1.0.4: deflate64 compression/decompression library
 dev-python/influxdb 5.3.2: InfluxDB client
 dev-python/influxdb-client 1.50.0: InfluxDB 2.0 Python client library
-dev-python/infrared-protocols 10.5.0 10.8.0: Library to decode and encode infrared signals
+dev-python/infrared-protocols 10.5.0 10.8.0 10.9.0: Library to decode and encode infrared signals
 dev-python/inkbird-ble 1.7.1: Parser for INKBIRD BLE devices
 dev-python/insteon-frontend-home-assistant 0.7.0: The Insteon frontend for Home Assistant
 dev-python/intellifire4py 4.5.6: An API to read the status of an intellifire wifi module
@@ -649,7 +649,6 @@ dev-python/jaraco-net 10.2.3: Networking tools by jaraco
 dev-python/jellyfin-apiclient-python 1.19.0 1.21.0: Python API client for Jellyfin
 dev-python/jiter 0.9.0 0.16.0: Fast iterable JSON parser
 dev-python/js2py 0.74-r2: JavaScript to Python Translator & JavaScript interpreter in Python
-dev-python/jsonpath 0.82.2: An XPath for JSON
 dev-python/jsonpath-ng 1.7.0: Final implementation of JSONPath for Python that aims to be standard compliant
 dev-python/jsonpath-python 1.1.6: A lightweight and powerful JSONPath implementation for Python
 dev-python/jsonrpc-async 2.1.0: A JSON-RPC client library for asyncio
@@ -667,7 +666,7 @@ dev-python/keyrings-alt 5.0.2: Alternate keyring implementations
 dev-python/kiosker-python-api 1.2.9: A python wrapper for the Kiosker API
 dev-python/kiwiki-client 0.1.2: KIWI Lock Client Library
 dev-python/knocki 0.4.2: Asynchronous Python client for Knocki
-dev-python/knx-frontend 2026.11.8.11926 2026.11.29.210756: KNX panel for Home Assistant
+dev-python/knx-frontend 2026.11.8.11926 2026.11.29.210756 2026.12.3.95500: KNX panel for Home Assistant
 dev-python/knx-telegram-store 0.15.2 0.16.0: A standalone, host-agnostic Python library for KNX telegram persistence
 dev-python/krakenex 2.2.2: kraken.com cryptocurrency exchange API
 dev-python/lacrosse-view 1.1.2: Client for retrieving data from the La Crosse View cloud
@@ -737,7 +736,7 @@ dev-python/meteofrance-api 1.5.0: Python client for Meteo-France API
 dev-python/mficlient 0.5.0: A remote control client for Ubiquiti's mFi system
 dev-python/micloud 0.5: Xiaomi cloud connect library
 dev-python/microbeespy 0.3.5: microBees Python Library
-dev-python/midea-local 15.2.0 15.2.1 15.4.0: Control your Midea M-Smart appliances via local area network
+dev-python/midea-local 15.2.1 15.4.0: Control your Midea M-Smart appliances via local area network
 dev-python/mill-local 0.5.0: A python3 library to communicate with Mill
 dev-python/millheater 0.14.1: A python3 library to communicate with Mill
 dev-python/miniaudio 1.71: Bindings for the miniaudio library and its decoders (mp3, flac, ogg vorbis, wav)
@@ -747,7 +746,7 @@ dev-python/mitsubishi-comfort 0.6.0 0.6.2: Mitsubishi minisplit control via Kumo
 dev-python/mlflow 3.1.4: MLflow is an open source platform for the complete machine learning lifecycle
 dev-python/moat-ble 0.1.1: Manager Moat BLE Devices
 dev-python/mock-open 1.4.0: A better mock for file I/O
-dev-python/modbus-connection 4.12.7 4.12.8: A small, backend-neutral Modbus connection abstraction (pymodbus / tmodbus)
+dev-python/modbus-connection 4.12.8: A small, backend-neutral Modbus connection abstraction (pymodbus / tmodbus)
 dev-python/moehlenhoff-alpha2 1.4.0: Python client for the Moehlenhoff Alpha2 underfloor heating system
 dev-python/momonga 0.7.0: Python Route B Library for Low-voltage Smart Electric Energy Meters
 dev-python/monarchmoneycommunity 1.6.0: Monarch Money API for Python
@@ -959,7 +958,7 @@ dev-python/pydevd 3.5.0: PyDev.Debugger (used in PyDev, PyCharm and VSCode Pytho
 dev-python/pydexcom 0.5.1: Python API to interact with Dexcom Share API
 dev-python/pydiscovergy 3.0.2: Async Python 3 library for interacting with Discovergy smart meters API
 dev-python/pydoods 1.0.2: A Python wrapper for the DOODS image detection service
-dev-python/pydrawise 2026.10.1 2026.11.0: Python API for interacting with Hydrawise sprinkler controllers
+dev-python/pydrawise 2026.11.0: Python API for interacting with Hydrawise sprinkler controllers
 dev-python/pydroid-ipcam 3.0.0: Library for handling the Android IP Webcam app
 dev-python/pydroplet 2.5.0: Package to connect to a Droplet device
 dev-python/pyduotecno 2024.10.1: Open-source home automation platform running on Python 3
@@ -971,7 +970,7 @@ dev-python/pyedimax 0.2.1: Interface with Edimax Smart Plugs
 dev-python/pyefergy 22.5.0: An API library for Efergy energy meters
 dev-python/pyegps 0.2.5: Controlling Energenie Power Strips with python
 dev-python/pyelectra 1.2.10 1.2.15: Electra Smart Python Integration
-dev-python/pyemby 1.10: Provides a python interface to interact with a Emby media server
+dev-python/pyemby 1.10 1.11: Provides a python interface to interact with a Emby media server
 dev-python/pyemoncms 0.1.3: A python library to interrogate emoncms API
 dev-python/pyenphase 4.4.0 6.1.0: Library to control enphase envoy
 dev-python/pyenvertechevt800 0.2.4: Library to interface an Envertech EVT-800 device
@@ -1185,7 +1184,7 @@ dev-python/python-decouple 3.8: Strict separation of settings from code
 dev-python/python-didl-lite 1.5.0: DIDL-Lite (Digital Item Declaration Language) tools for Python
 dev-python/python-digitalocean 1.13.2: digitalocean.com API to manage Droplets and Images
 dev-python/python-dropbox-api 0.1.6: Lightweight wrapper for the Dropbox API intended for use in Home Assistant
-dev-python/python-duco-connectivity 0.18.0: Async HTTP client for the local Duco Connectivity API
+dev-python/python-duco-connectivity 0.18.0 0.19.0: Async HTTP client for the local Duco Connectivity API
 dev-python/python-ecobee-api 0.4.2: Python API for talking to Ecobee thermostats
 dev-python/python-engineio 4.13.1: Python implementation of the Engine.IO realtime server
 dev-python/python-engineio-v3 3.14.2: Python implementation of the Engine.IO realtime server
@@ -1196,8 +1195,8 @@ dev-python/python-google-drive-api 0.2.1: A python client library for Google Dri
 dev-python/python-google-maps-routing-api 0.0.4: A python client library for Google Maps Routes API
 dev-python/python-google-weather-api 0.0.10 0.0.11: A python client library for Google Weather API
 dev-python/python-homeassistant-analytics 0.9.0: Asynchronous Python client for Homeassistant Analytics
-dev-python/python-homewizard-energy 10.2.0 10.4.0: Asynchronous Python client for the HomeWizard Energy
-dev-python/python-hotspring 3.1.0 5.0.1: A python library to interact with HotSpring Connected Spa Kit 2 (79994)
+dev-python/python-homewizard-energy 10.2.0 10.4.0 10.4.1: Asynchronous Python client for the HomeWizard Energy
+dev-python/python-hotspring 3.1.0 5.0.1 5.0.2: A python library to interact with HotSpring Connected Spa Kit 2 (79994)
 dev-python/python-hpilo 4.4.3: Accessing the HP iLO XML interface from python
 dev-python/python-http-client 3.3.2: HTTP REST client, simplified for Python
 dev-python/python-izone 1.3.12 2.1.2: A python interface to the iZone airconditioner controller
@@ -1216,7 +1215,7 @@ dev-python/python-openevse-http 1.8.0: Python wrapper for OpenEVSE HTTP API
 dev-python/python-opensky 1.0.1: Asynchronous Python client for Opensky API
 dev-python/python-otbr-api 3.1.0: API to interact with an OTBR via its REST API
 dev-python/python-overseerr 0.9.0 0.10.1: Asynchronous Python client for Overseerr
-dev-python/python-picnic-api 2.0.1 2.0.2: Unofficial Python wrapper for the Picnic API
+dev-python/python-picnic-api 2.0.1 2.0.2 2.0.4: Unofficial Python wrapper for the Picnic API
 dev-python/python-pooldose 0.9.10: Unoffical async Python client for SEKO PoolDose devices
 dev-python/python-qube-heatpump 1.17.0 1.19.0: Async Modbus client for Qube Heat Pumps
 dev-python/python-rabbitair 0.0.8: Python library for local control of Rabbit Air air purifiers
@@ -1293,7 +1292,7 @@ dev-python/refoss-ha 1.2.6: Refoss to support for Home Assistant
 dev-python/regenmaschine 2024.3.0: A simple API for RainMachine sprinkler controllers
 dev-python/renault-api 0.6.3: Renault API
 dev-python/renson-endura-delta 1.7.2: Unofficial Renson endura delta Python library
-dev-python/reolink-aio 0.23.0 0.23.2: Reolink NVR/cameras API package
+dev-python/reolink-aio 0.23.0 0.23.2 0.23.3: Reolink NVR/cameras API package
 dev-python/requests-mock 1.12.1: Mock out responses from the requests package
 dev-python/respx 0.22.0-r1: Mock HTTPX with awesome request patterns and response side effects
 dev-python/restrictedpython 8.5: subset of Python which allows program input into a trusted environment
@@ -1375,7 +1374,7 @@ dev-python/soco 0.32.1 0.32.5: SoCo (Sonos Controller) is a simple library to co
 dev-python/sofar-modbus 0.25.3 0.32.0: Read Sofar Solar inverters over Modbus
 dev-python/solaredge-web 0.5.0 0.5.1: A python client library for SolarEdge Web
 dev-python/solaredged 0.5.0: Asynchronous Python client for SolarEdge inverters over Modbus
-dev-python/solarlog-cli 0.7.1 0.7.3: Python library to access the Solar-Log
+dev-python/solarlog-cli 0.7.1 0.7.3 0.7.4: Python library to access the Solar-Log
 dev-python/solarman-opendata 0.0.3: Asynchronous Python API for Solarman devices
 dev-python/solax 3.2.4: Solax inverter API client
 dev-python/solyx-energy-api-client 0.2.0: Async API client for Solyx Energy devices
@@ -1507,7 +1506,7 @@ dev-python/victron-vrm 0.1.14: Async Python client for the Victron Energy VRM AP
 dev-python/vilfo-api-client 0.5.0: Simple wrapper client for the Vilfo router API
 dev-python/vincenty 0.1.4: Calculate the geographical distance between 2 points with extreme accuracy
 dev-python/visionpluspython 1.1.0: Python API wrapper for Watts Vision+ smart heating system
-dev-python/vizaio 0.7.0 0.7.1: Modern async Python client and CLI for Vizio SmartCast devices
+dev-python/vizaio 0.7.1: Modern async Python client and CLI for Vizio SmartCast devices
 dev-python/vobject 0.9.9: Python package for parsing and generating vCard and vCalendar files
 dev-python/voip-utils 0.5.1: Voice over IP Utilities
 dev-python/volkszaehler 0.4.0: Python Wrapper for interacting with the Volkszahler API

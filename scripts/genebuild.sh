@@ -432,7 +432,7 @@ src_prepare() {
 		xargs -0r sed -i 's/"numpy==/"numpy>=/' || die
 EOF
 grep "IUSE=" "$EBUILD_PATH" | cut -d\" -f2 | tr ' ' '\n' | while read -r use; do
-  test -d "/var/tmp/portage/app-misc/${EBUILD}/work/${EBUILD/_beta/b}/homeassistant/components/${use/+/}/" && echo "	use ${use/+/} || rm -r \"\${WORKDIR}/\${P}/homeassistant/components/${use/+/}/\"" >> "$EBUILD_PATH"
+  test -d "/var/tmp/portage/app-misc/${EBUILD}/work/${EBUILD/_beta/b}/homeassistant/components/${use/+/}/" && echo "	use ${use/+/} || rm -r \"\${S}/homeassistant/components/${use/+/}/\" || die" >> "$EBUILD_PATH"
 done
 cat >> "$EBUILD_PATH" <<EOF
 	distutils-r1_src_prepare

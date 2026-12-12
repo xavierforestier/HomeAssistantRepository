@@ -434,7 +434,10 @@ EOF
 grep "IUSE=" "$EBUILD_PATH" | cut -d\" -f2 | tr ' ' '\n' | while read -r use; do
   test -d "/var/tmp/portage/app-misc/${EBUILD}/work/${EBUILD/_beta/b}/homeassistant/components/${use/+/}/" && echo "	use ${use/+/} || rm -r \"\${WORKDIR}/\${P}/homeassistant/components/${use/+/}/\"" >> "$EBUILD_PATH"
 done
+# the removed integrations stay in the discovery tables of homeassistant/generated,
+# and every device discovered for one of them logs "Cannot find integration"
 cat >> "$EBUILD_PATH" <<EOF
+	"\${EPYTHON}" "\${FILESDIR}/\${PN}-prune-discovery.py" "\${S}/homeassistant" || die
 	distutils-r1_src_prepare
 }
 INSTALL_DIR="/opt/\${PN}"

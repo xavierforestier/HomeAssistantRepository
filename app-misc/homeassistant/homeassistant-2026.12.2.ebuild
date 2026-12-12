@@ -77,6 +77,8 @@ RDEPEND="${RDEPEND}
 	~dev-python/lru-dict-1.4.1
 	~dev-python/matter-ble-proxy-0.7.1
 	~dev-python/matter-python-client-1.6.1
+	~dev-python/meteorjson-orjson-0.1.0
+	~dev-python/meteorjson-3.13.0
 	~media-libs/mutagen-1.48.1
 	~dev-python/openai-3.26.0
 	~dev-python/orjson-3.13.0
@@ -302,7 +304,7 @@ RDEPEND="${RDEPEND}
 	bthome? (     ~dev-python/bthome-ble-3.25.0 )
 	bt-smarthub? (     ~dev-python/btsmarthub-devicelist-0.2.3 )
 	buienradar? (     ~dev-python/buienradar-1.0.9 )
-	busybar? ( )
+	busybar? (     ~dev-python/busylib-2.6.1[aiohttp] )
 	caldav? (     ~dev-python/caldav-3.7.0_alpha0     ~dev-python/icalendar-6.3.1     ~dev-python/vobject-0.9.9 )
 	cambridge-audio? (     ~dev-python/aiostreammagic-2.13.2 )
 	camera? (     ~dev-python/pyturbojpeg-1.8.3 )
@@ -380,7 +382,7 @@ RDEPEND="${RDEPEND}
 	duotecno? (     ~dev-python/pyduotecno-2024.10.1 )
 	dwd-weather-warnings? (     ~dev-python/dwdwfsapi-1.2.0 )
 	dynalite? (     ~dev-python/dynalite-devices-0.1.47     ~dev-python/dynalite-panel-0.0.4 )
-	e3dc? ( )
+	e3dc? (     ~dev-python/e3dc-ess-modbus-0.2.0 )
 	eafm? (     ~dev-python/aioeafm-0.1.2 )
 	earn-e-p1? (     ~dev-python/earn-e-p1-0.4.2 )
 	easyenergy? (     ~dev-python/easyenergy-3.0.1 )
@@ -402,7 +404,7 @@ RDEPEND="${RDEPEND}
 	ekeybionyx? (     ~dev-python/ekey-bionyxpy-1.0.1 )
 	electrasmart? (     ~dev-python/pyelectra-1.2.15 )
 	electric-kiwi? (     ~dev-python/electrickiwi-api-0.9.14 )
-	electrolux? ( )
+	electrolux? (     ~dev-python/electrolux-group-developer-sdk-0.7.0 )
 	elevenlabs? (     ~dev-python/elevenlabs-2.51.0     ~dev-python/sentence-stream-1.3.0 )
 	elgato? (     ~dev-python/elgato-6.1.1 )
 	elkm1? (     ~dev-python/elkm1-lib-2.2.17 )
@@ -633,7 +635,7 @@ RDEPEND="${RDEPEND}
 	intelliclima? (     ~dev-python/pyintelliclima-0.5.0 )
 	intellifire? (     ~dev-python/intellifire4py-4.5.6 )
 	intesishome? (     ~dev-python/pyintesishome-2.5.0 )
-	intesis-modbus? ( )
+	intesis-modbus? (     ~dev-python/intesis-gw-modbus-0.3.1 )
 	iometer? (     ~dev-python/iometer-1.0.2 )
 	iotawatt? (     ~dev-python/ha-iotawattpy-0.3.0 )
 	iotty? (     ~dev-python/iottycloud-0.3.0 )
@@ -928,7 +930,7 @@ RDEPEND="${RDEPEND}
 	portainer? (     ~dev-python/pyportainer-1.0.53 )
 	powerfox-local? (     ~dev-python/powerfox-2.1.3 )
 	powerfox? (     ~dev-python/powerfox-2.1.3 )
-	powersensor-au? ( )
+	powersensor-au? (     ~dev-python/powersensor-local-2.4.1 )
 	powerwall? (     ~dev-python/tesla-powerwall-0.5.3 )
 	prana? (     ~dev-python/prana-api-client-0.12.0 )
 	private-ble-device? (     ~dev-python/bluetooth-data-tools-1.29.24 )
@@ -1175,7 +1177,7 @@ RDEPEND="${RDEPEND}
 	thread? (     ~dev-python/pyroute2-0.9.6     ~dev-python/python-otbr-api-3.1.0 )
 	threema? (     ~dev-python/aiothreema-0.3.0 )
 	tibber? (     ~dev-python/pytibber-0.39.1 )
-	tile-ble? ( )
+	tile-ble? (     ~dev-python/tile-ble-0.1.0 )
 	tile? (     ~dev-python/pytile-2024.12.0 )
 	tilt-ble? (     ~dev-python/tilt-ble-1.0.1 )
 	tilt-pi? (     ~dev-python/tilt-pi-0.2.1 )
@@ -1204,7 +1206,7 @@ RDEPEND="${RDEPEND}
 	transport-nsw? (     ~dev-python/pytransportnsw-0.1.1 )
 	trend? (     >=dev-python/numpy-2.3.2 )
 	triggercmd? (     ~dev-python/triggercmd-0.0.36 )
-	trimlight? ( )
+	trimlight? (     ~dev-python/aiotrimlight-0.4.0 )
 	trmnl? (     ~dev-python/trmnl-0.2.0 )
 	tts? (     ~media-libs/mutagen-1.48.1 )
 	tuya? (     ~dev-python/tuya-device-handlers-2026.12.2     ~dev-python/tuya-device-sharing-sdk-0.2.15 )

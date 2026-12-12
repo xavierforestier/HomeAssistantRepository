@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  12 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -knx-frontend-2026.11.8.11926.ebuild:
+  app-misc/homeassistant 2026.12.2
+
 *knx-frontend-2026.12.3.95500 (09 Dec 2026)
 
   09 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

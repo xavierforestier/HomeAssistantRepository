@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  12 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -python-picnic-api-2.0.1.ebuild:
+  app-misc/homeassistant 2026.12.2
+
 *python-picnic-api-2.0.4 (09 Dec 2026)
 
   09 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

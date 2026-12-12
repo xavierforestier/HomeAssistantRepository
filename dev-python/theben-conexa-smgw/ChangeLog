@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  12 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -theben-conexa-smgw-0.4.3.ebuild:
+  app-misc/homeassistant 2026.12.2
+
 *theben-conexa-smgw-0.4.4 (28 Nov 2026)
 
   28 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

@@ -482,8 +482,10 @@ elif [ "$#" -eq 3 ] && [ "$2" == "upgrade" ] || [ "$2" == "create"  ]; then
   # Recursively check subdependencies
   popd > /dev/null || exit
   if $0 "${category}/${package}" build; then
+    popd > /dev/null || exit 0
     exit 0
   else 
+    popd > /dev/null || exit 7
     exit 7
   fi
 

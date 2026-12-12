@@ -18,6 +18,10 @@ KEYWORDS="amd64 arm arm64 x86"
 RDEPEND="
 	>=dev-python/meteorjson-3.12[${PYTHON_USEDEP}]
 "
+src_prepare() {
+	rm "startup/meteorjson_orjson_startup.pth" "startup/meteorjson_orjson_startup.start"
+	eapply_user
+}
 
 EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

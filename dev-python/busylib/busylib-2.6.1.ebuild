@@ -10,7 +10,7 @@ inherit distutils-r1 pypi
 
 DESCRIPTION="Python library for Busy Bar API"
 HOMEPAGE="https://github.com/busy-app/busylib-py https://pypi.org/project/busylib"
-
+IUSE="aiohttp"
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
@@ -24,6 +24,7 @@ RDEPEND="
 	>=dev-python/pydantic-2.9[${PYTHON_USEDEP}]
 	>=dev-python/protobuf-6.31.1[${PYTHON_USEDEP}]
 	>=dev-python/httpx2-2[${PYTHON_USEDEP}]
+	aiohttp? ( >=dev-python/aiohttp-3.9[${PYTHON_USEDEP}] )
 "
 
 EPYTEST_PLUGINS=()

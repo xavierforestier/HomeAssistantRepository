@@ -11,6 +11,7 @@ inherit distutils-r1 pypi
 DESCRIPTION="Python library for Busy Bar API"
 HOMEPAGE="https://github.com/busy-app/busylib-py https://pypi.org/project/busylib"
 IUSE="aiohttp"
+
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"

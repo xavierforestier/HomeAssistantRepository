@@ -51,7 +51,7 @@ BDEPEND="
 EPYTEST_PLUGINS=()
 # signal handling tests hang often
 EPYTEST_RERUNS=5
-: ${EPYTEST_TIMEOUT=15}
+: "${EPYTEST_TIMEOUT=15}"
 EPYTEST_XDIST=1
 distutils_enable_tests pytest
 
@@ -66,7 +66,7 @@ src_prepare() {
 
 	sed -i -e '/INSTALL_REQUIRES/s:~=:>=:' setup.py || die
 	# remove bundled certs
-	find -name "roots.pem" -delete || die
+	find . -name "roots.pem" -delete || die
 }
 
 src_configure() {
@@ -75,7 +75,8 @@ src_configure() {
 	# https://github.com/grpc/grpc/issues/36158
 	filter-lto
 
-	export GRPC_PYTHON_BUILD_EXT_COMPILER_JOBS="$(makeopts_jobs)"
+	GRPC_PYTHON_BUILD_EXT_COMPILER_JOBS="$(makeopts_jobs)"
+	export GRPC_PYTHON_BUILD_EXT_COMPILER_JOBS
 	# system abseil-cpp crashes with USE=-debug, sigh
 	# https://bugs.gentoo.org/942021
 	#export GRPC_PYTHON_BUILD_SYSTEM_ABSL=1

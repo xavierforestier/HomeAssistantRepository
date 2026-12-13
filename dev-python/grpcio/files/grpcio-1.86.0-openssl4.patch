@@ -1,0 +1,11 @@
+--- a/src/core/tsi/ssl_transport_security_utils.cc	2026-12-12 19:35:18.643175074 +0100
++++ a/src/core/tsi/ssl_transport_security_utils.cc	2026-12-12 19:36:08.304375297 +0100
+@@ -486,7 +486,7 @@
+   if (cert == nullptr) {
+     return absl::InvalidArgumentError("cert is null");
+   }
+-  X509_NAME* subject_name = X509_get_subject_name(cert);
++  auto* subject_name = X509_get_subject_name(cert);
+   if (subject_name == nullptr) {
+     return absl::NotFoundError("Could not get subject name from certificate.");
+   }

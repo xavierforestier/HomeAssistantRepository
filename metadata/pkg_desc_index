@@ -9,6 +9,7 @@ acct-user/node-red 0: A user for node-red
 acct-user/zigbee2mqtt 0-r2: A user for zigbee2mqtt
 acct-user/zwavejs2mqtt 0: zwavejs2mqtt User
 app-crypt/acme 5.7.0: An implementation of the ACME protocol
+app-crypt/certbot 5.7.0-r1: Let's Encrypt client to automate deployment of X.509 certificates
 app-misc/home-assistant-cli 1.0.0 1.0.1: The Home Assistant Command-line Interface (hass-cli)
 app-misc/homeassistant 2026.12.0 2026.12.1 2026.12.2: Open-source home automation platform running on Python.
 app-misc/mosquitto 2.1.2: An Open Source MQTT v3 Broker
@@ -541,6 +542,7 @@ dev-python/greenplanet-energy-api 0.1.10: Python API client for Green Planet Ene
 dev-python/gridnet 5.0.1: Asynchronous Python client for a NET2GRID devices
 dev-python/growattserver 2.2.0: A package to talk to growatt server
 dev-python/grpc-google-iam-v1 0.14.3: GRPC library for the google-iam-v1 service
+dev-python/grpcio 1.86.0-r1: HTTP/2-based RPC framework
 dev-python/grpcio-reflection 1.85.3: Standard Protobuf Reflection Service for gRPC
 dev-python/grpcio-tools 1.68.1: Package for gRPC Python tools
 dev-python/gspread 6.2.1: Google Spreadsheets Python API

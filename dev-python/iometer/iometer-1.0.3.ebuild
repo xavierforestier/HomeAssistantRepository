@@ -21,4 +21,5 @@ RDEPEND="
 	>=dev-python/aiohttp-sse-client2-0.2.1[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

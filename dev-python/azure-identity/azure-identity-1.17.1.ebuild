@@ -25,4 +25,5 @@ RDEPEND=">=dev-python/azure-core-1.23.0[${PYTHON_USEDEP}]
 	>=dev-python/msal-extensions-0.3.0[${PYTHON_USEDEP}]
 	>=dev-python/typing-extensions-4.0.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

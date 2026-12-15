@@ -25,4 +25,5 @@ RDEPEND="
 	>=dev-python/shortuuid-1.0.11[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

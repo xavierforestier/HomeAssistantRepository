@@ -45,4 +45,5 @@ src_unpack() {
 	mv "${WORKDIR}/python-genai-${PV}" "${S}"
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

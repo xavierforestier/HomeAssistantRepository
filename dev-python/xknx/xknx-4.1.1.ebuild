@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/ifaddr-0.1.7[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

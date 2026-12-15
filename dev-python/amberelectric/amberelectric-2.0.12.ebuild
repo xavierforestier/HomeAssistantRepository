@@ -23,4 +23,5 @@ RDEPEND=">=dev-python/urllib3-1.25.3[${PYTHON_USEDEP}]
 	>=dev-python/aenum-3.1.11[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/aiohttp-3.14.1[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

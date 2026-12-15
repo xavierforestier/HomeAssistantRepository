@@ -21,4 +21,5 @@ RDEPEND="
 	>=dev-python/voluptuous-0.15[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -23,6 +23,7 @@ RDEPEND="
 	~dev-python/vacuum-map-parser-base-0.1.5[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 src_prepare() {

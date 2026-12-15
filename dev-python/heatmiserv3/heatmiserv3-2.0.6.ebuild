@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/importlib-resources-6.1.1[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

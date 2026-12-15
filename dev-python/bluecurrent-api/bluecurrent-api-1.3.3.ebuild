@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/pytz-2023.4[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

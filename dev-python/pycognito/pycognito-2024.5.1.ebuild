@@ -23,4 +23,5 @@ RDEPEND=">=dev-python/boto3-1.10.49[${PYTHON_USEDEP}]
 		 >=dev-python/pyjwt-2.8.0[${PYTHON_USEDEP}]
 		 >=dev-python/requests-2.22.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

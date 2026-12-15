@@ -25,4 +25,5 @@ RDEPEND="
 	>=dev-util/ruff-0.14.4
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

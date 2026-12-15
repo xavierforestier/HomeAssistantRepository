@@ -9,7 +9,7 @@ inherit readme.gentoo-r1 pypi distutils-r1
 DESCRIPTION="ESPHome Device Builder Dashboard"
 HOMEPAGE="https://github.com/esphome/device-builder https://esphome.io https://pypi.org/project/esphome-device-builder"
 
-LICENSE="Apache2.0"
+LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
@@ -62,4 +62,3 @@ pkg_postinst() {
 
 EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
-

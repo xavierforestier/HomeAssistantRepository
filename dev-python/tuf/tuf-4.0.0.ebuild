@@ -21,4 +21,5 @@ DOCS="README.md"
 RDEPEND=">=dev-python/requests-2.19.1[${PYTHON_USEDEP}]
 	~dev-python/securesystemslib-1.0.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

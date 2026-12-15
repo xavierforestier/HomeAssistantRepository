@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/unicode-rbnf-2.4.1[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

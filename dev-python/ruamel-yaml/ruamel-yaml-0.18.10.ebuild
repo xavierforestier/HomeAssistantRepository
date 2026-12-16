@@ -26,6 +26,7 @@ RDEPEND="
 	dev-python/ruamel-yaml-clib[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_compile() {

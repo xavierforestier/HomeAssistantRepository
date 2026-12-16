@@ -20,4 +20,5 @@ DOCS="README.md"
 RDEPEND=">=dev-python/aiohttp-3.8.4[${PYTHON_USEDEP}]
 	>=dev-python/mashumaro-3.13.1[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

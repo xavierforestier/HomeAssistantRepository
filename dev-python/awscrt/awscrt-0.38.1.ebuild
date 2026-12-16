@@ -22,4 +22,5 @@ src_configure() {
 	export AWS_CRT_BUILD_USE_SYSTEM_LIBCRYPTO=1
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

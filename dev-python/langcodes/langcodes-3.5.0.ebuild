@@ -16,4 +16,5 @@ SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
 PYTEST_PLUGINS=()
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

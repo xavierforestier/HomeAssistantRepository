@@ -36,6 +36,7 @@ BDEPEND="
 distutils_enable_sphinx docs \
 	dev-python/furo
 EPYTEST_XDIST=1
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_test() {

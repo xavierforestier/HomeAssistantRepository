@@ -20,6 +20,7 @@ RDEPEND=">=dev-python/ptyprocess-0.5[${PYTHON_USEDEP}]"
 DEPEND="
 	doc? ( dev-python/sphinx )"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_compile_all() {

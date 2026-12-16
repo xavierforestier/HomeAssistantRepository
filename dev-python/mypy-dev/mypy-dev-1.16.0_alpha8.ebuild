@@ -45,6 +45,7 @@ BDEPEND="
 "
 
 EPYTEST_XDIST=1
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 # frustratingly, mypyc produces non-deterministic output. If ccache is enabled it will be a waste of time,

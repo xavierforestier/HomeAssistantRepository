@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/meteocalc-1.1.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -34,6 +34,7 @@ BDEPEND="
 "
 
 distutils_enable_sphinx docs
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 src_prepare() {

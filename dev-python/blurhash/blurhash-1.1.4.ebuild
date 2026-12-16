@@ -17,4 +17,5 @@ IUSE="test"
 RESTRICT="!test? ( test )"
 
 DOCS="blurhash"
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

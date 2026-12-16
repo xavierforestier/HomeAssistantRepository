@@ -39,6 +39,7 @@ BDEPEND="
 "
 
 EPYTEST_XDIST=1
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 src_prepare() {

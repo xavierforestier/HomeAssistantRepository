@@ -36,4 +36,5 @@ python_test() {
 	py.test -v -v || die
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

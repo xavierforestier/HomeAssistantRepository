@@ -19,4 +19,5 @@ SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
 distutils_enable_sphinx docs/source
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

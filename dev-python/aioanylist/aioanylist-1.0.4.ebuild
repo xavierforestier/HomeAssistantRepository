@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Async-first pure-Python client for AnyList, reconstructed from the official web application"
+DESCRIPTION="Async-first pure-Python client for AnyList"
 HOMEPAGE="https://github.com/BookCatKid/aioanylist https://pypi.org/project/aioanylist"
 
 LICENSE="MIT"

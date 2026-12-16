@@ -32,4 +32,5 @@ RDEPEND="
 	>=dev-python/tzlocal-5.3.1[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

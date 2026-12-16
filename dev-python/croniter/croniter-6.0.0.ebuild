@@ -32,4 +32,5 @@ python_test() {
 	py.test -v src/croniter/tests || die "tests failed"
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

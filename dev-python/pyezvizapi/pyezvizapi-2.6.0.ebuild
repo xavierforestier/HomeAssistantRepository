@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/xmltodict-0.14.2[${PYTHON_USEDEP}]
 	>=dev-python/pycryptodome-3.21.0[${PYTHON_USEDEP}]
 "
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

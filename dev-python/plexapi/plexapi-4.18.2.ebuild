@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/websocket-client-1.3.3[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

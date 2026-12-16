@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/bleak-retry-connector-1.4.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

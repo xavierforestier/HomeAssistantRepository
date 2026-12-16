@@ -24,4 +24,5 @@ RDEPEND="
 	>=dev-python/urllib3-1.26.5[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

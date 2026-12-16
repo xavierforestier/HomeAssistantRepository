@@ -44,6 +44,7 @@ BDEPEND="
 "
 
 : "${EPYTEST_TIMEOUT:-180}"
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_test() {

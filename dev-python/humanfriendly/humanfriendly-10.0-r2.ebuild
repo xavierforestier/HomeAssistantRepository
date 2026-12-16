@@ -30,6 +30,7 @@ PATCHES=(
 	"${FILESDIR}/${PN}-10.0-py3.13.patch"
 )
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 distutils_enable_sphinx docs
 

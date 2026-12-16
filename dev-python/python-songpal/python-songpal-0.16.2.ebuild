@@ -24,4 +24,5 @@ RDEPEND="
 	dev-python/async-upnp-client[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

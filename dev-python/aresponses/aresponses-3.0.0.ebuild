@@ -20,4 +20,5 @@ DOCS="README.md"
 RDEPEND=">=dev-python/aiohttp-3.7.0[${PYTHON_USEDEP}]
 	dev-python/pytest-asyncio[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

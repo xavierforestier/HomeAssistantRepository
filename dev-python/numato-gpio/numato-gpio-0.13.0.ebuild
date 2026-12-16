@@ -24,4 +24,5 @@ BDEPEND="
 		dev-python/pytest-xdist[${PYTHON_USEDEP}]
 	)"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

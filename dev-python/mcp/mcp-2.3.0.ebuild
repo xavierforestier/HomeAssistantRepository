@@ -34,4 +34,5 @@ RDEPEND="
 	>=dev-python/opentelemetry-api-1.28.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

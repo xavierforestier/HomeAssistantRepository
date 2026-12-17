@@ -54,7 +54,6 @@ KEYWORDS="amd64 arm arm64 x86"
 
 RDEPEND="
 	${RUST_DEPEND}
-	~dev-python/meteorjson-orjson-0.1.0[${PYTHON_USEDEP}]
 "
 src_unpack() {
 	cargo_src_unpack

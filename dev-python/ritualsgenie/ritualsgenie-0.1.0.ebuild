@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Asynchronous Python client for the Rituals Perfume Genie API."
+DESCRIPTION="Asynchronous Python client for the Rituals Perfume Genie API"
 HOMEPAGE="https://github.com/frenck/python-ritualsgenie https://pypi.org/project/ritualsgenie"
 
 LICENSE="MIT"

@@ -8,7 +8,5 @@
   <upstream>
     <remote-id type="github">spdevpro/trimlight-ha-api</remote-id>
     <remote-id type="pypi">aiotrimlight</remote-id>
-    <maintainer>
-    </maintainer>
   </upstream>
 </pkgmetadata>

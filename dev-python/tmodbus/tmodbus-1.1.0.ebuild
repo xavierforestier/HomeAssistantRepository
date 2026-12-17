@@ -10,10 +10,11 @@ inherit distutils-r1 pypi
 
 DESCRIPTION="A modern, strongly typed Modbus client library"
 HOMEPAGE="https://github.com/wlcrs/tmodbus https://pypi.org/project/tmodbus"
-IUSE="async-serial security"
 LICENSE="BSD"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
+
+IUSE="async-serial security"
 
 RDEPEND="
 	>=dev-python/tenacity-8.2.0[${PYTHON_USEDEP}]

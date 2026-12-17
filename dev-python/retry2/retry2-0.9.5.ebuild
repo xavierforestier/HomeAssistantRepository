@@ -30,4 +30,5 @@ src_unpack() {
 	export PBR_VERSION=${PV}
 	mv "${WORKDIR}/retry-${PV}" "${S}"
 }
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

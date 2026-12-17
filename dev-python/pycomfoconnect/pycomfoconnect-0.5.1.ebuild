@@ -19,4 +19,5 @@ DOCS="README.rst"
 
 RDEPEND=">=dev-python/protobuf-3.20.3[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

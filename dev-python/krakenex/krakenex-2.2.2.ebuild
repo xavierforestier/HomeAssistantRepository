@@ -20,4 +20,5 @@ DOCS="README.rst"
 
 RDEPEND=">=dev-python/requests-2.18.2[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

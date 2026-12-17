@@ -21,4 +21,5 @@ RDEPEND=">=dev-python/requests-2.5[${PYTHON_USEDEP}]
 	>=dev-python/six-1.9[${PYTHON_USEDEP}]
 	>=dev-python/pycryptodome-3.4.11[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

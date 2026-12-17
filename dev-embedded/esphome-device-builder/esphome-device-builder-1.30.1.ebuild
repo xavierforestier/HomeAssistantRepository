@@ -9,7 +9,7 @@ inherit readme.gentoo-r1 pypi distutils-r1
 DESCRIPTION="ESPHome Device Builder Dashboard"
 HOMEPAGE="https://github.com/esphome/device-builder https://esphome.io https://pypi.org/project/esphome-device-builder"
 
-LICENSE="Apache2.0"
+LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
@@ -20,7 +20,7 @@ BDEPEND="
 DEPEND="
 	acct-group/esphome
 	acct-user/esphome
-	~dev-python/esphome-device-builder-frontend-0.1.383[${PYTHON_USEDEP}]
+	~dev-python/esphome-device-builder-frontend-0.1.409[${PYTHON_USEDEP}]
 	>=dev-python/aiohttp-3.9.0[${PYTHON_USEDEP}]
 	>=dev-python/aiohttp-asyncmdnsresolver-0.1.1[${PYTHON_USEDEP}]
 	>=dev-python/colorlog-6.8.0[${PYTHON_USEDEP}]
@@ -29,7 +29,8 @@ DEPEND="
 	>=dev-python/ifaddr-0.2.0[${PYTHON_USEDEP}]
 	>=dev-python/icmplib-3.0.4[${PYTHON_USEDEP}]
 	>=dev-python/mashumaro-3.13[${PYTHON_USEDEP}]
-	>=dev-python/orjson-3.9.0[${PYTHON_USEDEP}]
+	>=dev-python/meteorjson-3.13.0[${PYTHON_USEDEP}]
+	>=dev-python/meteorjson-orjson-0.1.0[${PYTHON_USEDEP}]
 	>=dev-python/pyyaml-6.0[${PYTHON_USEDEP}]
 	>=dev-python/ruamel-yaml-0.18.0[${PYTHON_USEDEP}]
 	>=dev-python/voluptuous-0.13.1[${PYTHON_USEDEP}]
@@ -62,4 +63,3 @@ pkg_postinst() {
 
 EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
-

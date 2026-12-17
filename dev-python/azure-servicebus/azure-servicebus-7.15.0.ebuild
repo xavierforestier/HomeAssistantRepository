@@ -25,4 +25,5 @@ src_unpack() {
 	mv "${WORKDIR}/azure-servicebus-${PV}" "${WORKDIR}/azure_servicebus-${PV}"
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

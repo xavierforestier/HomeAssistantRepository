@@ -21,4 +21,5 @@ RDEPEND="
 	~dev-python/isodate-0.7.2[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

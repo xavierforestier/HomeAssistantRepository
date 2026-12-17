@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/cryptography-45.0.3[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

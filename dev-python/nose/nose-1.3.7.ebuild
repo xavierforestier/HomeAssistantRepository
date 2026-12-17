@@ -19,4 +19,5 @@ src_prepare() {
 	eapply "${FILESDIR}/nose-wtf.patch"
 	eapply_user
 }
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

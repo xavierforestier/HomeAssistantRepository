@@ -2,6 +2,14 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  16 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  aiobotocore-3.10.0.ebuild:
+  pkgcheck cleanup
+
+  15 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  aiobotocore-3.7.0.ebuild:
+  pkgcheck
+
   03 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   aiobotocore-3.10.0.ebuild:
   dev-embedded/esphome-device-builder 1.29.0

@@ -71,6 +71,7 @@ EPYTEST_DESELECT=(
 	tests/commands/install_uninstall_test.py::test_installed_from_venv
 )
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 DOCS=( CHANGELOG.md CONTRIBUTING.md README.md )

@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/numpy-1.24.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

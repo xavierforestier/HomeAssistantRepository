@@ -24,4 +24,5 @@ RDEPEND="
 	>=dev-python/pydantic-1.10.8[${PYTHON_USEDEP}]
 	>=dev-python/rich-10.0.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

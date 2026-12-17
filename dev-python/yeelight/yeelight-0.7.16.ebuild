@@ -31,4 +31,5 @@ python_test() {
 	yeelight/tests.py || die
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/requests-2.25[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -36,4 +36,5 @@ src_prepare() {
 	sed -i -e 's:example\.com:localhost:g' tests/test_client.py || die
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

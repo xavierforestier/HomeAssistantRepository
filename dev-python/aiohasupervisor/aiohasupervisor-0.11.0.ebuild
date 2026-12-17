@@ -30,4 +30,5 @@ BDEPEND="
 		dev-python/pytest-aiohttp[${PYTHON_USEDEP}]
 		dev-python/pytest-cov[${PYTHON_USEDEP}]
 	)"
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

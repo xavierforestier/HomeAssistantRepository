@@ -19,4 +19,5 @@ DOCS="README.md"
 RDEPEND="~dev-python/alarmdecoder-1.13.14[${PYTHON_USEDEP}]"
 BDEPEND="dev-python/setuptools-scm[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

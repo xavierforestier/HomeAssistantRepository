@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/http-ece-1.1.0[${PYTHON_USEDEP}]
 	>=dev-python/py-vapid-1.7.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

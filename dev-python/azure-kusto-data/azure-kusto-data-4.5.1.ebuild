@@ -26,4 +26,5 @@ RDEPEND=">=dev-python/python-dateutil-2.8.0[${PYTHON_USEDEP}]
 	>=dev-python/azure-core-1.11.0[${PYTHON_USEDEP}]
 	aio? ( >=dev-python/aiohttp-3.8.0[${PYTHON_USEDEP}] >=dev-python/asgiref-3.2.3[${PYTHON_USEDEP}] )"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

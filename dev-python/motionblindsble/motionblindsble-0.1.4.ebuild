@@ -24,4 +24,5 @@ RDEPEND="
 	>=dev-python/pycryptodome-3.18.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -25,4 +25,5 @@ RDEPEND="
 	>=dev-python/construct-typing-0.6.2[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

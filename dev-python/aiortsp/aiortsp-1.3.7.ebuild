@@ -21,4 +21,5 @@ DOCS="README.rst"
 RDEPEND="
 	dev-python/dpkt[${PYTHON_USEDEP}]
 "
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

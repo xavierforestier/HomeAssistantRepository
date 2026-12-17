@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  16 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  yt-dlp-2026.07.04.ebuild:
+  pkgcheck cleanup
+
   17 Aug 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   -yt-dlp-2026.03.17.ebuild:
   app-misc/homeassistant 2026.8.2

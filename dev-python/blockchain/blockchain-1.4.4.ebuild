@@ -19,4 +19,5 @@ RDEPEND="
 	dev-python/enum-compat[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -26,4 +26,5 @@ RDEPEND="
 	>=dev-python/habluetooth-3.42.0
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

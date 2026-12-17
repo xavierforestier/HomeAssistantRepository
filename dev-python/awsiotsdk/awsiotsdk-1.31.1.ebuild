@@ -28,4 +28,5 @@ src_unpack() {
 	mv "${WORKDIR}/aws-iot-device-sdk-python-v2-${PV}" "${WORKDIR}/${P}"
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

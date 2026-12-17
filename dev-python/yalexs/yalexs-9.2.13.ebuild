@@ -29,4 +29,5 @@ RDEPEND="
 	>=dev-python/python-socketio-5.11.3[asyncio-client,${PYTHON_USEDEP}]
 	dev-python/propcache[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

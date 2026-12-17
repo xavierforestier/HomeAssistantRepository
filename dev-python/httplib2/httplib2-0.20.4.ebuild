@@ -33,6 +33,7 @@ BDEPEND="
 	)
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 PATCHES=( "${FILESDIR}/${PN}-0.12.1-use-system-cacerts.patch" )

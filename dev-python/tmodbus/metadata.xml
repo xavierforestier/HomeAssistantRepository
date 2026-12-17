@@ -7,6 +7,6 @@
   </upstream>
   <use>
     <flag name="async-serial">Use serialx</flag>
-	<flag name="security"></flag>
+    <flag name="security">Handle TCP over SSL/TLS</flag>
   </use>
 </pkgmetadata>

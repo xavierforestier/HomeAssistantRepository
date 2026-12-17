@@ -16,4 +16,5 @@ KEYWORDS="amd64 arm arm64 x86"
 
 DOCS="README.rst"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

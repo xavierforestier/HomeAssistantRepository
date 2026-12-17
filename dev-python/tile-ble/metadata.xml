@@ -9,7 +9,7 @@
     <remote-id type="github">joostlek/python-tile-ble</remote-id>
     <remote-id type="pypi">tile-ble</remote-id>
     <maintainer>
-      <name>Joost Lekkerkerker <joostlek@outlook.com></name>
+      <name>Joost Lekkerkerker</name>
       <email>joostlek@outlook.com</email>
     </maintainer>
   </upstream>

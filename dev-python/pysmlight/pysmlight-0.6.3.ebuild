@@ -25,4 +25,5 @@ RDEPEND="
 	>=dev-python/mashumaro-3.10[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

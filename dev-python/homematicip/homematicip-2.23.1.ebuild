@@ -24,4 +24,5 @@ RDEPEND="
 	>=dev-python/httpx2-2.14[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

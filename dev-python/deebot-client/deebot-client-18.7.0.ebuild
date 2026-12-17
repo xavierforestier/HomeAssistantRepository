@@ -159,4 +159,5 @@ src_unpack() {
 	mv "${WORKDIR}/client.py-${PV}" "$S"
 	cargo_src_unpack
 }
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

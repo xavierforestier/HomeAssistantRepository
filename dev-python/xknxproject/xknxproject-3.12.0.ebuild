@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/pyzipper-0.3.6[${PYTHON_USEDEP}]
 	>=dev-python/striprtf-0.0.26[${PYTHON_USEDEP}]
 "
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

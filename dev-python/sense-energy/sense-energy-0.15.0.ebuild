@@ -27,4 +27,5 @@ RDEPEND="
 	>=dev-python/kasa-crypt-0.2.0[${PYTHON_USEDEP}]
 	dev-python/msgpack[${PYTHON_USEDEP}]
 "
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

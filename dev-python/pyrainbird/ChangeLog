@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  15 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  pyrainbird-6.6.0.ebuild, pyrainbird-6.10.0.ebuild:
+  pkgcheck
+
 *pyrainbird-6.10.0 (28 Nov 2026)
 
   28 Nov 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

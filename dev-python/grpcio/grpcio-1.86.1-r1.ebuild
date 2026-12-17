@@ -59,7 +59,7 @@ src_prepare() {
 	local PATCHES=(
 		# use system certs via certifi
 		"${FILESDIR}/${PN}-1.85.1-system-certs.patch"
-		"${FILESDIR}/${P}-openssl4.patch"
+		"${FILESDIR}/${PN}-1.86.0-openssl4.patch"
 	)
 
 	distutils-r1_src_prepare

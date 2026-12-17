@@ -22,4 +22,5 @@ DOCS="README.rst"
 
 RDEPEND="async? ( >=dev-python/aiofiles-0.4.0[${PYTHON_USEDEP}] )"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

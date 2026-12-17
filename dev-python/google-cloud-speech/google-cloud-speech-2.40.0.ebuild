@@ -26,6 +26,7 @@ RDEPEND="
 	>=dev-python/protobuf-4.25.8[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_install_all() {

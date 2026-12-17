@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="A Python API Client for the RainbowMiner multipool cryptominer."
+DESCRIPTION="A Python API Client for the RainbowMiner multipool cryptominer"
 HOMEPAGE="https://github.com/El1t3Mult1pl3x0r/rainbowminer-api-client https://pypi.org/project/rainbowminer-api-client"
 
 LICENSE="MIT"

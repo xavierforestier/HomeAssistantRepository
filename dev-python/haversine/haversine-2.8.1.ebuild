@@ -16,4 +16,5 @@ IUSE="test"
 RESTRICT="!test? ( test )"
 DOCS="README.md"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

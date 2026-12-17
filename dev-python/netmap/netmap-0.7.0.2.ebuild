@@ -20,4 +20,5 @@ DOCS="README.rst"
 
 RDEPEND="net-analyzer/nmap"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

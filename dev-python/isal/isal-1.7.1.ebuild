@@ -28,4 +28,5 @@ src_prepare() {
 	eapply_user
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

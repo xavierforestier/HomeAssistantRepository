@@ -20,4 +20,5 @@ DOCS="README.md"
 
 RDEPEND=">=dev-python/requests-oauthlib-1.3.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

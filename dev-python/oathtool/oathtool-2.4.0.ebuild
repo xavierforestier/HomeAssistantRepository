@@ -21,4 +21,5 @@ RDEPEND="
 	dev-python/autocommand[${PYTHON_USEDEP}]
 	dev-python/path[${PYTHON_USEDEP}]
 "
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

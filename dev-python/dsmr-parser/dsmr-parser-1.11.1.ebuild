@@ -24,4 +24,5 @@ RDEPEND="
 	~dev-python/dlms-cosem-21.3.2[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

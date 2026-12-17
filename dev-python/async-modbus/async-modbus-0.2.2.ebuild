@@ -37,4 +37,5 @@ src_prepare() {
 	sed -i "s/packages = find:/packages = async_modbus/g" -i setup.cfg || die
 	eapply_user
 }
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

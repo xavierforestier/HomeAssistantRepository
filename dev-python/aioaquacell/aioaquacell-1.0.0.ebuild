@@ -26,4 +26,5 @@ RDEPEND="
 	>=dev-python/aws-request-signer-1.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

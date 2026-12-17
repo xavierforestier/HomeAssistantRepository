@@ -29,4 +29,5 @@ RDEPEND="
 	>=dev-python/aiohttp-retry-2.8.3[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

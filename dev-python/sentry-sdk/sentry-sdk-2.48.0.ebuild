@@ -133,6 +133,5 @@ python_test() {
 		tests/utils/test_contextvars.py::test_leaks
 	)
 
-	local -x PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
 	epytest -p asyncio -p aiohttp -p pytest_forked
 }

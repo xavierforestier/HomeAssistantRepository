@@ -9,6 +9,7 @@
     <remote-id type="github">tronikos/python-google-maps-routing-api</remote-id>
     <remote-id type="pypi">python-google-maps-routing-api</remote-id>
     <maintainer>
+      <name>Tronikos</name>
       <email>tronikos@gmail.com</email>
     </maintainer>
   </upstream>

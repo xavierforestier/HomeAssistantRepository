@@ -20,4 +20,5 @@ RESTRICT="!test? ( test )"
 
 DOCS="README.rst"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -27,6 +27,7 @@ RDEPEND="
 	dev-python/brotlicffi[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 src_prepare( ) {

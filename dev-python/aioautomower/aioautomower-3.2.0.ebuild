@@ -27,4 +27,5 @@ RDEPEND="
 	>=dev-python/python-dateutil-2.9.0_p0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

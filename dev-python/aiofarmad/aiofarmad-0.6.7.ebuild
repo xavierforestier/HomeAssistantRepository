@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Unofficial asynchronous Python library to interact with the Mijn Farmad Apotheek API"
+DESCRIPTION="Asynchronous Python library to interact with the Mijn Farmad Apotheek API"
 HOMEPAGE="https://github.com/DaanVervacke/aiofarmad https://pypi.org/project/aiofarmad"
 
 LICENSE="MIT"

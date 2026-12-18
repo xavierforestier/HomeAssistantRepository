@@ -20,4 +20,5 @@ RDEPEND="
 	>=dev-python/starlette-0.41.3[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

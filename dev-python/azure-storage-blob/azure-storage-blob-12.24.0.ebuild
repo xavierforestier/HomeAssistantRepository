@@ -25,4 +25,5 @@ RDEPEND="
 	>=dev-python/isodate-0.6.1[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

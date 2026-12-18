@@ -105,6 +105,7 @@ EPYTEST_DESELECT=(
 	tests/project/test_config.py::test_win_core_root_dir
 )
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 PATCHES=(

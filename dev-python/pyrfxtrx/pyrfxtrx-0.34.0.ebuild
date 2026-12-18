@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/pyserial-2.7[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

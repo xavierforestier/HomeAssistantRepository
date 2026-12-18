@@ -30,4 +30,5 @@ src_install() {
 	rm -rf "${D}/tests"
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -19,6 +19,7 @@ RESTRICT="!test? ( test )"
 DOCS="README.md"
 
 RDEPEND=">=dev-python/aiohttp-3.8[${PYTHON_USEDEP}]"
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 src_prepare() {

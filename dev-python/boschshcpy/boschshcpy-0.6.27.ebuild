@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/requests-2.22[${PYTHON_USEDEP}]
 	>=dev-python/zeroconf-0.28.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

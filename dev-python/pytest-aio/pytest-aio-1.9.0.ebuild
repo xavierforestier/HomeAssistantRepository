@@ -22,4 +22,5 @@ RDEPEND="
 	dev-python/uvloop[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

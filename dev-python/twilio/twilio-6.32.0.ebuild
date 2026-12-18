@@ -32,4 +32,5 @@ python_test() {
 	nosetests tests || die "Tests fail with ${EPYTHON}"
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

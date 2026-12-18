@@ -20,4 +20,5 @@ RDEPEND="
 	>=dev-python/yarl-1.18.3[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

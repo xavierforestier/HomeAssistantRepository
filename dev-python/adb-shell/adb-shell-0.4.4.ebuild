@@ -22,4 +22,5 @@ RDEPEND="
 	dev-python/rsa[${PYTHON_USEDEP}]
 	usb? ( >=dev-python/libusb1-1.0.16[${PYTHON_USEDEP}] )"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

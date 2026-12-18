@@ -26,4 +26,5 @@ BDEPEND="
 		dev-python/pytest-asyncio[${PYTHON_USEDEP}]
 	)"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

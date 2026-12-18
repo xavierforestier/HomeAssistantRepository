@@ -26,6 +26,7 @@ RDEPEND="
 "
 
 EPYTEST_XDIST=1
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_prepare_all() {

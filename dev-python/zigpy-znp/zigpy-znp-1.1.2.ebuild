@@ -39,6 +39,7 @@ src_prepare() {
 	eapply_user
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 # TODO: Make symlinks for zigpy_znp/tools and add TOOLS.md and docs/*.pdf , but only it is in github package

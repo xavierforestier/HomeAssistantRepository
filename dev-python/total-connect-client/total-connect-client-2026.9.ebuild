@@ -22,4 +22,5 @@ RDEPEND="
 	>=dev-python/requests-oauthlib-2.0.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

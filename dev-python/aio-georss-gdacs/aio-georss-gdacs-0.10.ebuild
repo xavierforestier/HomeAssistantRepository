@@ -20,4 +20,5 @@ DOCS="README.md"
 RDEPEND=">=dev-python/aio-georss-client-0.13[${PYTHON_USEDEP}]
 	>=dev-python/python-dateutil-2.9.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

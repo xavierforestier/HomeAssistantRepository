@@ -9,6 +9,7 @@
     <remote-id type="github">TimoPtr/intesis-gw-modbus</remote-id>
     <remote-id type="pypi">intesis-gw-modbus</remote-id>
     <maintainer>
+      <name>Timothy</name>
       <email>6560631+TimoPtr@users.noreply.github.com</email>
     </maintainer>
   </upstream>

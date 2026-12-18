@@ -29,4 +29,5 @@ BDEPEND="
 		dev-python/tzlocal[${PYTHON_USEDEP}]
 	)"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

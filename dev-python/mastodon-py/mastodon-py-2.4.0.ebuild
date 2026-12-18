@@ -26,4 +26,5 @@ RDEPEND="
 	>=dev-python/blurhash-1.1.4[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

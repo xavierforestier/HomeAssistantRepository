@@ -34,4 +34,5 @@ RDEPEND=">=dev-python/requests-2.12.4[${PYTHON_USEDEP}]
 	dev-python/jaraco-itertools[${PYTHON_USEDEP}]
 	>=dev-python/jaraco-functools-3.6[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/beautifulsoup4-4.9[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

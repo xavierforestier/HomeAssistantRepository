@@ -2,6 +2,10 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+  16 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  habluetooth-7.1.2.ebuild, habluetooth-7.2.1.ebuild:
+  pkgcheck cleanup
+
 *habluetooth-7.2.1 (01 Dec 2026)
 
   01 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>

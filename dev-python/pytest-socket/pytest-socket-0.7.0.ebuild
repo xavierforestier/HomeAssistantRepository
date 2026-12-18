@@ -20,6 +20,7 @@ DOCS="README.md"
 
 RDEPEND=">=dev-python/pytest-6.2.5[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 src_prepare() {

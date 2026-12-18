@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Asynchronous Python client for Tile trackers over Bluetooth."
+DESCRIPTION="Asynchronous Python client for Tile trackers over Bluetooth"
 HOMEPAGE="https://github.com/joostlek/python-tile-ble https://pypi.org/project/tile-ble"
 
 LICENSE="MIT"

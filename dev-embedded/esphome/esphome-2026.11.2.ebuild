@@ -8,7 +8,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Make creating custom firmwares for ESP32/ESP8266 super easy."
+DESCRIPTION="Make creating custom firmwares for ESP32/ESP8266 super easy"
 HOMEPAGE="https://github.com/esphome/esphome https://pypi.org/project/esphome/"
 
 LICENSE="MIT"
@@ -68,4 +68,5 @@ BDEPEND="$( python_gen_cond_dep '
 	' )
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

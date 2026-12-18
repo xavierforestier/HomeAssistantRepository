@@ -20,4 +20,5 @@ RDEPEND="
 	>=dev-python/packaging-26.3[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

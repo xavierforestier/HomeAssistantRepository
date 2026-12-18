@@ -27,6 +27,7 @@ RDEPEND="
 	>=dev-python/jinja2-3.1.6[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest
 
 python_compile() {

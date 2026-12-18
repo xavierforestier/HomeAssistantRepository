@@ -8,15 +8,12 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Intesis INMBS Modbus gateways for air conditioners, on modbus-connection."
+DESCRIPTION="Intesis INMBS Modbus gateways for air conditioners, on modbus-connection"
 HOMEPAGE="https://github.com/TimoPtr/intesis-gw-modbus https://pypi.org/project/intesis-gw-modbus"
 
 LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
-
-RDEPEND="
-"
 
 EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

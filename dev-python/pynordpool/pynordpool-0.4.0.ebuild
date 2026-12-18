@@ -19,4 +19,5 @@ RDEPEND="
 	>=dev-python/aiohttp-3.9.2[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

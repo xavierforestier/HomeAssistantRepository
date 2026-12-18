@@ -24,4 +24,5 @@ RDEPEND="
 	>=dev-python/requests-2.4[${PYTHON_USEDEP}]
 	>=dev-python/cbor2-5.6.4[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

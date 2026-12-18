@@ -17,4 +17,5 @@ RESTRICT="!test? ( test )"
 
 RDEPEND=">=dev-python/requests-2.20.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

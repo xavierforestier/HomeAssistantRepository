@@ -20,4 +20,5 @@ DOCS="README.md"
 RDEPEND=">=dev-python/dateparser-1.2.0[${PYTHON_USEDEP}]
 	>=dev-python/georss-client-0.17[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

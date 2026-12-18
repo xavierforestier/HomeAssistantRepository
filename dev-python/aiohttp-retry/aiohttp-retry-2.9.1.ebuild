@@ -31,4 +31,5 @@ BDEPEND="
 		dev-python/pytest-tornasync[${PYTHON_USEDEP}]
 	)"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

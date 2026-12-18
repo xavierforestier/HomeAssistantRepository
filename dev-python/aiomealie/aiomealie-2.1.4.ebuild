@@ -26,4 +26,5 @@ RDEPEND="
 	>=dev-python/awesomeversion-24.6.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -27,4 +27,5 @@ RDEPEND="
 BDEPEND="
 	dev-python/pytest-runner[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

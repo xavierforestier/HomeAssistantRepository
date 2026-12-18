@@ -23,4 +23,5 @@ RDEPEND=">=dev-python/aio-geojson-client-0.21[${PYTHON_USEDEP}]
 	>=dev-python/geojson-3.1.0[${PYTHON_USEDEP}]
 	>=dev-python/pytz-2019.01[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

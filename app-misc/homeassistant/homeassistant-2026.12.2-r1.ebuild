@@ -2207,4 +2207,5 @@ pkg_postinst() {
 	readme.gentoo_print_elog
 }
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

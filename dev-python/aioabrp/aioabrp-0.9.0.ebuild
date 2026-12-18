@@ -15,8 +15,5 @@ LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
-RDEPEND="
-"
-
 EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

@@ -156,4 +156,5 @@ RDEPEND="${RUST_DEPEND}"
 src_unpack() {
 	cargo_src_unpack
 }
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

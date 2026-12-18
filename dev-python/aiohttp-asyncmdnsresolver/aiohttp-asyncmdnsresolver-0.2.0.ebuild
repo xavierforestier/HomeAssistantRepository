@@ -21,4 +21,5 @@ RDEPEND="
 	>=dev-python/zeroconf-0.142.0[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

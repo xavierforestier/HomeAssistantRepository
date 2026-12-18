@@ -32,4 +32,5 @@ RDEPEND="
 	>=dev-python/docstring-parser-0.15[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

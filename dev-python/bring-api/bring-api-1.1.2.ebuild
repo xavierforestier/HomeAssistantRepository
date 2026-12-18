@@ -23,4 +23,5 @@ RDEPEND="
 	>=dev-python/orjson-3.11.7[${PYTHON_USEDEP}]
 "
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

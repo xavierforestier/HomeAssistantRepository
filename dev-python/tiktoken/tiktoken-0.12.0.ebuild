@@ -52,6 +52,7 @@ LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 BDEPEND="
+	${RUST_DEPEND}
 	dev-python/gpep517[${PYTHON_USEDEP}]
 	dev-python/installer[${PYTHON_USEDEP}]
 	dev-python/setuptools[${PYTHON_USEDEP}]

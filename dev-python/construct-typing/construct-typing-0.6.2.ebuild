@@ -22,4 +22,5 @@ DOCS="README.md"
 RDEPEND="~dev-python/construct-2.10.68[${PYTHON_USEDEP}]
 	>=dev-python/typing-extensions-4.6.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

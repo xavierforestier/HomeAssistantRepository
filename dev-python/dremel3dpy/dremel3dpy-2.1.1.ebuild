@@ -24,4 +24,5 @@ RDEPEND=">=dev-python/decorator-5.0[${PYTHON_USEDEP}]
 	dev-python/validators[${PYTHON_USEDEP}]
 	>=dev-python/yarl-1.0[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

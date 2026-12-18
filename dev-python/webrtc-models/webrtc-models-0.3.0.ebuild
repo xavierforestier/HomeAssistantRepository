@@ -21,4 +21,5 @@ DOCS="README.md"
 RDEPEND=">=dev-python/mashumaro-3.13[${PYTHON_USEDEP}]
 	>=dev-python/orjson-3.10.7[${PYTHON_USEDEP}]"
 
+EPYTEST_PLUGINS=()
 distutils_enable_tests pytest

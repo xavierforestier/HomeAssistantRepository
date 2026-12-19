@@ -15,8 +15,9 @@ app-misc/homeassistant 2026.12.0 2026.12.1 2026.12.2: Open-source home automatio
 app-misc/mosquitto 2.1.2: An Open Source MQTT v3 Broker
 app-misc/node-red 5.0.8 5.0.9 5.0.10: A visual tool for wiring the Internet of Things
 app-misc/zigbee2mqtt 2.14.2 2.14.3 2.14.4: It bridges events and allows you to control your Zigbee devices via MQTT
-dev-embedded/esphome 2026.11.1 2026.11.2 2026.11.3: Make creating custom firmwares for ESP32/ESP8266 super easy
+dev-embedded/esphome 2026.11.2 2026.11.3 2026.12.1: Make creating custom firmwares for ESP32/ESP8266 super easy
 dev-embedded/esphome-device-builder 1.29.0 1.30.1 1.30.2: ESPHome Device Builder Dashboard
+dev-embedded/esptool 5.7.0: Serial utility for flashing and interacting with Espressif ESP8266 and ESP32
 dev-embedded/platformio 6.1.19-r2: An open source ecosystem for IoT development
 dev-lang/dart 3.11.4: The Dart SDK
 dev-libs/foils_hid 0.3: Freebox Network HID devices library
@@ -80,7 +81,7 @@ dev-python/aioecowitt 2026.6.0: Python wrapper for EcoWitt Protocol
 dev-python/aioelectricitymaps 1.1.1: Async Python 3 wrapper for Electricity maps
 dev-python/aioemonitor 1.0.5: Asyncio Python lib for SiteSage Emonitor
 dev-python/aioengiebelgium 0.8.2 0.14.0: Unofficial asynchronous Python library to interact with the ENGIE Belgium API
-dev-python/aioesphomeapi 46.25.1 46.30.0: Python API for interacting with ESPHome devices
+dev-python/aioesphomeapi 46.25.1 46.30.0 46.34.0: Python API for interacting with ESPHome devices
 dev-python/aiofarmad 0.6.7: Asynchronous Python library to interact with the Mijn Farmad Apotheek API
 dev-python/aiofile 3.10.1: Asynchronous file operations
 dev-python/aioflo 2026.9.4: A Python3, async-friendly library for Flo by Moen Smart Water Detectors
@@ -265,7 +266,7 @@ dev-python/bidict 0.22.0: The bidirectional mapping library for Python
 dev-python/bitstruct 8.17.0: Conversions between Python values and C bit field structs
 dev-python/bitvis-protobuf 2.0.5: Protobuf definitions for Bitvis Power Hub
 dev-python/bizkaibus 0.1.1: Online information for buses of Biscay bus services (Basque Country, Spain)
-dev-python/bleak 3.0.2: Bluetooth Low Energy platform Agnostic Klient
+dev-python/bleak 3.0.2 3.1.0: Bluetooth Low Energy platform Agnostic Klient
 dev-python/bleak-esphome 4.0.0: Bleak backend of ESPHome
 dev-python/bleak-retry-connector 4.7.1: A connector for Bleak Clients that handles transient connection failures
 dev-python/bleak-smlight 1.1.0: Bleak backend for SMLIGHT SLZB Bluetooth proxies
@@ -417,7 +418,7 @@ dev-python/eq3btsmart 2.3.0: Python library that allows interaction with eQ-3 Bl
 dev-python/esios-api 4.4.0: Retrieval of Spanish Electricity hourly prices (PVPC)
 dev-python/esphome-dashboard-api 1.4.0: API to interact with ESPHome Dashboard
 dev-python/esphome-device-builder-frontend 0.1.402 0.1.409 0.1.411: Prebuilt web frontend for the ESPHome Device Builder Dashboard
-dev-python/esphome-glyphsets 0.2.0: A lightweight version of glyphsets for ESPHome
+dev-python/esphome-glyphsets 0.2.0 0.2.1: A lightweight version of glyphsets for ESPHome
 dev-python/esprima 4.0.1: ECMAScript parsing infrastructure for multipurpose analysis in Python
 dev-python/essent-dynamic-pricing 0.3.1: Async client for Essent dynamic energy prices
 dev-python/eternalegypt 0.0.18: Netgear LTE modem API
@@ -1313,8 +1314,8 @@ dev-python/slixmpp 1.17.0: Python 3 library for XMPP
 dev-python/smart-meter-texas 0.6.0: Package to retrieve data from the unofficial Smart Meter Texas API
 dev-python/smarthab 0.21: This package allows controlling devices in a SmartHab-powered home
 dev-python/smbus-cffi 0.5.1: SMBus access through the I2C /dev interface on Linux hosts
-dev-python/smp 4.1.0 4.2.0: Simple Management Protocol (SMP) for remotely managing MCU firmware
-dev-python/smpclient 7.3.0: Simple Management Protocol (SMP) Client for remotely managing MCU firmware
+dev-python/smp 4.1.0 4.2.0 4.3.0: Simple Management Protocol (SMP) for remotely managing MCU firmware
+dev-python/smpclient 7.3.0 7.4.0: Simple Management Protocol (SMP) Client for remotely managing MCU firmware
 dev-python/snapcast 2.3.8: Control Snapcast
 dev-python/snitun 0.47.0: SNI proxy with TCP multiplexer
 dev-python/sockio 0.15.0: Concurrency agnostic socket API

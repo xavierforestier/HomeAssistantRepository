@@ -23,7 +23,6 @@ RDEPEND="
 	>=dev-python/bleak-retry-connector-3.0.0[${PYTHON_USEDEP}]
 	>=dev-python/bluetooth-data-tools-1.28.0[${PYTHON_USEDEP}]
 	>=dev-python/habluetooth-6.3.0[${PYTHON_USEDEP}]
-	>=dev-python/orjson-3.11.6[${PYTHON_USEDEP}]
 	dev-python/yarl[${PYTHON_USEDEP}]
 	>=dev-python/zeroconf-0.148.0[${PYTHON_USEDEP}]
 "

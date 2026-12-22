@@ -22,9 +22,7 @@ RDEPEND="
 	>=dev-python/meteorjson-3.13.0[${PYTHON_USEDEP}]
 	>=dev-python/beautifulsoup4-4.15.0[${PYTHON_USEDEP}]
 	>=dev-python/aiohttp-3.14.5[${PYTHON_USEDEP}]
-	dev-python/beautifulsoup4[${PYTHON_USEDEP}]
 	dev-python/colorlog[${PYTHON_USEDEP}]
-	>=dev-python/orjson-3.13.0[${PYTHON_USEDEP}]
 	>=dev-python/pycryptodome-3.24.1[${PYTHON_USEDEP}]
 	>=dev-python/segno-1.6.6[${PYTHON_USEDEP}]
 "

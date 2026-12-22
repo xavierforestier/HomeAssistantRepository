@@ -21,7 +21,6 @@ RDEPEND="
 	>=dev-python/certifi-2026.11.20[${PYTHON_USEDEP}]
 	>=dev-python/aiohttp-3.14.5[${PYTHON_USEDEP}]
 	>=dev-python/aiomqtt-2.5.1[${PYTHON_USEDEP}]
-	>=dev-python/orjson-3.13.0[${PYTHON_USEDEP}]
 "
 
 EPYTEST_PLUGINS=()

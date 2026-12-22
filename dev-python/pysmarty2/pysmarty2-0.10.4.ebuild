@@ -4,13 +4,12 @@
 EAPI=8
 
 PYTHON_COMPAT=( python3_{12..14} )
-DISTUTILS_USE_PEP517=hatchling
+DISTUTILS_USE_PEP517=setuptools
 inherit distutils-r1 pypi
 
-DESCRIPTION="Python library to access the Solar-Log"
-HOMEPAGE="https://github.com/dontinelli/solarlog_cli https://pypi.org/project/solarlog-cli/"
-
-LICENSE="GPL-3"
+DESCRIPTION="Python API for Salda Smarty Modbus TCP"
+HOMEPAGE="https://github.com/martinssipenko/pysmarty2 https://pypi.org/project/pysmarty2/"
+LICENSE="MIT"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 IUSE="test"
@@ -19,9 +18,7 @@ RESTRICT="!test? ( test )"
 DOCS="README.md"
 
 RDEPEND="
-	>=dev-python/aiohttp-3.14.0[${PYTHON_USEDEP}]
-	>=dev-python/bcrypt-4.3.0[${PYTHON_USEDEP}]
-	>=dev-python/mashumaro-3.13[${PYTHON_USEDEP}]
+	>=dev-python/pymodbus-3.11.0[${PYTHON_USEDEP}]
 "
 
 EPYTEST_PLUGINS=()

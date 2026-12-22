@@ -8,15 +8,15 @@ PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
-DESCRIPTION="Async Python client library for Bosch Smart Home Camera cloud + local (RCP) APIs"
-HOMEPAGE="https://github.com/mosandlt/bosch-shc-camera-client https://pypi.org/project/bosch-shc-camera-client"
+DESCRIPTION="Read Sofar Solar inverters over Modbus"
+HOMEPAGE="https://github.com/darkrain-nl/sofar-modbus https://pypi.org/project/sofar-modbus"
 
-LICENSE="MIT"
+LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
 RDEPEND="
-	>=dev-python/defusedxml-0.7.1[${PYTHON_USEDEP}]
+	>=dev-python/modbus-connection-4.12.1[${PYTHON_USEDEP},tmodbus]
 "
 
 EPYTEST_PLUGINS=()

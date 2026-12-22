@@ -6,8 +6,9 @@ EAPI=8
 PYTHON_COMPAT=( python3_{12..14} )
 DISTUTILS_USE_PEP517=setuptools
 inherit distutils-r1 pypi
-DESCRIPTION="Python wrapper for the DoorBird LAN API v0.21"
-HOMEPAGE="https://gitlab.com/klikini/doorbirdpy https://pypi.org/project/DoorBirdPy/"
+
+DESCRIPTION="Generate and work with holidays in Python"
+HOMEPAGE="https://github.com/vacanza/holidays https://pypi.org/project/holidays/"
 
 LICENSE="MIT"
 SLOT="0"
@@ -16,9 +17,5 @@ IUSE="test"
 RESTRICT="!test? ( test )"
 
 RDEPEND="
-	dev-python/aiohttp[${PYTHON_USEDEP}]
-	>=dev-python/tenacity-8[${PYTHON_USEDEP}]
+	>=dev-python/python-dateutil-2.9.0_p0[${PYTHON_USEDEP}]
 "
-
-EPYTEST_PLUGINS=()
-distutils_enable_tests pytest

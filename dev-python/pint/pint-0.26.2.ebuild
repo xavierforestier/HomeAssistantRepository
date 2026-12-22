@@ -2,24 +2,27 @@
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=8
+
 PYTHON_COMPAT=( python3_{12..14} )
 DISTUTILS_USE_PEP517=hatchling
-PYPI_PN=python-picnic-api2
 inherit distutils-r1 pypi
 
-DESCRIPTION="Unofficial Python wrapper for the Picnic API"
-HOMEPAGE="https://github.com/codesalatdev/python-picnic-api https://pypi.org/project/python-picnic-api2/"
+DESCRIPTION="Physical quantities module"
+HOMEPAGE=" https://pypi.org/project/Pint/ https://github.com/hgrecco/pint"
 
-LICENSE="Apache-2.0"
+LICENSE="BSD"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 IUSE="test"
 RESTRICT="!test? ( test )"
 
+DOCS="README.rst"
+
 RDEPEND="
-	>=dev-python/requests-2.34.2[${PYTHON_USEDEP}]
-	>=dev-python/typing-extensions-4.16.0[${PYTHON_USEDEP}]
-	>=dev-python/pydantic-2.13.4[${PYTHON_USEDEP}]
+	>=dev-python/platformdirs-2.1.0[${PYTHON_USEDEP}]
+	>=dev-python/typing-extensions-4.0.0[${PYTHON_USEDEP}]
+	>=dev-python/flexcache-0.3[${PYTHON_USEDEP}]
+	>=dev-python/flexparser-0.4[${PYTHON_USEDEP}]
 "
 BDEPEND="
 	test? (

@@ -18,7 +18,6 @@ KEYWORDS="amd64 arm arm64 x86"
 RDEPEND="
 	>=dev-python/meteorjson-3.13.0[${PYTHON_USEDEP}]
 	>=dev-python/yarl-1.25.1[${PYTHON_USEDEP}]
-	>=dev-python/orjson-3.13.0[${PYTHON_USEDEP}]
 	>=dev-python/defusedxml-0.7.1[${PYTHON_USEDEP}]
 	>=dev-python/aiohttp-3.14.5[${PYTHON_USEDEP}]
 "

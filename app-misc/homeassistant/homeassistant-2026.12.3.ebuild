@@ -14,7 +14,7 @@ PATCHES=( "${FILESDIR}/${PN}-remove-environement-check.patch" )
 LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
-IUSE="bh1750 blinkt bme280 bme680 cli dht http mariadb mosquitto mysql smarthab socat somfy ssl systemd tesla wink abode abrp acaia accuweather acmeda actron-air adax adguard ads advantage-air aemet aerosmart aftership agent-dvr aidot airgradient airly airnow airobot airos airpatrol airq airthings airthings-ble airtouch4 airtouch5 airvisual airvisual-pro airzone airzone-cloud aladdin-connect alarmdecoder alexa-devices alpha-vantage altruist amazon-polly amberelectric ambient-network ambient-station amcrest analytics-insights android-ip-webcam androidtv androidtv-remote anel-pwrctrl anglian-water anova anthemav anthropic any-list aosmith apache-kafka apcupsd apple-tv apprise aprilaire aprs apsystems aquacell aqualogic aquostv aqvify aranet arcam-fmj arris-tg2492lg aruba arve arwn aseko-pool-live assist-pipeline assist-satellite asuswrt atag atome august aurora aurora-abb-powerone aussie-broadband autarco autoskope avea awair aws aws-s3 axis axle-energy azure-data-explorer azure-devops azure-event-hub azure-service-bus azure-storage backblaze-b2 backup baf baidu balboa bang-olufsen bbox besen bitcoin bitvis bizkaibus blackbird blebox blink blockchain blue-current bluemaestro bluesound bluetooth bluetti-modbus bond bosch-alarm bosch-shc bosch-smart-camera braviatv bring broadlink brother brottsplatskartan brunt bryant-evolution bsblan bt-home-hub-5 bt-smarthub bthome buienradar busybar caldav cambridge-audio camera canary casper-glow cast ccm15 centriconnect chacon-dio channels chef-iq chess-com chirpstack cielo-home cisco-ios cisco-mobility-express cisco-webex-teams citybikes cloud cloudflare cloudflare-r2 cmus co2signal coinbase color-extractor comelit comfoconnect command-line compensation compit concord232 control4 conversation cookidoo coolmaster cppm-tracker cpuspeed cync daikin danfoss-air data-grand-lyon datadog deako debugpy deconz decora-wifi delijn deluge denon-rs232 denonavr devialet devolo-home-control devolo-home-network dexcom dhcp digital-ocean directv discogs discord discovergy dlink dlna-dmr dlna-dms dnsip doods doorbird dormakaba-dkey dremel-3d-printer drop-connect dropbox droplet dsmr duco dunehd duotecno dwd-weather-warnings dynalite e3dc eafm earn-e-p1 easyenergy ebox ebusd ecoal-boiler ecobee ecoforest econet ecosmart ecovacs ecowitt edimax edl21 efergy egardia egauge eheimdigital ekeybionyx electrasmart electric-kiwi electrolux elevenlabs elgato elkm1 elmax elv elvia emby emoncms emoncms-history emonitor emulated-kasa emulated-roku energenie-power-sockets energieleser energyid energyzero engie-be enigma2 enocean enphase-envoy entur-public-transport envertech-evt800 environment-canada envisalink ephember epic-games-store epion epson eq3btsmart escea esphome essent eufy eufylife-ble eurotronic-cometblue everlights evil-genius-labs evohome exicom-spin-ble ezviz faa-delays familyhub fastdotcom feedreader ffmpeg fibaro fido file fing fints firefly-iii fireservicerota firmata fish-audio fivem fixer fjaraskupan fleetgo flexit flexit-bacnet flic flic-button flo flow-it flume fluss flux-led folder-watcher foobot foreca forecast-solar forked-daapd fortios foscam free-mobile freebox freedompro freshr fressnapf-tracker fritz fritzbox fritzbox-callmonitor fronius frontend frontier-silicon fuelprices-dk fujitsu-fglair fully-kiosk fumis futurenow fyta garages-amsterdam gardena-bluetooth gatus gc100 gdacs generic geniushub gentex-homelink geo-json-events geo-rss-events geocaching geonetnz-quakes geonetnz-volcano geosphere-austria-warnings ghost gios github gitlab-ci glances go2rtc goalzero gogogate2 goodwe google google-air-quality google-assistant-sdk google-cloud google-drive google-generative-ai-conversation google-health google-mail google-maps google-photos google-pubsub google-sheets google-tasks google-translate google-travel-time google-weather google-wifi govee-ble govee-light-local gpsd grandstream-home gree green-planet-energy greencell greeneye-monitor growatt-server gtfs guardian guntamatic habitica hanna harbor hardware harman-kardon-avr harman-luxury harmony hase-iq hassio haven-iaq hdfury hdmi-cec heatmiser hegel helty helty-cloud heos here-travel-time hikvision hikvisioncam hisense-aehw4a1 hive hko hlk-sw16 holiday home-connect homeassistant-hardware homee homekit homekit-controller homematic homematicip-cloud homevolt homewizard homeworks honeywell horizon hortimax hotspring hp-ilo hp-printer hr-energy-qube html5 huawei-lte hue hue-ble huisbaasje hunterdouglas-powerview husqvarna-automower husqvarna-automower-ble huum hvv-departures hydrawise hydroquebec-peak hyperion hypontech ialarm iammeter iaqualink ibeacon icloud idasen-desk idrive-e2 idteck-prox ifttt iglo igloohome ign-sismologia ihc image-upload imap imeon-inverter imgw-pib immich imou improv-ble incomfort indevolt indi-allsky inels influxdb infrared inkbird insteon intelliclima intellifire intesis-modbus intesishome intesis-modbus iometer iotawatt iotty iperf3 ipma ipp iqvia irish-rail-transport irm-kmi iron-os isal iseo-argo-ble iskra islamic-prayer-times israel-rail iss ista-ecotrend isy994 itach ituran izone jellyfin jewish-calendar joaoapps-join justnimbus jvc-projector kaco-modbus kaco-rs485 kaiterra kaleidescape karakeep keba keenetic-ndms2 kef kegtron keyboard-remote keymitt-ble kiosker kira kiwi kmtronic knocki knx kodi kostal-plenticore kraken kulersky kwb lacrosse lacrosse-view lamarzocco lametric landisgyr-heat-meter lastfm launch-library laundrify lcn ld2410-ble leaone led-ble lektrico letpot lg-netcast lg-soundbar lg-thinq lg-tv-rs232 libre-hardware-monitor librenms libresync lichess lidarr liebherr lifx lightwave limitlessled linkplay linux-battery litejet litellm litterrobot livisi llama-cpp local-calendar local-todo lojack london-air london-underground lookin loqed lorawan luci luftdaten lunatone lupusec lutron lutron-caseta lw12wifi lyngdorf lyric madvr mailgun marantz-rs232 marketplace marytts mastodon matrix matter maxcube mcp mcp-server mealie meater medcom-ble media-extractor mediaroom melcloud melcloud-home melissa melnor meraki message-bird met met-eireann meteo-france meteo-lt meteoalarm meteoclimatic metoffice mfi microbees microsoft midea miele mijn-farmad-apotheek mikrotik mill minecraft-server minio mitsubishi-comfort moat mobile-app mochad modbus modem-callerid modern-forms moehlenhoff-alpha2 monarch-money monoprice monzo mopeka motion-blinds motionblinds-ble motioneye motionmount mpd mqtt mta mullvad music-assistant mutesync mvglive my-pv myneomitis mysensors mystrom mythicbeastsdns myuplink nad nam nanoleaf nasweb nature-remo neato nederlandse-spoorwegen neopool ness-alarm nest netatmo netdata netgear netgear-lte netio network neurio-energy nexblue nexia nextbus nextcloud nextdns nfandroidtv nibe-heatpump nice-go nightscout niko-home-control nilu nina nintendo-parental-controls nissan-leaf nmap-tracker nmbs noaa-tides nobo-hub nordpool norway-air notify-events notion nrgkick nsw-fuel-station nsw-rural-fire-service-feed ntfy nuheat nuki numato nut nws nx584 nyt-games nzbget oasa-telematics obihai octoprint oem ohmconnect ohme okok-scale ollama ombi omie omnilogic ondilo-ico onedrive onedrive-for-business onewire onkyo onvif open-meteo open-router openai-conversation opendisplay openerz openevse openexchangerates opengarage openhome openrgb opensensemap opensky opentherm-gw openuv openweathermap opnsense opower opple oralb orvibo osoenergy osramlightify otbr otp ouman-eh-800 ourgroceries overkiz overseerr ovhcloud-ai-endpoints ovo-energy owntracks p1-monitor paj-gps palazzetti panasonic-bluray panasonic-viera paperless-ngx peblar peco pegel-online pencom pglab philips-js pi-hole picnic picotts ping pjlink plaato playstation-network plex plugwise pocketcasts point pooldose poolsense portainer powerfox powerfox-local powersensor-au powerwall prana private-ble-device probe-plus profiler progettihwsw proliphix prometheus prosegur prowl proxmoxve proxy prusalink ps4 ptdevices pterodactyl pulseaudio-loopback pure-energie purpleair pushbullet pushover pvoutput pvpc-hourly-pricing pyload python-script qbittorrent qbus qingping qld-bushfire qnap qnap-qsw qrcode quantum-gateway qvr-pro qwikswitch rabbitair rachio radarr radio-browser radio-frequency radiotherm rainbird rainbowminer rainforest-eagle rainforest-raven rainmachine rapt-ble raspyrfm rdw recollect-waste recorder recswitch reddit redgtech refoss rehlko rejseplanen remember-the-milk remote-calendar remote-rpi-gpio renault renson reolink repetier rest rflink rfxtrx ridwell ring ripple risco rituals-perfume-genie rmvtransport roborock rocketchat roku romy roomba roon route53 route-b-smart-meter rova rpi-power ruckus-unleashed russound-rio russound-rnet +ruuvi-gateway ruuvitag-ble rympro sabnzbd saj samsung-exlink samsungtv sanix satel-integra saunum schlage schluter scorpiontrack scrape screenlogic seafile season sendgrid sense sensecap-lorawan sensibo sensirion-ble sensorpro sensorpush sensorpush-cloud sensoterra sentry senz serial serial-pm sesame seven-segments seventeentrack sfr-box sftp-storage sharkiq +shelly shodan sia sighthound signal-messenger silla-prism simplefin simplepush simplisafe sinch sisyphus skoda sky-hub sky-remote skybeacon skybell slack sleepiq slide slide-local slimproto sma smappee smarla smart-meter-texas smartthings smarttub smarty smartyplants smhi smlight smtp snapcast snmp snoo snooz sofar solaredge solaredge-modbus solarlog solarman solax solyx-energy-cloud soma somfy-mylink sonarr songpal sonos sony-projector soundtouch spc specialized-turbo speedtestdotnet splunk spotify sql squeezebox srp-energy ssdp starline starlingbank starlink startca statsd steam-online steamist steamvr-base-station stiebel-eltron stookwijzer stream streamlabswater subaru suez-water sunricher-dali sunsynk supla surepetcare swiss-hydrological-data swiss-public-transport swisscom switchbee switchbot switchbot-cloud switcher-kis switchmate syncthing syncthru synology-dsm synology-srm system-bridge systemmonitor systemnexa2 tado tailscale tailwind tami4 tank-utility tankerkoenig tapsaff tasmota tautulli technove ted5000 tedee telegram-bot teleinfo tellduslive tellstick teltonika temper tesla-fleet tesla-wall-connector teslemetry tessie theben-conexa thermobeacon thermopro thethingsnetwork thethingsnetwork-lorawan thingspeak thinkingcleaner thread threema tibber tile-ble tile tile-ble tilt-ble tilt-pi tmb todoist togrill tolo tomorrowio tonewinner toon totalconnect touchline touchline-sl tplink tplink-omada traccar traccar-server tractive tradfri trafikverket-camera trafikverket-ferry trafikverket-train trafikverket-weatherstation trane transmission transport-nsw trend triggercmd trimlight trmnl tts tuya twentemilieu twilio twinkly twitch twitter ubus uhoo ukraine-alarm unifi unifi-access unifi-direct unifi-discovery unifiprotect upb upc-connect upcloud upnp uptime-kuma uptimerobot usb usgs-earthquakes-feed utility-meter uvc v2c vallox vasttrafik vegehub velbus velux venstar vera verisure versasense version vesync viaggiatreno vicare victron-ble victron-gx victron-remote-monitoring vilfo vistapool vitesy vivotek vizio vlc-telnet vodafone-station voip volkszaehler volumio volvo w800rf32 wake-on-lan wallbox waqi waterfurnace watergate watts watttime wattwaechter waze-travel-time weatherflow weatherflow-cloud weatherkit webdav webmin webostv weheat wemo whirlpool whois wiffi wiim wilight willow wirelesstag withings wiz wled wmspro wolflink workday ws66i wsdot wyoming xbox xeoma xiaomi-aqara xiaomi-ble xiaomi-miio xiaomi-tv xiaomi-weather xmpp xs1 xthings-cloud yale yale-smart-alarm yalexs-ble yamaha yamaha-musiccast yandex-transport yardian yeelight yeelightsunflower yi yolink yoto youless youtube zabbix zamg zeroconf zerproc zeversolar zha zhong-hong ziggo-mediabox-xl zimi zinvolt zoneminder zonneplan zwave-js zwave-me bh1750 blinkt bme280 bme680 cli dht mariadb mosquitto smarthab socat tesla wink"
+IUSE="bh1750 blinkt bme280 bme680 cli dht http mariadb mosquitto mysql smarthab socat somfy ssl systemd tesla wink abode abrp acaia accuweather acmeda actron-air adax adguard ads advantage-air aemet aerosmart aftership agent-dvr aidot airgradient airly airnow airobot airos airpatrol airq airthings-ble airthings airtouch4 airtouch5 airvisual airvisual-pro airzone-cloud airzone aladdin-connect alarmdecoder alexa-devices alpha-vantage altruist amazon-polly amberelectric ambient-network ambient-station amcrest analytics-insights android-ip-webcam androidtv androidtv-remote anel-pwrctrl anglian-water anova anthemav anthropic any-list aosmith apache-kafka apcupsd apple-tv apprise aprilaire aprs apsystems aquacell aqualogic aquostv aqvify aranet arcam-fmj arris-tg2492lg aruba arve arwn aseko-pool-live assist-pipeline assist-satellite asuswrt atag atome august aurora-abb-powerone aurora aussie-broadband autarco autoskope avea awair aws aws-s3 axis axle-energy azure-data-explorer azure-devops azure-event-hub azure-service-bus azure-storage backblaze-b2 backup baf baidu balboa bang-olufsen bbox besen bitcoin bitvis bizkaibus blackbird blebox blink blockchain blue-current bluemaestro bluesound bluetooth bluetti-modbus bond bosch-alarm bosch-shc bosch-smart-camera braviatv bring broadlink brother brottsplatskartan brunt bryant-evolution bsblan bt-home-hub-5 bthome bt-smarthub buienradar busybar caldav cambridge-audio camera canary casper-glow cast ccm15 centriconnect chacon-dio channels chef-iq chess-com chirpstack cielo-home cisco-ios cisco-mobility-express cisco-webex-teams citybikes cloudflare cloudflare-r2 cloud cmus co2signal coinbase color-extractor comelit comfoconnect command-line compensation compit concord232 control4 conversation cookidoo coolmaster cppm-tracker cpuspeed cync daikin danfoss-air datadog data-grand-lyon deako debugpy deconz decora-wifi delijn deluge denonavr denon-rs232 devialet devolo-home-control devolo-home-network dexcom dhcp digital-ocean directv discogs discord discovergy dlink dlna-dmr dlna-dms dnsip doods doorbird dormakaba-dkey dremel-3d-printer dropbox drop-connect droplet dsmr duco dunehd duotecno dwd-weather-warnings dynalite e3dc eafm earn-e-p1 easyenergy ebox ebusd ecoal-boiler ecobee ecoforest econet ecosmart ecovacs ecowitt edimax edl21 efergy egardia egauge eheimdigital ekeybionyx electrasmart electric-kiwi electrolux elevenlabs elgato elkm1 elmax elvia elv emby emoncms-history emoncms emonitor emulated-kasa emulated-roku energenie-power-sockets energieleser energyid energyzero engie-be enigma2 enocean enphase-envoy entur-public-transport envertech-evt800 environment-canada envisalink ephember epic-games-store epion epson eq3btsmart escea esphome essent eufylife-ble eufy eurotronic-cometblue everlights evil-genius-labs evohome exicom-spin-ble ezviz faa-delays familyhub fastdotcom feedreader ffmpeg fibaro fido file fing fints firefly-iii fireservicerota firmata fish-audio fivem fixer fjaraskupan fleetgo flexit-bacnet flexit flic-button flic flo flow-it flume fluss flux-led folder-watcher foobot foreca forecast-solar forked-daapd fortios foscam freebox freedompro free-mobile freshr fressnapf-tracker fritzbox-callmonitor fritzbox fritz fronius frontend frontier-silicon fuelprices-dk fujitsu-fglair fully-kiosk fumis futurenow fyta garages-amsterdam gardena-bluetooth gatus gc100 gdacs generic geniushub gentex-homelink geocaching geo-json-events geonetnz-quakes geonetnz-volcano geo-rss-events geosphere-austria-warnings ghost gios github gitlab-ci glances go2rtc goalzero gogogate2 goodwe google-air-quality google-assistant-sdk google-cloud google-drive google-generative-ai-conversation google-health google-mail google google-maps google-photos google-pubsub google-sheets google-tasks google-translate google-travel-time google-weather google-wifi govee-ble govee-light-local gpsd grandstream-home gree greencell greeneye-monitor green-planet-energy growatt-server gtfs guardian guntamatic habitica hanna harbor hardware harman-kardon-avr harman-luxury harmony hase-iq hassio haven-iaq hdfury hdmi-cec heatmiser hegel helty-cloud helty heos here-travel-time hikvisioncam hikvision hisense-aehw4a1 hive hko hlk-sw16 holiday homeassistant-hardware home-connect homee homekit-controller homekit homematicip-cloud homematic homevolt homewizard homeworks honeywell horizon hortimax hotspring hp-ilo hp-printer hr-energy-qube html5 huawei-lte hue-ble hue huisbaasje hunterdouglas-powerview husqvarna-automower-ble husqvarna-automower huum hvv-departures hydrawise hydroquebec-peak hyperion hypontech ialarm iammeter iaqualink ibeacon icloud idasen-desk idrive-e2 idteck-prox ifttt iglo igloohome ign-sismologia ihc image-upload imap imeon-inverter imgw-pib immich imou improv-ble incomfort indevolt indi-allsky inels influxdb infrared inkbird insteon intelliclima intellifire intesishome intesis-modbus iometer iotawatt iotty iperf3 ipma ipp iqvia irish-rail-transport irm-kmi iron-os isal iseo-argo-ble iskra islamic-prayer-times israel-rail iss ista-ecotrend isy994 itach ituran izone jellyfin jewish-calendar joaoapps-join justnimbus jvc-projector kaco-modbus kaco-rs485 kaiterra kaleidescape karakeep keba keenetic-ndms2 kef kegtron keyboard-remote keymitt-ble kiosker kira kiwi kmtronic knocki knx kodi kostal-plenticore kraken kulersky kwb lacrosse lacrosse-view lamarzocco lametric landisgyr-heat-meter lastfm launch-library laundrify lcn ld2410-ble leaone led-ble lektrico letpot lg-netcast lg-soundbar lg-thinq lg-tv-rs232 libre-hardware-monitor librenms libresync lichess lidarr liebherr lifx lightwave limitlessled linkplay linux-battery litejet litellm litterrobot livisi llama-cpp local-calendar local-todo lojack london-air london-underground lookin loqed lorawan luci luftdaten lunatone lupusec lutron-caseta lutron lw12wifi lyngdorf lyric madvr mailgun marantz-rs232 marketplace marytts mastodon matrix matter maxcube mcp mcp-server mealie meater medcom-ble media-extractor mediaroom melcloud-home melcloud melissa melnor meraki message-bird met-eireann meteoalarm meteoclimatic meteo-france meteo-lt met metoffice mfi microbees microsoft midea miele mijn-farmad-apotheek mikrotik mill minecraft-server minio mitsubishi-comfort moat mobile-app mochad modbus modem-callerid modern-forms moehlenhoff-alpha2 monarch-money monoprice monzo mopeka motionblinds-ble motion-blinds motioneye motionmount mpd mqtt mta mullvad music-assistant mutesync mvglive myneomitis my-pv mysensors mystrom mythicbeastsdns myuplink nad nam nanoleaf nasweb nature-remo neato nederlandse-spoorwegen neopool ness-alarm nest netatmo netdata netgear-lte netgear netio network neurio-energy nexblue nexia nextbus nextcloud nextdns nfandroidtv nibe-heatpump nice-go nightscout niko-home-control nilu nina nintendo-parental-controls nissan-leaf nmap-tracker nmbs noaa-tides nobo-hub nordpool norway-air notify-events notion nrgkick nsw-fuel-station nsw-rural-fire-service-feed ntfy nuheat nuki numato nut nws nx584 nyt-games nzbget oasa-telematics obihai octoprint oem ohmconnect ohme okok-scale ollama ombi omie omnilogic ondilo-ico onedrive-for-business onedrive onewire onkyo onvif openai-conversation opendisplay openerz openevse openexchangerates opengarage openhome open-meteo openrgb open-router opensensemap opensky opentherm-gw openuv openweathermap opnsense opower opple oralb orvibo osoenergy osramlightify otbr otp ouman-eh-800 ourgroceries overkiz overseerr ovhcloud-ai-endpoints ovo-energy owntracks p1-monitor paj-gps palazzetti panasonic-bluray panasonic-viera paperless-ngx peblar peco pegel-online pencom pglab philips-js picnic picotts pi-hole ping pjlink plaato playstation-network plex plugwise pocketcasts point pooldose poolsense portainer powerfox-local powerfox powersensor-au powerwall prana private-ble-device probe-plus profiler progettihwsw proliphix prometheus prosegur prowl proxmoxve proxy prusalink ps4 ptdevices pterodactyl pulseaudio-loopback pure-energie purpleair pushbullet pushover pvoutput pvpc-hourly-pricing pyload python-script qbittorrent qbus qingping qld-bushfire qnap qnap-qsw qrcode quantum-gateway qvr-pro qwikswitch rabbitair rachio radarr radio-browser radio-frequency radiotherm rainbird rainbowminer rainforest-eagle rainforest-raven rainmachine rapt-ble raspyrfm rdw recollect-waste recorder recswitch reddit redgtech refoss rehlko rejseplanen remember-the-milk remote-calendar remote-rpi-gpio renault renson reolink repetier rest rflink rfxtrx ridwell ring ripple risco rituals-perfume-genie rmvtransport roborock rocketchat roku romy roomba roon route53 route-b-smart-meter rova rpi-power ruckus-unleashed russound-rio russound-rnet +ruuvi-gateway ruuvitag-ble rympro sabnzbd saj samsung-exlink samsungtv sanix satel-integra saunum schlage schluter scorpiontrack scrape screenlogic seafile season sendgrid sensecap-lorawan sense sensibo sensirion-ble sensorpro sensorpush-cloud sensorpush sensoterra sentry senz serial serial-pm sesame seven-segments seventeentrack sfr-box sftp-storage sharkiq +shelly shodan sia sighthound signal-messenger silla-prism simplefin simplepush simplisafe sinch sisyphus skoda skybeacon skybell sky-hub sky-remote slack sleepiq slide-local slide slimproto sma smappee smarla smart-meter-texas smartthings smarttub smarty smartyplants smhi smlight smtp snapcast snmp snoo snooz sofar solaredge solaredge-modbus solarlog solarman solax solyx-energy-cloud soma somfy-mylink sonarr songpal sonos sony-projector soundtouch spc specialized-turbo speedtestdotnet splunk spotify sql squeezebox srp-energy ssdp starline starlingbank starlink startca statsd steamist steam-online steamvr-base-station stiebel-eltron stookwijzer streamlabswater stream subaru suez-water sunricher-dali sunsynk supla surepetcare swisscom swiss-hydrological-data swiss-public-transport switchbee switchbot-cloud switchbot switcher-kis switchmate syncthing syncthru synology-dsm synology-srm system-bridge systemmonitor systemnexa2 tado tailscale tailwind tami4 tankerkoenig tank-utility tapsaff tasmota tautulli technove ted5000 tedee telegram-bot teleinfo tellduslive tellstick teltonika temper tesla-fleet tesla-wall-connector teslemetry tessie theben-conexa thermobeacon thermopro thethingsnetwork-lorawan thethingsnetwork thingspeak thinkingcleaner thread threema tibber tile-ble tile tilt-ble tilt-pi tmb todoist togrill tolo tomorrowio tonewinner toon totalconnect touchline touchline-sl tplink tplink-omada traccar traccar-server tractive tradfri trafikverket-camera trafikverket-ferry trafikverket-train trafikverket-weatherstation trane transmission transport-nsw trend triggercmd trimlight trmnl tts tuya twentemilieu twilio twinkly twitch twitter ubus uhoo ukraine-alarm unifi-access unifi-direct unifi-discovery unifi unifiprotect upb upc-connect upcloud upnp uptime-kuma uptimerobot usb usgs-earthquakes-feed utility-meter uvc v2c vallox vasttrafik vegehub velbus velux venstar vera verisure versasense version vesync viaggiatreno vicare victron-ble victron-gx victron-remote-monitoring vilfo vistapool vitesy vivotek vizio vlc-telnet vodafone-station voip volkszaehler volumio volvo w800rf32 wake-on-lan wallbox waqi waterfurnace watergate watts watttime wattwaechter waze-travel-time weatherflow-cloud weatherflow weatherkit webdav webmin webostv weheat wemo whirlpool whois wiffi wiim wilight willow wirelesstag withings wiz wled wmspro wolflink workday ws66i wsdot wyoming xbox xeoma xiaomi-aqara xiaomi-ble xiaomi-miio xiaomi-tv xiaomi-weather xmpp xs1 xthings-cloud yale yale-smart-alarm yalexs-ble yamaha yamaha-musiccast yandex-transport yardian yeelight yeelightsunflower yi yolink yoto youless youtube zabbix zamg zeroconf zerproc zeversolar zha zhong-hong ziggo-mediabox-xl zimi zinvolt zoneminder zonneplan zwave-js zwave-me bh1750 blinkt bme280 bme680 cli dht mariadb mosquitto smarthab socat tesla wink"
 RESTRICT="!test? ( test )"
 
 # external deps
@@ -199,14 +199,14 @@ RDEPEND="${RDEPEND}
 	airos? (     ~dev-python/airos-0.6.15 )
 	airpatrol? (     ~dev-python/airpatrol-0.1.0 )
 	airq? (     ~dev-python/aioairq-0.4.8 )
-	airthings? (     ~dev-python/airthings-cloud-0.3.1 )
 	airthings-ble? (     ~dev-python/airthings-ble-1.3.1 )
+	airthings? (     ~dev-python/airthings-cloud-0.3.1 )
 	airtouch4? (     ~dev-python/airtouch4pyapi-1.0.5 )
 	airtouch5? (     ~dev-python/airtouch5py-0.5.1 )
 	airvisual? (     ~dev-python/pyairvisual-2023.8.1 )
 	airvisual-pro? (     ~dev-python/pyairvisual-2023.8.1 )
-	airzone? (     ~dev-python/aioairzone-1.2.1 )
 	airzone-cloud? (     ~dev-python/aioairzone-cloud-0.7.4 )
+	airzone? (     ~dev-python/aioairzone-1.2.1 )
 	aladdin-connect? (     ~dev-python/genie-partner-sdk-1.0.11 )
 	alarmdecoder? (     ~dev-python/adext-0.4.7 )
 	alexa-devices? (     ~dev-python/aioamazondevices-18.2.1 )
@@ -252,8 +252,8 @@ RDEPEND="${RDEPEND}
 	atag? (     ~dev-python/pyatag-0.3.7.1 )
 	atome? (     ~dev-python/pyatome-0.1.2 )
 	august? (     ~dev-python/yalexs-ble-4.1.2     ~dev-python/yalexs-9.2.13 )
-	aurora? (     ~dev-python/auroranoaa-0.0.5 )
 	aurora-abb-powerone? (     ~dev-python/aurorapy-0.2.7 )
+	aurora? (     ~dev-python/auroranoaa-0.0.5 )
 	aussie-broadband? (     ~dev-python/pyaussiebb-0.1.5 )
 	autarco? (     ~dev-python/autarco-3.2.0 )
 	autoskope? (     ~dev-python/autoskope-client-1.4.1 )
@@ -301,8 +301,8 @@ RDEPEND="${RDEPEND}
 	bryant-evolution? (     ~dev-python/evolutionhttp-0.0.19 )
 	bsblan? (     ~dev-python/python-bsblan-6.2.1 )
 	bt-home-hub-5? (     ~dev-python/bthomehub5-devicelist-0.1.1 )
-	bt-smarthub? (     ~dev-python/btsmarthub-devicelist-0.2.3 )
 	bthome? (     ~dev-python/bthome-ble-3.25.0 )
+	bt-smarthub? (     ~dev-python/btsmarthub-devicelist-0.2.3 )
 	buienradar? (     ~dev-python/buienradar-1.0.9 )
 	busybar? (     ~dev-python/busylib-2.6.1[aiohttp] )
 	caldav? (     ~dev-python/caldav-3.7.0_alpha0     ~dev-python/icalendar-6.3.1     ~dev-python/vobject-0.9.9 )
@@ -323,9 +323,9 @@ RDEPEND="${RDEPEND}
 	cisco-mobility-express? (     ~dev-python/ciscomobilityexpress-0.3.9 )
 	cisco-webex-teams? (     ~dev-python/webexpythonsdk-2.0.6 )
 	citybikes? (     ~dev-python/python-citybikes-0.3.3 )
-	cloud? (     ~dev-python/hass-nabucasa-2.9.1     ~dev-python/openai-3.26.0 )
 	cloudflare? (     ~dev-python/pycfdns-3.0.0 )
 	cloudflare-r2? (     ~dev-python/aiobotocore-3.10.0 )
+	cloud? (     ~dev-python/hass-nabucasa-2.9.1     ~dev-python/openai-3.26.0 )
 	cmus? (     ~dev-python/pycmus-0.1.1 )
 	co2signal? (     ~dev-python/aioelectricitymaps-1.1.1 )
 	coinbase? (     ~dev-python/coinbase-advanced-py-1.2.2 )
@@ -345,16 +345,16 @@ RDEPEND="${RDEPEND}
 	cync? (     ~dev-python/pycync-0.6.1 )
 	daikin? (     ~dev-python/pydaikin-2.26.0 )
 	danfoss-air? (     ~dev-python/pydanfossair-1.0.0 )
-	data-grand-lyon? (     ~dev-python/data-grand-lyon-ha-0.9.0 )
 	datadog? (     ~dev-python/datadog-0.52.1 )
+	data-grand-lyon? (     ~dev-python/data-grand-lyon-ha-0.9.0 )
 	deako? (     ~dev-python/pydeako-community-0.7.1 )
 	debugpy? (     ~dev-python/debugpy-1.8.22 )
 	deconz? (     ~dev-python/pydeconz-120 )
 	decora-wifi? (     ~dev-python/decora-wifi-1.4 )
 	delijn? (     ~dev-python/pydelijn-1.1.0 )
 	deluge? (     ~dev-python/deluge-client-1.10.2 )
-	denon-rs232? (     ~dev-python/denon-rs232-4.3.1 )
 	denonavr? (     ~dev-python/denonavr-1.3.3 )
+	denon-rs232? (     ~dev-python/denon-rs232-4.3.1 )
 	devialet? (     ~dev-python/devialet-1.6.0 )
 	devolo-home-control? (     ~dev-python/devolo-home-control-api-0.19.1 )
 	devolo-home-network? (     ~dev-python/devolo-plc-api-1.6.0 )
@@ -373,8 +373,8 @@ RDEPEND="${RDEPEND}
 	doorbird? (     ~dev-python/doorbirdpy-3.0.14 )
 	dormakaba-dkey? (     ~dev-python/py-dormakaba-dkey-1.0.6 )
 	dremel-3d-printer? (     ~dev-python/dremel3dpy-2.1.1 )
-	drop-connect? (     ~dev-python/dropmqttapi-1.0.3 )
 	dropbox? (     ~dev-python/python-dropbox-api-0.1.6 )
+	drop-connect? (     ~dev-python/dropmqttapi-1.0.3 )
 	droplet? (     ~dev-python/pydroplet-2.5.0 )
 	dsmr? (     ~dev-python/dsmr-parser-1.11.1 )
 	duco? (     ~dev-python/python-duco-connectivity-0.19.0 )
@@ -409,11 +409,11 @@ RDEPEND="${RDEPEND}
 	elgato? (     ~dev-python/elgato-6.1.1 )
 	elkm1? (     ~dev-python/elkm1-lib-2.2.17 )
 	elmax? (     ~dev-python/elmax-api-0.0.6.4_rc0 )
-	elv? (     ~dev-python/pypca-0.0.7 )
 	elvia? (     ~dev-python/elvia-0.1.0 )
+	elv? (     ~dev-python/pypca-0.0.7 )
 	emby? (     ~dev-python/pyemby-1.11 )
-	emoncms? (     ~dev-python/pyemoncms-0.1.3 )
 	emoncms-history? (     ~dev-python/pyemoncms-0.1.3 )
+	emoncms? (     ~dev-python/pyemoncms-0.1.3 )
 	emonitor? (     ~dev-python/aioemonitor-1.0.5 )
 	emulated-kasa? (     ~dev-python/sense-energy-0.15.1 )
 	emulated-roku? (     ~dev-python/emulated-roku-0.3.0 )
@@ -437,8 +437,8 @@ RDEPEND="${RDEPEND}
 	escea? (     ~dev-python/pescea-1.0.12 )
 	esphome? (     >=dev-python/aioesphomeapi-46.30.0     ~dev-python/bleak-esphome-4.0.0     ~dev-python/esphome-dashboard-api-1.4.0 )
 	essent? (     ~dev-python/essent-dynamic-pricing-0.3.1 )
-	eufy? (     ~dev-python/lakeside-0.13 )
 	eufylife-ble? (     ~dev-python/eufylife-ble-client-0.1.10 )
+	eufy? (     ~dev-python/lakeside-0.13 )
 	eurotronic-cometblue? (     ~dev-python/eurotronic-cometblue-ha-2.0.0 )
 	everlights? (     ~dev-python/pyeverlights-0.1.0 )
 	evil-genius-labs? (     ~dev-python/pyevilgenius-2.0.0 )
@@ -463,10 +463,10 @@ RDEPEND="${RDEPEND}
 	fixer? (     ~dev-python/fixerio-1.0.0_alpha0 )
 	fjaraskupan? (     ~dev-python/fjaraskupan-2.3.4 )
 	fleetgo? (     ~dev-python/ritassist-0.9.2 )
-	flexit? (     ~dev-python/flexit-modbus-0.1.0 )
 	flexit-bacnet? (     ~dev-python/flexit-bacnet-2.3.2 )
-	flic? (     ~dev-python/pyflic-2.0.4 )
+	flexit? (     ~dev-python/flexit-modbus-0.1.0 )
 	flic-button? (     ~dev-python/pyflic-ble-0.2.6 )
+	flic? (     ~dev-python/pyflic-2.0.4 )
 	flo? (     ~dev-python/aioflo-2026.9.4 )
 	flow-it? (     ~dev-python/flow-it-api-0.0.1.1 )
 	flume? (     ~dev-python/pyflume-0.6.5 )
@@ -479,14 +479,14 @@ RDEPEND="${RDEPEND}
 	forked-daapd? (     ~dev-python/pyforked-daapd-0.1.14     ~dev-python/pylibrespot-java-0.1.1 )
 	fortios? (     ~dev-python/fortiosapi-1.0.5 )
 	foscam? (     ~dev-python/libpyfoscamcgi-0.0.9 )
-	free-mobile? (     ~dev-python/freesms-0.2.0 )
 	freebox? (     ~dev-python/freebox-api-1.3.1 )
 	freedompro? (     ~dev-python/pyfreedompro-1.1.0 )
+	free-mobile? (     ~dev-python/freesms-0.2.0 )
 	freshr? (     ~dev-python/pyfreshr-1.2.0 )
 	fressnapf-tracker? (     ~dev-python/fressnapftracker-0.3.1 )
-	fritz? (     ~dev-python/fritzconnection-1.15.1[qrcode]     ~dev-python/xmltodict-1.0.4 )
-	fritzbox? (     ~dev-python/pyfritzhome-0.6.21 )
 	fritzbox-callmonitor? (     ~dev-python/fritzconnection-1.15.1[qrcode] )
+	fritzbox? (     ~dev-python/pyfritzhome-0.6.21 )
+	fritz? (     ~dev-python/fritzconnection-1.15.1[qrcode]     ~dev-python/xmltodict-1.0.4 )
 	fronius? (     ~dev-python/fronius-modbus-0.4.0     ~dev-python/fronius-solarapi-0.1.1 )
 	frontend? (     ~dev-python/home-assistant-frontend-20261125.7 )
 	frontier-silicon? (     ~dev-python/afsapi-1.0.2 )
@@ -504,11 +504,11 @@ RDEPEND="${RDEPEND}
 	generic? (     ~dev-python/pillow-13.0.0     ~dev-python/av-19.0.2 )
 	geniushub? (     ~dev-python/geniushub-client-0.7.4 )
 	gentex-homelink? (     ~dev-python/homelink-integration-api-0.1.0 )
-	geo-json-events? (     ~dev-python/aio-geojson-generic-client-0.5 )
-	geo-rss-events? (     ~dev-python/georss-generic-client-0.8 )
 	geocaching? (     ~dev-python/geocachingapi-0.3.0 )
+	geo-json-events? (     ~dev-python/aio-geojson-generic-client-0.5 )
 	geonetnz-quakes? (     ~dev-python/aio-geojson-geonetnz-quakes-0.16 )
 	geonetnz-volcano? (     ~dev-python/aio-geojson-geonetnz-volcano-0.9 )
+	geo-rss-events? (     ~dev-python/georss-generic-client-0.8 )
 	geosphere-austria-warnings? (     ~dev-python/pygeosphere-warnings-0.2.1 )
 	ghost? (     ~dev-python/aioghost-0.4.16 )
 	gios? (     ~dev-python/gios-7.1.1 )
@@ -519,7 +519,6 @@ RDEPEND="${RDEPEND}
 	goalzero? (     ~dev-python/goalzero-0.2.2 )
 	gogogate2? (     ~dev-python/ismartgate-5.0.2 )
 	goodwe? (     ~dev-python/goodwe-0.4.10 )
-	google? (     ~dev-python/gcal-sync-9.2.2     ~dev-python/ical-14.3.1     ~dev-python/oauth2client-4.1.3 )
 	google-air-quality? (     ~dev-python/google-air-quality-api-3.0.1 )
 	google-assistant-sdk? (     ~dev-python/gassist-text-0.1.0 )
 	google-cloud? (     ~dev-python/google-cloud-speech-2.40.0     ~dev-python/google-cloud-texttospeech-2.37.0     ~dev-python/sentence-stream-1.3.0 )
@@ -527,6 +526,7 @@ RDEPEND="${RDEPEND}
 	google-generative-ai-conversation? (     ~dev-python/google-genai-2.25.0 )
 	google-health? (     ~dev-python/google-health-api-1.1.0 )
 	google-mail? (     ~dev-python/google-api-python-client-2.71.0 )
+	google? (     ~dev-python/gcal-sync-9.2.2     ~dev-python/ical-14.3.1     ~dev-python/oauth2client-4.1.3 )
 	google-maps? (     ~dev-python/locationsharinglib-5.0.1 )
 	google-photos? (     ~dev-python/google-photos-library-api-0.12.1 )
 	google-pubsub? (     ~dev-python/google-cloud-pubsub-2.39.2 )
@@ -541,9 +541,9 @@ RDEPEND="${RDEPEND}
 	gpsd? (     ~dev-python/gps3-0.33.3 )
 	grandstream-home? (     ~dev-python/grandstream-home-api-0.1.7 )
 	gree? (     ~dev-python/greeclimate-4.3.1 )
-	green-planet-energy? (     ~dev-python/greenplanet-energy-api-0.1.10 )
 	greencell? (     ~dev-python/greencell-client-1.0.3 )
 	greeneye-monitor? (     ~dev-python/greeneye-monitor-3.0.3 )
+	green-planet-energy? (     ~dev-python/greenplanet-energy-api-0.1.10 )
 	growatt-server? (     ~dev-python/growattserver-2.2.0 )
 	gtfs? (     ~dev-python/pygtfs-0.1.11 )
 	guardian? (     ~dev-python/aioguardian-2026.1.1 )
@@ -562,24 +562,24 @@ RDEPEND="${RDEPEND}
 	hdmi-cec? (     ~dev-python/pycec-0.5.2 )
 	heatmiser? (     ~dev-python/heatmiserv3-2.0.6 )
 	hegel? (     ~dev-python/hegel-ip-client-0.1.4 )
-	helty? (     ~dev-python/pyhelty-0.2.0 )
 	helty-cloud? (     ~dev-python/pyheltycloud-0.2.2 )
+	helty? (     ~dev-python/pyhelty-0.2.0 )
 	heos? (     ~dev-python/pyheos-1.0.6 )
 	here-travel-time? (     ~dev-python/here-routing-1.2.0     ~dev-python/here-transit-1.2.1 )
-	hikvision? (     ~dev-python/pyhik-0.5.0 )
 	hikvisioncam? (     ~dev-python/hikvision-0.4 )
+	hikvision? (     ~dev-python/pyhik-0.5.0 )
 	hisense-aehw4a1? (     ~dev-python/pyaehw4a1-0.3.9 )
 	hive? (     ~dev-python/pyhive-integration-1.0.10 )
 	hko? (     ~dev-python/hko-0.3.2 )
 	hlk-sw16? (     ~dev-python/hlk-sw16-0.0.9 )
 	holiday? (     ~dev-python/babel-2.18.0     ~dev-python/holidays-0.111 )
-	home-connect? (     ~dev-python/aiohomeconnect-0.43.0 )
 	homeassistant-hardware? (     ~dev-python/ha-silabs-firmware-client-0.4.0     ~dev-python/pygbl-1.2.0     ~dev-python/universal-silabs-flasher-1.3.0 )
+	home-connect? (     ~dev-python/aiohomeconnect-0.43.0 )
 	homee? (     ~dev-python/pyhomee-1.4.7 )
-	homekit? (     ~dev-python/hap-python-5.2.0     ~dev-python/pyqrcode-1.2.1     ~dev-python/base36-0.1.1     ~dev-python/fnv-hash-fast-2.0.3     ~dev-python/homekit-audio-proxy-1.2.1 )
 	homekit-controller? (     ~dev-python/aiohomekit-4.0.1 )
-	homematic? (     ~dev-python/pyhomematic-0.1.78 )
+	homekit? (     ~dev-python/hap-python-5.2.0     ~dev-python/pyqrcode-1.2.1     ~dev-python/base36-0.1.1     ~dev-python/fnv-hash-fast-2.0.3     ~dev-python/homekit-audio-proxy-1.2.1 )
 	homematicip-cloud? (     ~dev-python/homematicip-2.23.1 )
+	homematic? (     ~dev-python/pyhomematic-0.1.78 )
 	homevolt? (     ~dev-python/homevolt-0.7.0 )
 	homewizard? (     ~dev-python/python-homewizard-energy-10.4.1 )
 	homeworks? (     ~dev-python/pyhomeworks-1.1.2 )
@@ -592,12 +592,12 @@ RDEPEND="${RDEPEND}
 	hr-energy-qube? (     ~dev-python/python-qube-heatpump-1.19.0 )
 	html5? (     ~dev-python/py-vapid-1.9.4     ~dev-python/pywebpush-2.3.0 )
 	huawei-lte? (     ~dev-python/huawei-lte-api-1.11.0     ~dev-python/url-normalize-3.1.0 )
-	hue? (     ~dev-python/aiohue-4.9.3 )
 	hue-ble? (     ~dev-python/hueble-2.4.1 )
+	hue? (     ~dev-python/aiohue-4.9.3 )
 	huisbaasje? (     ~dev-python/energyflip-api-client-0.3.0 )
 	hunterdouglas-powerview? (     ~dev-python/aiopvapi-3.4.1 )
-	husqvarna-automower? (     ~dev-python/aioautomower-3.2.0 )
 	husqvarna-automower-ble? (     ~dev-python/automower-ble-0.2.9     ~dev-python/gardena-bluetooth-3.1.0 )
+	husqvarna-automower? (     ~dev-python/aioautomower-3.2.0 )
 	huum? (     ~dev-python/huum-0.8.4 )
 	hvv-departures? (     ~dev-python/pygti-1.1.1 )
 	hydrawise? (     ~dev-python/pydrawise-2026.11.0 )
@@ -634,7 +634,6 @@ RDEPEND="${RDEPEND}
 	insteon? (     ~dev-python/insteon-frontend-home-assistant-0.7.0     ~dev-python/pyinsteon-1.8.1 )
 	intelliclima? (     ~dev-python/pyintelliclima-0.5.0 )
 	intellifire? (     ~dev-python/intellifire4py-4.5.6 )
-	intesis-modbus? (     ~dev-python/intesis-gw-modbus-0.3.1 )
 	intesishome? (     ~dev-python/pyintesishome-2.5.0 )
 	intesis-modbus? (     ~dev-python/intesis-gw-modbus-0.3.1 )
 	iometer? (     ~dev-python/iometer-1.0.2 )
@@ -731,8 +730,8 @@ RDEPEND="${RDEPEND}
 	luftdaten? (     ~dev-python/luftdaten-0.8.0 )
 	lunatone? (     ~dev-python/lunatone-rest-api-client-0.11.2 )
 	lupusec? (     ~dev-python/lupupy-0.3.2 )
-	lutron? (     ~dev-python/pylutron-0.4.4 )
 	lutron-caseta? (     ~dev-python/pylutron-caseta-0.30.1 )
+	lutron? (     ~dev-python/pylutron-0.4.4 )
 	lw12wifi? (     ~dev-python/lw12-0.9.2 )
 	lyngdorf? (     ~dev-python/lyngdorf-2.3.0 )
 	lyric? (     ~dev-python/aiolyric-2.2.1 )
@@ -752,18 +751,18 @@ RDEPEND="${RDEPEND}
 	medcom-ble? (     ~dev-python/medcom-ble-0.1.1 )
 	media-extractor? (     ~net-misc/yt-dlp-2026.07.04[default] )
 	mediaroom? (     ~dev-python/pymediaroom-0.6.5.4 )
-	melcloud? (     ~dev-python/python-melcloud-0.1.3 )
 	melcloud-home? (     ~dev-python/aiomelcloudhome-0.3.3 )
+	melcloud? (     ~dev-python/python-melcloud-0.1.3 )
 	melissa? (     ~dev-python/py-melissa-climate-3.0.3 )
 	melnor? (     ~dev-python/melnor-bluetooth-0.0.25 )
 	meraki? (     ~dev-python/meraki-4.7.0 )
 	message-bird? (     ~dev-python/messagebird-1.2.1 )
-	met? (     ~dev-python/pymetno-0.14.0 )
 	met-eireann? (     ~dev-python/pymeteireann-2024.11.0 )
-	meteo-france? (     ~dev-python/meteofrance-api-1.5.0 )
-	meteo-lt? (     ~dev-python/meteo-lt-pkg-0.7.3 )
 	meteoalarm? (     ~dev-python/meteoalarmapi-0.11.0 )
 	meteoclimatic? (     ~dev-python/pymeteoclimatic-0.1.1 )
+	meteo-france? (     ~dev-python/meteofrance-api-1.5.0 )
+	meteo-lt? (     ~dev-python/meteo-lt-pkg-0.7.3 )
+	met? (     ~dev-python/pymetno-0.14.0 )
 	metoffice? (     ~dev-python/datapoint-0.12.1 )
 	mfi? (     ~dev-python/mficlient-0.5.0 )
 	microbees? (     ~dev-python/microbeespy-0.3.5 )
@@ -787,8 +786,8 @@ RDEPEND="${RDEPEND}
 	monoprice? (     ~dev-python/pymonoprice-0.6.1 )
 	monzo? (     ~dev-python/monzopy-1.8.0 )
 	mopeka? (     ~dev-python/mopeka-iot-ble-1.0.0 )
-	motion-blinds? (     ~dev-python/motionblinds-0.6.31 )
 	motionblinds-ble? (     ~dev-python/motionblindsble-0.1.4 )
+	motion-blinds? (     ~dev-python/motionblinds-0.6.31 )
 	motioneye? (     ~dev-python/motioneye-client-0.4.2 )
 	motionmount? (     ~dev-python/python-motionmount-2.3.0 )
 	mpd? (     ~dev-python/python-mpd2-3.1.1 )
@@ -798,8 +797,8 @@ RDEPEND="${RDEPEND}
 	music-assistant? (     ~dev-python/music-assistant-client-1.8.1 )
 	mutesync? (     ~dev-python/mutesync-0.0.1 )
 	mvglive? (     ~dev-python/mvg-1.6.0 )
-	my-pv? (     ~dev-python/my-pv-0.0.17 )
 	myneomitis? (     ~dev-python/pyaxencoapi-1.0.7_p1 )
+	my-pv? (     ~dev-python/my-pv-0.0.17 )
 	mysensors? (     ~dev-python/pymysensors-0.26.0 )
 	mystrom? (     ~dev-python/python-mystrom-2.5.0 )
 	mythicbeastsdns? (     ~dev-python/mbddns-0.1.2 )
@@ -816,8 +815,8 @@ RDEPEND="${RDEPEND}
 	nest? (     ~dev-python/google-nest-sdm-9.2.1 )
 	netatmo? (     ~dev-python/pyatmo-9.9.0 )
 	netdata? (     ~dev-python/netdata-1.3.0 )
-	netgear? (     ~dev-python/pynetgear-0.10.10 )
 	netgear-lte? (     ~dev-python/eternalegypt-0.0.18 )
+	netgear? (     ~dev-python/pynetgear-0.10.10 )
 	netio? (     ~dev-python/netio-2.0.1     ~dev-python/pynetio-0.1.9.1 )
 	network? (     ~dev-python/ifaddr-0.2.0 )
 	neurio-energy? (     ~dev-python/neurio-0.3.1 )
@@ -867,13 +866,11 @@ RDEPEND="${RDEPEND}
 	omie? (     ~dev-python/pyomie-1.2.2 )
 	omnilogic? (     ~dev-python/omnilogic-0.4.9 )
 	ondilo-ico? (     ~dev-python/ondilo-0.5.0 )
-	onedrive? (     ~dev-python/onedrive-personal-sdk-0.2.1 )
 	onedrive-for-business? (     ~dev-python/onedrive-personal-sdk-0.2.1 )
+	onedrive? (     ~dev-python/onedrive-personal-sdk-0.2.1 )
 	onewire? (     ~dev-python/aio-ownet-0.1.0 )
 	onkyo? (     ~dev-python/aioonkyo-0.4.0 )
 	onvif? (     ~dev-python/wsdiscovery-2.1.2     ~dev-python/onvif-zeep-async-4.3.0     ~dev-python/onvif-parsers-3.3.1 )
-	open-meteo? (     ~dev-python/open-meteo-1.0.1 )
-	open-router? (     ~dev-python/openai-3.26.0     ~dev-python/python-open-router-0.5.0 )
 	openai-conversation? (     ~dev-python/openai-3.26.0 )
 	opendisplay? (     ~dev-python/py-opendisplay-8.3.1 )
 	openerz? (     ~dev-python/openerz-api-0.3.0 )
@@ -881,7 +878,9 @@ RDEPEND="${RDEPEND}
 	openexchangerates? (     ~dev-python/aioopenexchangerates-0.6.8 )
 	opengarage? (     ~dev-python/open-garage-0.3.1 )
 	openhome? (     ~dev-python/openhomedevice-2.8 )
+	open-meteo? (     ~dev-python/open-meteo-1.0.1 )
 	openrgb? (     ~dev-python/openrgb-python-0.3.8 )
+	open-router? (     ~dev-python/openai-3.26.0     ~dev-python/python-open-router-0.5.0 )
 	opensensemap? (     ~dev-python/opensensemap-api-0.4.1 )
 	opensky? (     ~dev-python/python-opensky-1.0.1 )
 	opentherm-gw? (     ~dev-python/pyotgw-2.2.3 )
@@ -915,9 +914,9 @@ RDEPEND="${RDEPEND}
 	pencom? (     ~dev-python/pencompy-0.0.4 )
 	pglab? (     ~dev-python/pypglab-0.0.5 )
 	philips-js? (     ~dev-python/ha-philipsjs-3.3.0 )
-	pi-hole? (     ~dev-python/hole-0.9.2 )
 	picnic? (     ~dev-python/python-picnic-api-2.0.4 )
 	picotts? (     ~dev-python/py-nanotts-0.1.2 )
+	pi-hole? (     ~dev-python/hole-0.9.2 )
 	ping? (     ~dev-python/icmplib-3.0.4 )
 	pjlink? (     ~dev-python/pypjlink2-1.2.1 )
 	plaato? (     ~dev-python/pyplaato-0.0.19 )
@@ -929,8 +928,8 @@ RDEPEND="${RDEPEND}
 	pooldose? (     ~dev-python/python-pooldose-0.9.10 )
 	poolsense? (     ~dev-python/poolsense-0.1.0 )
 	portainer? (     ~dev-python/pyportainer-1.0.53 )
-	powerfox? (     ~dev-python/powerfox-2.1.3 )
 	powerfox-local? (     ~dev-python/powerfox-2.1.3 )
+	powerfox? (     ~dev-python/powerfox-2.1.3 )
 	powersensor-au? (     ~dev-python/powersensor-local-2.4.1 )
 	powerwall? (     ~dev-python/tesla-powerwall-0.5.3 )
 	prana? (     ~dev-python/prana-api-client-0.12.0 )
@@ -1036,13 +1035,13 @@ RDEPEND="${RDEPEND}
 	seafile? (     ~dev-python/aioseafile-0.1.3 )
 	season? (     ~dev-python/ephem-4.1.6 )
 	sendgrid? (     ~dev-python/sendgrid-6.8.2 )
-	sense? (     ~dev-python/sense-energy-0.15.1 )
 	sensecap-lorawan? (     ~dev-python/sensecap-lorawan-1.0.0 )
+	sense? (     ~dev-python/sense-energy-0.15.1 )
 	sensibo? (     ~dev-python/pysensibo-1.2.1 )
 	sensirion-ble? (     ~dev-python/sensirion-ble-0.1.1 )
 	sensorpro? (     ~dev-python/sensorpro-ble-0.7.1 )
-	sensorpush? (     ~dev-python/sensorpush-ble-1.9.0 )
 	sensorpush-cloud? (     ~dev-python/sensorpush-api-2.1.3     ~dev-python/sensorpush-ha-1.3.2 )
+	sensorpush? (     ~dev-python/sensorpush-ble-1.9.0 )
 	sensoterra? (     ~dev-python/sensoterra-2.0.1 )
 	sentry? (     ~dev-python/sentry-sdk-2.48.0 )
 	senz? (     ~dev-python/pysenz-1.2.0 )
@@ -1066,14 +1065,14 @@ RDEPEND="${RDEPEND}
 	sinch? (     ~dev-python/clx-sdk-xms-1.0.0 )
 	sisyphus? (     ~dev-python/sisyphus-control-3.1.4 )
 	skoda? (     ~dev-python/skoda-public-api-1.4.0 )
-	sky-hub? (     ~dev-python/pyskyqhub-0.1.4 )
-	sky-remote? (     ~dev-python/skyboxremote-0.0.6 )
 	skybeacon? (     ~dev-python/pygatt-4.0.5[GATTTOOL] )
 	skybell? (     ~dev-python/aioskybell-23.12.0 )
+	sky-hub? (     ~dev-python/pyskyqhub-0.1.4 )
+	sky-remote? (     ~dev-python/skyboxremote-0.0.6 )
 	slack? (     ~dev-python/aiofiles-25.1.0     ~dev-python/slack-sdk-3.33.4 )
 	sleepiq? (     ~dev-python/asyncsleepiq-1.8.0 )
-	slide? (     ~dev-python/goslide-api-0.7.4 )
 	slide-local? (     ~dev-python/goslide-api-0.7.4 )
+	slide? (     ~dev-python/goslide-api-0.7.4 )
 	slimproto? (     ~dev-python/aioslimproto-3.3.0 )
 	sma? (     ~dev-python/pysma-1.1.9 )
 	smappee? (     ~dev-python/pysmappee-0.2.29 )
@@ -1118,25 +1117,25 @@ RDEPEND="${RDEPEND}
 	starlink? (     ~dev-python/starlink-grpc-core-1.3.1 )
 	startca? (     ~dev-python/xmltodict-1.0.4 )
 	statsd? (     ~dev-python/statsd-3.2.1 )
-	steam-online? (     ~dev-python/steamodd-5.0 )
 	steamist? (     ~dev-python/aiosteamist-1.0.1     ~dev-python/discovery30303-0.3.3 )
+	steam-online? (     ~dev-python/steamodd-5.0 )
 	steamvr-base-station? (     ~dev-python/lighthouse-ble-0.2.0 )
 	stiebel-eltron? (     ~dev-python/pystiebeleltron-0.11.0 )
 	stookwijzer? (     ~dev-python/stookwijzer-1.7.1 )
-	stream? (     ~dev-python/pyturbojpeg-1.8.3     ~dev-python/av-19.0.2     >=dev-python/numpy-2.3.2 )
 	streamlabswater? (     ~dev-python/streamlabswater-1.0.1 )
+	stream? (     ~dev-python/pyturbojpeg-1.8.3     ~dev-python/av-19.0.2     >=dev-python/numpy-2.3.2 )
 	subaru? (     ~dev-python/subarulink-0.7.21 )
 	suez-water? (     ~dev-python/pysuezv2-2.0.8 )
 	sunricher-dali? (     ~dev-python/pysrdaligateway-0.21.0 )
 	sunsynk? (     ~dev-python/sunsynk-api-client-1.4.0 )
 	supla? (     ~dev-python/asyncpysupla-0.0.5 )
 	surepetcare? (     ~dev-python/surepy-0.10.0 )
+	swisscom? (     ~dev-python/python-swisscom-internet-box-0.2.0 )
 	swiss-hydrological-data? (     ~dev-python/swisshydrodata-0.1.0 )
 	swiss-public-transport? (     ~dev-python/python-opendata-transport-0.6.3 )
-	swisscom? (     ~dev-python/python-swisscom-internet-box-0.2.0 )
 	switchbee? (     ~dev-python/pyswitchbee-1.8.3 )
-	switchbot? (     ~dev-python/pyswitchbot-3.8.4 )
 	switchbot-cloud? (     ~dev-python/switchbot-api-2.14.0 )
+	switchbot? (     ~dev-python/pyswitchbot-3.8.4 )
 	switcher-kis? (     ~dev-python/aioswitcher-6.8.1 )
 	switchmate? (     ~dev-python/pyswitchmate-0.5.1 )
 	syncthing? (     ~dev-python/aiosyncthing-0.7.1 )
@@ -1150,8 +1149,8 @@ RDEPEND="${RDEPEND}
 	tailscale? (     ~dev-python/tailscale-1.0.0 )
 	tailwind? (     ~dev-python/gotailwind-0.4.0 )
 	tami4? (     ~dev-python/tami4edgeapi-3.0 )
-	tank-utility? (     ~dev-python/tank-utility-1.5.3 )
 	tankerkoenig? (     ~dev-python/aiotankerkoenig-0.5.5 )
+	tank-utility? (     ~dev-python/tank-utility-1.5.3 )
 	tapsaff? (     ~dev-python/tapsaff-0.2.1 )
 	tasmota? (     ~dev-python/hatasmota-0.10.2 )
 	tautulli? (     ~dev-python/pytautulli-23.1.1 )
@@ -1171,8 +1170,8 @@ RDEPEND="${RDEPEND}
 	theben-conexa? (     ~dev-python/theben-conexa-smgw-0.4.4 )
 	thermobeacon? (     ~dev-python/thermobeacon-ble-0.10.0 )
 	thermopro? (     ~dev-python/thermopro-ble-1.1.4 )
-	thethingsnetwork? (     ~dev-python/ttn-client-1.3.2 )
 	thethingsnetwork-lorawan? (     ~dev-python/lorawan-connection-1.3.2[chirpstack,tts] )
+	thethingsnetwork? (     ~dev-python/ttn-client-1.3.2 )
 	thingspeak? (     ~dev-python/thingspeak-1.0.0 )
 	thinkingcleaner? (     ~dev-python/pythinkingcleaner-0.0.3 )
 	thread? (     ~dev-python/pyroute2-0.9.6     ~dev-python/python-otbr-api-3.1.0 )
@@ -1180,7 +1179,6 @@ RDEPEND="${RDEPEND}
 	tibber? (     ~dev-python/pytibber-0.39.1 )
 	tile-ble? (     ~dev-python/tile-ble-0.1.0 )
 	tile? (     ~dev-python/pytile-2024.12.0 )
-	tile-ble? (     ~dev-python/tile-ble-0.1.0 )
 	tilt-ble? (     ~dev-python/tilt-ble-1.0.1 )
 	tilt-pi? (     ~dev-python/tilt-pi-0.2.1 )
 	tmb? (     ~dev-python/tmb-0.0.4 )
@@ -1220,10 +1218,10 @@ RDEPEND="${RDEPEND}
 	ubus? (     ~dev-python/openwrt-ubus-rpc-0.0.3 )
 	uhoo? (     ~dev-python/uhooapi-1.2.8 )
 	ukraine-alarm? (     ~dev-python/uasiren-0.0.1 )
-	unifi? (     ~dev-python/aiounifi-102 )
 	unifi-access? (     ~dev-python/py-unifi-access-1.6.2 )
 	unifi-direct? (     ~dev-python/unifi-ap-0.0.2 )
 	unifi-discovery? (     ~dev-python/unifi-discovery-1.5.0 )
+	unifi? (     ~dev-python/aiounifi-102 )
 	unifiprotect? (     ~dev-python/uiprotect-25.8.1 )
 	upb? (     ~dev-python/upb-lib-0.7.2 )
 	upc-connect? (     ~dev-python/connect-box-0.3.1 )
@@ -1273,8 +1271,8 @@ RDEPEND="${RDEPEND}
 	watttime? (     ~dev-python/aiowatttime-2024.6.0 )
 	wattwaechter? (     ~dev-python/aio-wattwaechter-1.3.0 )
 	waze-travel-time? (     ~dev-python/pywaze-1.2.4 )
-	weatherflow? (     ~dev-python/pyweatherflowudp-1.7.0 )
 	weatherflow-cloud? (     ~dev-python/weatherflow4py-1.5.12 )
+	weatherflow? (     ~dev-python/pyweatherflowudp-1.7.0 )
 	weatherkit? (     ~dev-python/apple-weatherkit-1.1.3 )
 	webdav? (     ~dev-python/aiowebdav2-1.0.4 )
 	webmin? (     ~dev-python/webmin-xmlrpc-0.0.2 )
@@ -1468,8 +1466,8 @@ src_prepare() {
 	use channels || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/channels/"
 	use chirpstack || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/chirpstack/"
 	use citybikes || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/citybikes/"
-	use cloud || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/cloud/"
 	use cloudflare || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/cloudflare/"
+	use cloud || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/cloud/"
 	use cmus || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/cmus/"
 	use co2signal || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/co2signal/"
 	use coinbase || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/coinbase/"
@@ -1534,8 +1532,8 @@ src_prepare() {
 	use elgato || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/elgato/"
 	use elkm1 || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/elkm1/"
 	use elmax || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/elmax/"
-	use elv || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/elv/"
 	use elvia || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/elvia/"
+	use elv || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/elv/"
 	use emby || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/emby/"
 	use emoncms || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/emoncms/"
 	use emonitor || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/emonitor/"
@@ -1583,8 +1581,8 @@ src_prepare() {
 	use freebox || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/freebox/"
 	use freedompro || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/freedompro/"
 	use freshr || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/freshr/"
-	use fritz || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/fritz/"
 	use fritzbox || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/fritzbox/"
+	use fritz || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/fritz/"
 	use fronius || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/fronius/"
 	use frontend || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/frontend/"
 	use fumis || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/fumis/"
@@ -1622,8 +1620,8 @@ src_prepare() {
 	use hegel || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/hegel/"
 	use helty || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/helty/"
 	use heos || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/heos/"
-	use hikvision || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/hikvision/"
 	use hikvisioncam || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/hikvisioncam/"
+	use hikvision || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/hikvision/"
 	use hive || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/hive/"
 	use hko || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/hko/"
 	use holiday || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/holiday/"
@@ -1748,9 +1746,9 @@ src_prepare() {
 	use melissa || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/melissa/"
 	use melnor || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/melnor/"
 	use meraki || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/meraki/"
-	use met || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/met/"
 	use meteoalarm || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/meteoalarm/"
 	use meteoclimatic || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/meteoclimatic/"
+	use met || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/met/"
 	use metoffice || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/metoffice/"
 	use mfi || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/mfi/"
 	use microbees || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/microbees/"
@@ -2007,8 +2005,8 @@ src_prepare() {
 	use statsd || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/statsd/"
 	use steamist || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/steamist/"
 	use stookwijzer || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/stookwijzer/"
-	use stream || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/stream/"
 	use streamlabswater || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/streamlabswater/"
+	use stream || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/stream/"
 	use subaru || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/subaru/"
 	use sunsynk || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/sunsynk/"
 	use supla || rm -r "${WORKDIR}/${P/_beta/b}/homeassistant/components/supla/"

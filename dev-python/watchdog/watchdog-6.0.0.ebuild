@@ -4,7 +4,7 @@
 EAPI=8
 
 DISTUTILS_USE_PEP517=setuptools
-PYTHON_COMPAT=( python3_{12..14} )
+PYTHON_COMPAT=( python3_{12..15} python3_{14,15}t )
 
 inherit distutils-r1 optfeature pypi
 
@@ -16,24 +16,15 @@ HOMEPAGE="
 
 LICENSE="Apache-2.0"
 SLOT="0"
-KEYWORDS="amd64 arm arm64 x86"
+KEYWORDS="~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86"
 
 RDEPEND="
 	dev-python/pyyaml[${PYTHON_USEDEP}]
 "
-BDEPEND="
-	test? (
-		>=dev-python/pytest-timeout-0.3[${PYTHON_USEDEP}]
-	)
-"
 
-EPYTEST_PLUGINS=()
+EPYTEST_PLUGINS=( pytest-timeout )
+EPYTEST_XDIST=1
 distutils_enable_tests pytest
-
-src_prepare() {
-	sed -e '/--cov/d' -i setup.cfg || die
-	default
-}
 
 python_test() {
 	local EPYTEST_DESELECT=(
@@ -43,7 +34,9 @@ python_test() {
 		tests/test_inotify_buffer.py::test_unmount_watched_directory_filesystem
 	)
 
-	epytest -p no:django
+	# there's a test opening 2048 files
+	ulimit -n 4096 || die
+	epytest -o addopts=
 }
 
 pkg_postinst() {

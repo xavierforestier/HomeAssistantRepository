@@ -229,7 +229,6 @@ dev-python/asyncsleepiq 1.8.0: ASync SleepIQ API
 dev-python/asyncssh 2.21.0: Asynchronous SSHv2 client and server library
 dev-python/asynctest 0.13.0: Unit test package with features for testing asyncio libraries
 dev-python/audioop-lts 0.2.1: An LTS port of Python's audioop module
-dev-python/aurelio-sdk 0.0.19: Aurelio Platform SDK
 dev-python/auroranoaa 0.0.5: NOAA Aurora Wrapper for Home Assistant Integration
 dev-python/aurorapy 0.2.7: Python implementation of Aurora Protocol
 dev-python/autarco 3.2.0: Asynchronous Python client for the Autarco Inverters
@@ -247,7 +246,6 @@ dev-python/ayla-iot-unofficial 1.5.2: Python API for Ayla IoT products
 dev-python/azure-core 1.30.2: Microsoft Azure Core Library for Python
 dev-python/azure-eventhub 5.11.1: Microsoft Azure Event Hubs Client Library for Python
 dev-python/azure-identity 1.17.1: Microsoft Azure Identity Library for Python
-dev-python/azure-keyvault-secrets 4.8.0: Microsoft Corporation Key Vault Secrets Client Library for Python
 dev-python/azure-kusto-data 4.5.1: Kusto Data Client
 dev-python/azure-kusto-ingest 4.5.1: Kusto Ingest Client
 dev-python/azure-servicebus 7.15.0: Microsoft Azure Service Bus Client Library for Python
@@ -430,10 +428,8 @@ dev-python/evolutionhttp 0.0.19: An HTTP client for controlling a Bryant Evoluti
 dev-python/faadelays 2023.9.1: A package to retrieve FAA airport status
 dev-python/fake-useragent 2.2.0: Up-to-date simple useragent faker with real world database
 dev-python/fastapi 0.120.1: FastAPI framework
-dev-python/fastapi-sso 0.16.0: FastAPI plugin to enable SSO to most common providers
 dev-python/fastavro 1.12.1: Fast read/write of AVRO files
 dev-python/fastdotcom 0.0.7: Python API for testing internet speed on Fast.com
-dev-python/fastuuid 0.13.3: Python bindings to Rust's UUID library
 dev-python/feedparser 6.0.11: Parse RSS and Atom feeds in Python
 dev-python/file-read-backwards 2.0.0: Memory efficient way of reading files line-by-line from the end of file
 dev-python/fing-agent-api 1.1.0: Fing Agent local API library
@@ -491,8 +487,6 @@ dev-python/google-cloud-aiplatform 1.129.0: Vertex AI API client library
 dev-python/google-cloud-bigquery 3.38.0: Google BigQuery API client library
 dev-python/google-cloud-core 2.5.0: Google Cloud API client core library
 dev-python/google-cloud-firestore 2.26.0: Google Cloud Firestore API client library
-dev-python/google-cloud-iam 2.19.1: Google Cloud Iam API client library
-dev-python/google-cloud-kms 2.21.3: Google Cloud Kms API client library
 dev-python/google-cloud-pubsub 2.39.2: Google Cloud Pub/Sub API client library
 dev-python/google-cloud-resource-manager 1.15.0: Google Cloud Resource Manager API client library
 dev-python/google-cloud-speech 2.40.0: Google speech recognition technologies
@@ -666,9 +660,6 @@ dev-python/lighthouse-ble 0.2.0: Async Bluetooth LE control of SteamVR Lighthous
 dev-python/lightify 1.0.7.3: A library to work with OSRAM lightify
 dev-python/lightwave 0.24: Communication link with LightWaveRF lights, switches and TRVs
 dev-python/limitlessled 1.1.3: Control LimitlessLED products
-dev-python/litellm 1.80.0: Library to easily interface with LLM API providers
-dev-python/litellm-enterprise 0.1.21: Package for LiteLLM Enterprise features
-dev-python/litellm-proxy-extras 0.4.5: Additional files for the LiteLLM Proxy
 dev-python/livisi 1.0.2: Livisi smart home connection library
 dev-python/locationsharinglib 5.0.1: Retrieve gogogle account's shared locations
 dev-python/lojack-api 0.7.2: An async Python client library for the LoJack API
@@ -715,7 +706,6 @@ dev-python/miniaudio 1.71: Bindings for the miniaudio library and its decoders (
 dev-python/minio 7.2.20: MinIO Python Library for Amazon S3 Compatible Cloud Storage for Python
 dev-python/mistralai 1.9.11: Python Client SDK for the Mistral AI API
 dev-python/mitsubishi-comfort 0.6.2: Mitsubishi minisplit control via Kumo Cloud and local API
-dev-python/mlflow 3.1.4: MLflow is an open source platform for the complete machine learning lifecycle
 dev-python/moat-ble 0.1.1: Manager Moat BLE Devices
 dev-python/mock-open 1.4.0: A better mock for file I/O
 dev-python/modbus-connection 4.12.8: A small, backend-neutral Modbus connection abstraction (pymodbus / tmodbus)
@@ -826,7 +816,6 @@ dev-python/plexauth 0.0.6: Obtain tokens from Plex.tv via external redirection
 dev-python/plexwebsocket 0.1.0: Support for issuing callbacks in response to Plex websocket updates
 dev-python/plugwise 1.17.0: Plugwise (Adam/Anna/P1/Stick/Stretch) API
 dev-python/pmsensor 0.4: Library to read data from environment sensors
-dev-python/polars 1.35.2: Blazingly fast DataFrame library
 dev-python/poolsense 0.1.0: Asynchronous Python client for getting PoolSense data
 dev-python/powerfox 2.1.3: Asynchronous Python client for the Powerfox devices
 dev-python/powersensor-local 2.4.1: Network-local (non-cloud) interface for Powersensor devices
@@ -1242,7 +1231,6 @@ dev-python/rapt-ble 2.0.1: Parser for the RAPT Pill hydrometer BLE packets
 dev-python/raspyrfm-client 1.2.9: A library to send rc signals with the RaspyRFM module
 dev-python/reactivex 4.0.4: ReactiveX (Rx) for Python
 dev-python/redgtech-api 0.1.38: A Python package to interact with the Redgtech API
-dev-python/redisvl 0.4.1: Python client library and CLI for using Redis as a vector database
 dev-python/refoss-ha 1.2.6: Refoss to support for Home Assistant
 dev-python/regenmaschine 2024.3.0: A simple API for RainMachine sprinkler controllers
 dev-python/renault-api 0.6.3: Renault API
@@ -1278,7 +1266,6 @@ dev-python/satel-integra 1.7.1: Communication library for Satel Integra alarm sy
 dev-python/schedule 1.1.0: Job scheduling for humans
 dev-python/screenlogicpy 0.10.2: Interface for Pentair ScreenLogic connected pool controllers over IP via Python
 dev-python/securetar 2026.10.0: Python module to handle tarfile backups
-dev-python/semantic-router 0.1.12: Super fast semantic router for AI decision making
 dev-python/sendgrid 6.8.2: Twilio SendGrid library for Python
 dev-python/sense-energy 0.15.0 0.15.1: API for the Sense Energy Monitor
 dev-python/sensecap-lorawan 1.0.0: SenseCAP LoRaWAN device models and command-line reader
@@ -1290,7 +1277,6 @@ dev-python/sensorpush-ble 1.9.0: Parser for SensorPush BLE devices
 dev-python/sensorpush-ha 1.3.2: SensorPush Cloud Home Assistant Library
 dev-python/sensoterra 2.0.1: Query Sensoterra probes using the Customer API
 dev-python/sentence-stream 1.3.0: A small sentence splitter for text streams
-dev-python/sentence-transformers 3.4.0: Embeddings, Retrieval, and Reranking
 dev-python/sentry-sdk 2.48.0: Python client for Sentry
 dev-python/sepaxml 2.2.0: Python SEPA XML implementations
 dev-python/serialx 1.15.1: Serial library with native async support for Windows and POSIX
@@ -1381,7 +1367,6 @@ dev-python/thermobeacon-ble 0.10.0: Parser for Thermobeacon devices
 dev-python/thermopro-ble 1.1.4: Thermopro BLE Sensors
 dev-python/thingspeak 1.0.0: Client library for the thingspeak.com API
 dev-python/thinqconnect 1.0.14: ThinQ Connect Python SDK
-dev-python/tiktoken 0.12.0: tiktoken is a fast BPE tokeniser for use with OpenAI's models
 dev-python/tile-ble 0.1.0: Asynchronous Python client for Tile trackers over Bluetooth
 dev-python/tilt-ble 1.0.1: Parser for Tilt BLE devices
 dev-python/tilt-pi 0.2.1: A Python client for interacting with the Tilt Pi API
@@ -1432,7 +1417,7 @@ dev-python/upcloud-api 2.9.0: UpCloud API Client
 dev-python/usb-devices 0.4.5: Tools for mapping, describing, and resetting USB devices
 dev-python/user-agents 2.0-r2: A library parsing devices capabilities from browser user agent strings
 dev-python/uvcclient 0.12.1: A remote control client for Ubiquiti's UVC NVR
-dev-python/uvicorn 0.29.0 0.34.3: Lightning-fast ASGI server implementation
+dev-python/uvicorn 0.34.3: Lightning-fast ASGI server implementation
 dev-python/vacuum-map-parser-base 0.1.5: Common code for vacuum map parsers
 dev-python/vacuum-map-parser-roborock 0.1.5: Functionalities for Roborock vacuum map parsing
 dev-python/vallox-websocket-api 7.0.0: Vallox WebSocket API
@@ -1453,7 +1438,6 @@ dev-python/vobject 0.9.9: Python package for parsing and generating vCard and vC
 dev-python/voip-utils 0.5.1: Voice over IP Utilities
 dev-python/volkszaehler 0.4.0: Python Wrapper for interacting with the Volkszahler API
 dev-python/volvocarsapi 0.6.0: Python client for the Volvo Cars API
-dev-python/voyageai 0.3.5: Voyage AI provides cutting-edge embedding and rerankers
 dev-python/vsure 2.10.0: Read and change status of verisure devices through mypages
 dev-python/vtjp 0.2.1: Vasttrafik API
 dev-python/wakeonlan 3.3.0: A small python module for wake on lan
@@ -1470,7 +1454,6 @@ dev-python/webrtc-models 0.3.0: Python WebRTC models
 dev-python/weheat 2026.9.3: Weheat Backend client
 dev-python/whirlpool-sixth-sense 2.2.0: Unofficial API for Whirlpool's 6th Sense appliances
 dev-python/whodap 0.1.16: RDAP utility for querying information about Domains,IP, and AS numbers
-dev-python/whois 0.9.27: Python package for retrieving WHOIS information of domains
 dev-python/whoisdomain 2.20260806.3: Python package for retrieving WHOIS information of domains
 dev-python/wiffi 1.1.2: Python 3 package to interface devices from STALL WIFFI
 dev-python/wiim 0.4.1: API interface for controlling and communicating with WiiM audio devices
@@ -1481,7 +1464,6 @@ dev-python/wrapt 1.17.3: Module for decorators, wrappers and monkey patching
 dev-python/wsdiscovery 2.1.2: WS-Discovery implementation for python
 dev-python/wsdot 0.0.1: A Python wrapper of the wsdot.wa.gov APIs
 dev-python/wyoming 1.11.0: Protocol for Rhasspy Voice Assistant
-dev-python/xbox-webapi 2.1.0: A library to authenticate with Windows Live/Xbox Live and use their API
 dev-python/xiaomi-ble 1.21.2-r1: Manage Xiaomi BLE devices
 dev-python/xiaomi-weather 0.1.0: Typed asyncio client for Xiaomi Weather
 dev-python/xknx 4.1.1: An Asynchronous Library for the KNX protocol. Documentation: https://xknx.io/

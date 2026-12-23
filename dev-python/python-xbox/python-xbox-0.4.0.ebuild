@@ -16,7 +16,6 @@ SLOT="0"
 KEYWORDS="amd64 arm arm64 x86"
 
 RDEPEND="
-	!dev-python/xbox-webapi[${PYTHON_USEDEP}]
 	>=dev-python/cryptography-42.0[${PYTHON_USEDEP}]
 	>=dev-python/httpx-0.25.1[${PYTHON_USEDEP}]
 	>=dev-python/ms-cv-0.1.1[${PYTHON_USEDEP}]

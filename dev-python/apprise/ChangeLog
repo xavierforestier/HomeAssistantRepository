@@ -2,6 +2,12 @@
 # Copyright 1999-2026 Gentoo Foundation; Distributed under the GPL v2
 # (auto-generated from git log)
 
+*apprise-2.1.0 (23 Dec 2026)
+
+  23 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
+  -apprise-1.11.0.ebuild, +apprise-2.1.0.ebuild:
+  2.1.0
+
   16 Dec 2026; Xavier FORESTIER <{ID}+{username}@users.noreply.github.com>
   apprise-1.11.0.ebuild:
   pkgcheck cleanup

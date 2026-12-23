@@ -202,7 +202,7 @@ dev-python/anthemav 1.4.2: Python API for controlling Anthem Receivers
 dev-python/anthropic 2.3.0: The official Python library for the anthropic API
 dev-python/apischema 0.19.0: JSON (de)serialization, GraphQL and JSON schema generation using Python typing
 dev-python/apple-weatherkit 1.1.3: Python client for Apple WeatherKit API
-dev-python/apprise 1.11.0: Push Notifications that work with just about every platform!
+dev-python/apprise 2.1.0: Push Notifications that work with just about every platform
 dev-python/aprslib 0.7.2: Module for accessing APRS-IS and parsing APRS packets
 dev-python/apsystems-ez1 2.7.0: Streamlined interface for interacting with APsystems EZ1 Microinverters
 dev-python/aqipy-atmotech 0.1.5: AQI calculation library
@@ -1459,7 +1459,7 @@ dev-python/vtjp 0.2.1: Vasttrafik API
 dev-python/wakeonlan 3.3.0: A small python module for wake on lan
 dev-python/wallbox 0.9.0: Module for interacting with Wallbox EV charger api
 dev-python/warrant-lite 1.0.4-r1: Small Python library for process SRP requests for AWS Cognito
-dev-python/watchdog 2.3.1: Python API and shell utilities to monitor file system events
+dev-python/watchdog 6.0.0: Python API and shell utilities to monitor file system events
 dev-python/waterfurnace 1.10.0: Python interface for waterfurnace geothermal systems
 dev-python/watergate-local-api 2026.3.1: Python package to interact with the Watergate Local API
 dev-python/weatherflow4py 1.5.12: Library used by Home Assistant to interact with the WeatherFlow RESTApi

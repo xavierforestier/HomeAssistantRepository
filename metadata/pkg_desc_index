@@ -67,7 +67,7 @@ dev-python/aioautomower 3.2.0: Python module to talk to Husqvarna Automower
 dev-python/aioaxlevpp 0.2.0: Read-only async Python client for Axle Energy Home Assistant grid events
 dev-python/aioazuredevops 2.2.2: Get data from the Azure DevOps API
 dev-python/aiobafi6 0.9.0: Big Ass Fans i6/Haiku protocol asynchronous Python library
-dev-python/aiobotocore 3.7.0 3.10.0: Async client for aws services using botocore and aiohttp
+dev-python/aiobotocore 3.10.0: Async client for aws services using botocore and aiohttp
 dev-python/aiocentriconnect 0.2.3: Asynchronous Python client for CentriConnect/MyPropane API
 dev-python/aiocoap 0.4.5: Python CoAP library
 dev-python/aiocomelit 3.0.0 3.0.2 3.0.3: Python library to control Comelit Simplehome
@@ -319,7 +319,6 @@ dev-python/ciso8601 2.4.1: Fast ISO8601 date time parser for Python written in C
 dev-python/clearpasspy 1.0.2: ClearPass API Python Library
 dev-python/clx-sdk-xms 1.0.0: Library for CLX Communications HTTP REST Messaging API
 dev-python/codecov 2.1.13: Hosted coverage reports for GitHub, Bitbucket and Gitlab
-dev-python/cohere 5.20.0: Allows access to Cohere models across many different platforms
 dev-python/coinbase 2.1.0: Coinbase API client library
 dev-python/coinbase-advanced-py 1.2.2: Coinbase Advanced API Python SDK
 dev-python/coloredlogs 15.0.1-r2: Colored stream handler for the logging module
@@ -342,7 +341,6 @@ dev-python/cryptography 48.0.1: Library providing cryptographic recipes and prim
 dev-python/curio-compat 1.6.7: Curio is a coroutine-based library for concurrent systems programming
 dev-python/dacite 1.9.2: Simple creation of data classes from dictionaries
 dev-python/data-grand-lyon-ha 0.9.0: Python library to retrieve data from Grand Lyon open data platform
-dev-python/databricks-sdk 0.73.0: Databricks SDK for Python (Beta)
 dev-python/dataclass-wizard 0.39.1: Simple, elegant, wizarding tools for interacting with Python's dataclasses
 dev-python/dataclasses-json 0.6.7: Easily serialize dataclasses to and from JSON
 dev-python/datadog 0.52.1: The Datadog Python library
@@ -422,13 +420,10 @@ dev-python/essent-dynamic-pricing 0.3.1: Async client for Essent dynamic energy 
 dev-python/eternalegypt 0.0.18: Netgear LTE modem API
 dev-python/eufylife-ble-client 0.1.10: A library to communicate with EufyLife Bluetooth devices
 dev-python/eurotronic-cometblue-ha 2.0.0: Python client for Eurotronic GmbH BLE Comet (and rebranded) Radiator TRVs
-dev-python/eval-type-backport 0.3.1: Like typing._eval_type, lets older Python versions use newer typing features
 dev-python/evohome-async 3.4.0: An async Python client for connecting to the Evohome webservice
 dev-python/evolutionhttp 0.0.19: An HTTP client for controlling a Bryant Evolution HVAC system
 dev-python/faadelays 2023.9.1: A package to retrieve FAA airport status
 dev-python/fake-useragent 2.2.0: Up-to-date simple useragent faker with real world database
-dev-python/fastapi 0.120.1: FastAPI framework
-dev-python/fastavro 1.12.1: Fast read/write of AVRO files
 dev-python/fastdotcom 0.0.7: Python API for testing internet speed on Fast.com
 dev-python/feedparser 6.0.11: Parse RSS and Atom feeds in Python
 dev-python/file-read-backwards 2.0.0: Memory efficient way of reading files line-by-line from the end of file
@@ -483,21 +478,15 @@ dev-python/goalzero 0.2.2: Goal Zero REST Api Library
 dev-python/goodwe 0.4.10: Read data from GoodWe inverter via local network
 dev-python/google-air-quality-api 3.0.1: Python module to talk to Google Air Quality API
 dev-python/google-api-python-client 2.71.0-r1: Google API Client for Python
-dev-python/google-cloud-aiplatform 1.129.0: Vertex AI API client library
-dev-python/google-cloud-bigquery 3.38.0: Google BigQuery API client library
 dev-python/google-cloud-core 2.5.0: Google Cloud API client core library
 dev-python/google-cloud-firestore 2.26.0: Google Cloud Firestore API client library
 dev-python/google-cloud-pubsub 2.39.2: Google Cloud Pub/Sub API client library
-dev-python/google-cloud-resource-manager 1.15.0: Google Cloud Resource Manager API client library
 dev-python/google-cloud-speech 2.40.0: Google speech recognition technologies
-dev-python/google-cloud-storage 3.6.0: Google Cloud Storage API client library
 dev-python/google-cloud-texttospeech 2.37.0: Google Cloud Text-to-Speech API client library
-dev-python/google-crc32c 1.7.1: A python wrapper of the C library 'Google CRC32C'
 dev-python/google-genai 2.25.0: GenAI Python SDK
 dev-python/google-health-api 1.1.0: An asynchronous, type-safe Python client library for the Google Health API
 dev-python/google-nest-sdm 9.2.1: Library for the Google Nest SDM API
 dev-python/google-photos-library-api 0.12.1: A python client library for Google Photos Library API
-dev-python/google-resumable-media 2.8.0: Utilities for Google Media Downloads and Resumable Uploads
 dev-python/googlewifiapi 0.1.3: Asynchronous Python wrapper for the local Google Wifi JSON API
 dev-python/goslide-api 0.7.4: Python API to utilise the goslide.io Open Cloud API
 dev-python/gotailwind 0.4.0: Asynchronous Python client for Tailwind garage door openers
@@ -603,7 +592,6 @@ dev-python/insteon-frontend-home-assistant 0.7.0: The Insteon frontend for Home 
 dev-python/intellifire4py 4.5.6: An API to read the status of an intellifire wifi module
 dev-python/intesis-gw-modbus 0.3.1: Intesis INMBS Modbus gateways for air conditioners, on modbus-connection
 dev-python/intex-spa 0.9.0: Python client for Intex Spa wifi interface
-dev-python/invoke 2.2.1: Pythonic task execution
 dev-python/iometer 1.0.2 1.0.3: Asynchronous Python client for IOmeter
 dev-python/iottycloud 0.3.0: A Python library to interact with iotty CloudApi
 dev-python/iperf3 0.1.11: Python wrapper around iperf3
@@ -639,7 +627,6 @@ dev-python/knx-telegram-store 0.16.0: A standalone, host-agnostic Python library
 dev-python/krakenex 2.2.2: kraken.com cryptocurrency exchange API
 dev-python/lacrosse-view 1.1.2: Client for retrieving data from the La Crosse View cloud
 dev-python/lakeside 0.13: Python API for controlling Eufy LED bulbs
-dev-python/langchain-text-splitters 1.0.0: LangChain text splitting utilities
 dev-python/langcodes 3.5.0: A Python library for working with and comparing language codes
 dev-python/laundrify-aio 1.2.2: A Python package to communicate with the laundrify API
 dev-python/lcn-frontend 0.2.9: Home Assistant Panel for configuring the LCN integration
@@ -704,7 +691,6 @@ dev-python/mill-local 0.5.0: A python3 library to communicate with Mill
 dev-python/millheater 0.14.1: A python3 library to communicate with Mill
 dev-python/miniaudio 1.71: Bindings for the miniaudio library and its decoders (mp3, flac, ogg vorbis, wav)
 dev-python/minio 7.2.20: MinIO Python Library for Amazon S3 Compatible Cloud Storage for Python
-dev-python/mistralai 1.9.11: Python Client SDK for the Mistral AI API
 dev-python/mitsubishi-comfort 0.6.2: Mitsubishi minisplit control via Kumo Cloud and local API
 dev-python/moat-ble 0.1.1: Manager Moat BLE Devices
 dev-python/mock-open 1.4.0: A better mock for file I/O
@@ -1177,7 +1163,6 @@ dev-python/python-swisscom-internet-box 0.2.0: Python client for the Swisscom In
 dev-python/python-tado 0.18.16: PyTado -- Pythonize your central heating
 dev-python/python-technove 2.1.3: Asynchronous Python client for TechnoVE
 dev-python/python-telegram-bot 22.7: We have made you a wrapper you can't refuse
-dev-python/python-ulid 3.1.0: Universally unique lexicographically sortable identifier
 dev-python/python-wink 1.10.5: Access Wink devices via the Wink API
 dev-python/python-xbox 0.4.0: A library to authenticate with Xbox Network and use their API
 dev-python/pythonegardia 1.0.52: Python 3 support for Egardia / Woonveilig alarm
@@ -1398,7 +1383,6 @@ dev-python/twitterapi 2.7.12: Minimal wrapper for Twitter's REST and Streaming A
 dev-python/typedmonarchmoney 0.7.0: A Typed wrapper around Monarch Money
 dev-python/types-aiofiles 25.1.0.20260518: Typing stubs for aiofiles
 dev-python/types-pytz 2026.2.0.20260518: Typing stubs for pytz
-dev-python/types-requests 2.32.4.20250913: Typing stubs for requests
 dev-python/typing-inspect 0.9.0: Runtime inspection utilities for typing module
 dev-python/ua-parser 0.10.0: Python port of Browserscope's user agent parser
 dev-python/uart-devices 0.1.0: UART Devices for Linux
@@ -1507,7 +1491,6 @@ net-analyzer/shodan 1.28.0: The official Python library for Shodan
 net-analyzer/speedtest-cli 2.1.3-r2: Command line interface for testing internet bandwidth using speedtest.net
 net-misc/yt-dlp 2026.07.04: youtube-dl fork with additional features and fixes
 sci-geosciences/geopy 2.3.0-r2: Python client for several popular geocoding web services
-sci-ml/tokenizers 0.22.1: Implementation of today's most used tokenizers
 sys-apps/pnpm 12.9.1 12.23.0: Fast, disk space efficient package manager
 virtual/homeassistant 202612: Homeassistant features set
 www-nginx/ngx-http-auth-totp 1.1.0 1.1.1: Time-based one-time password (TOTP) authentication for Nginx

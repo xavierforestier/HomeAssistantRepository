@@ -807,7 +807,7 @@ dev-python/ourgroceries 1.6.0: Our Groceries Unofficial Python Package
 dev-python/ovoenergy 3.0.2: Get energy data from OVO's API
 dev-python/oyaml 1.0: Ordered YAML: drop-in replacement for PyYAML which preserves dict ordering
 dev-python/p1monitor 3.2.0: Asynchronous Python client for the P1 Monitor
-dev-python/paho-mqtt 1.6.1: MQTT version 5.0/3.1.1 client class
+dev-python/paho-mqtt 2.1.0: MQTT version 5.0/3.1.1 client class
 dev-python/pajgps-api 0.4.2: A Python library to interact with the PAJ GPS API
 dev-python/panacotta 0.2: Python API for controlling Panasonic Blu-Ray players
 dev-python/panasonic-viera 0.4.6: Library to control Panasonic Viera TVs

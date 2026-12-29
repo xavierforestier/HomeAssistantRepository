@@ -14,7 +14,7 @@ for pkg in app-misc/homeassistant app-misc/zigbee2mqtt dev-embedded/esphome app-
   [ -n "$deleted" ] && find "${pkg}" -name '*.ebuild' -exec ebuild {} digest clean \;
 done
 
-for folder in app-crypt dev-python dev-vcs net-analyzer net-misc sci-geosciences sci-ml sys-apps; do
+for folder in app-crypt dev-python dev-vcs net-analyzer net-misc sci-geosciences sys-apps; do
   pushd "${folder}" > /dev/null || exit
     for pkg in $( find '.' -type 'd' | cut -d/ -f2 | sort -u | grep -v '\..*' ); do
       deleted=""

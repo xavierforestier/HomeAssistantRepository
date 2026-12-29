@@ -8,7 +8,7 @@
 +aioambient==2024.8.0
  
  # homeassistant.components.any_list
- aioanylist==1.0.3
+ aioanylist==1.0.4
 @@ -273,7 +273,7 @@
  aioengiebelgium==0.14.0
  
@@ -230,7 +230,7 @@
  sisyphus-control==3.1.4
 --- a/package_constraints.txt	2025-08-22 08:09:48.520657746 +0200
 +++ b/package_constraints.txt	2025-08-22 08:10:04.003523492 +0200
-@@ -93,9 +93,9 @@
+@@ -95,9 +95,9 @@
  # gRPC is an implicit dependency that we want to make explicit so we manage
  # upgrades intentionally. It is a large package to build from source and we
  # want to ensure we have wheels built.
@@ -243,7 +243,7 @@
  
  # boto3 and botocore are shared requirements of multiple integrations,
  # with botocore also being a transitive dependency of aiobotocore, which
-@@ -133,8 +133,8 @@
+@@ -135,8 +135,8 @@
  httpx==0.28.1
  
  # Ensure we run compatible with musllinux build env
@@ -254,7 +254,7 @@
  
  # Constrain multidict to avoid typing issues
  # https://github.com/home-assistant/core/pull/67046
-@@ -147,7 +147,7 @@
+@@ -149,7 +149,7 @@
  pydantic==2.14.4
  
  # Required for Python 3.14.0 compatibility (#119223).
@@ -263,7 +263,7 @@
  
  # Breaks asyncio
  # https://github.com/pubnub/python/issues/130
-@@ -163,7 +163,7 @@
+@@ -165,7 +165,7 @@
  
  # faust-cchardet: Ensure we have a version we can build wheels
  # 2.1.18 is the first version that works with our wheel builder
@@ -272,7 +272,7 @@
  
  # Prevent accidental fallbacks
  websockets>=15.0.1
-@@ -183,7 +183,7 @@
+@@ -185,7 +185,7 @@
  # We want to skip the binary wheels for the 'charset-normalizer' packages.
  # They are build with mypyc, but causes issues with our wheel builder.
  # In order to do so, we need to constrain the version.
@@ -281,7 +281,7 @@
  
  # dacite: Ensure we have a version that is able to handle type unions for
  # NAM, Brother, and GIOS.
-@@ -211,10 +211,6 @@
+@@ -213,10 +213,6 @@
  # https://github.com/jd/tenacity/issues/471
  tenacity!=8.4.0
  
@@ -292,7 +292,7 @@
  # aiofiles keeps getting downgraded by custom components
  # causing newer methods to not be available and breaking
  # some integrations at startup
-@@ -249,7 +249,7 @@
+@@ -251,12 +247,12 @@
  # Fixed upstream in https://github.com/mosquito/caio/pull/75
  # but not released yet. Pin here to prevent hassfest failure.
  # Update manually once next release is available.
@@ -301,16 +301,13 @@
  
  # auth0-python v5.0 is a major rewrite with breaking changes
  # used by sharkiq==1.5.0
-@@ -254,7 +254,7 @@
- # auth0-python v5.0 is a major rewrite with breaking changes
- # used by sharkiq==1.5.0
  # https://github.com/auth0/auth0-python/releases/tag/5.0.0
 -auth0-python<5.0
 +auth0-python<=4.99
  
  # backoff and python-backoff share the same package name
  # pin versions which are mostly compatible to each other
-@@ -284,8 +280,8 @@
+@@ -286,8 +282,8 @@
  azure-kusto-data==4.5.1
  azure-kusto-ingest==4.5.1
  coloredlogs==15.0.1

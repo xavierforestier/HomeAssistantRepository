@@ -53,7 +53,7 @@ RDEPEND="
 BDEPEND="
 	${RDEPEND}
 	test? (
-		$(python_gen_cond_dep '
+		$(python_gen_cond_dep "
 			dev-python/ensurepip-setuptools
 			dev-python/freezegun[${PYTHON_USEDEP}]
 			dev-python/pretend[${PYTHON_USEDEP}]
@@ -68,7 +68,7 @@ BDEPEND="
 				dev-python/cryptography[${PYTHON_USEDEP}]
 			)
 			dev-vcs/git
-		' "${PYTHON_TESTED[@]}")
+		" "${PYTHON_TESTED[@]}")
 	)
 "
 
@@ -82,7 +82,7 @@ python_prepare_all() {
 
 	# unbundle dependencies
 	rm -r src/pip/_vendor || die
-	find -name '*.py' -exec sed -i \
+	find . -name '*.py' -exec sed -i \
 		-e 's:from pip\._vendor import:import:g' \
 		-e 's:from pip\._vendor\.:from :g' \
 		{} + || die
@@ -155,10 +155,10 @@ python_test() {
 		tests/functional/test_install.py::test_install_warns_on_unexpected_post_install_import
 		# TODO
 		tests/functional/test_build_env.py::test_build_env_can_still_access_python_tools_on_system_path
-		tests/functional/test_build_env.py::test_build_env_console_scripts_use_venv_python[subprocess]
-		tests/functional/test_build_env.py::test_build_env_isolation[venv-inprocess]
-		tests/functional/test_build_env.py::test_build_env_isolation[venv-subprocess]
-		tests/functional/test_build_env.py::test_build_env_requirements_check[venv]
+		"tests/functional/test_build_env.py::test_build_env_console_scripts_use_venv_python[subprocess]"
+		"tests/functional/test_build_env.py::test_build_env_isolation[venv-inprocess]"
+		"tests/functional/test_build_env.py::test_build_env_isolation[venv-subprocess]"
+		"tests/functional/test_build_env.py::test_build_env_requirements_check[venv]"
 		tests/functional/test_self_update.py::test_self_update_editable
 	)
 	local EPYTEST_IGNORE=(

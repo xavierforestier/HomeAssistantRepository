@@ -5,7 +5,7 @@ EAPI=8
 
 DISTUTILS_USE_PEP517=hatchling
 PYPI_VERIFY_REPO=https://github.com/vutran1710/PyrateLimiter
-PYTHON_COMPAT=( pypy3_11 python3_{11..14} )
+PYTHON_COMPAT=( python3_{12..14} )
 
 inherit distutils-r1 pypi
 
@@ -17,7 +17,7 @@ HOMEPAGE="
 
 LICENSE="MIT"
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="amd64 ~arm64 ~x86"
 
 RDEPEND="
 	dev-python/filelock[${PYTHON_USEDEP}]
@@ -27,6 +27,7 @@ RDEPEND="
 BDEPEND="
 	test? (
 		dev-db/redis
+		dev-python/aiohttp[${PYTHON_USEDEP}]
 		dev-python/pyyaml[${PYTHON_USEDEP}]
 	)
 "
@@ -40,14 +41,15 @@ EPYTEST_PLUGINS=( pytest-{asyncio,rerunfailures} )
 EPYTEST_RERUNS=5
 : "${EPYTEST_TIMEOUT:=60}"
 EPYTEST_XDIST=1
+distutils_enable_tests pytest
 
 distutils_enable_sphinx docs \
 	dev-python/sphinx-autodoc-typehints \
 	dev-python/sphinx-copybutton \
 	dev-python/furo \
 	dev-python/myst-parser \
-	dev-python/sphinxcontrib-apidoc
-distutils_enable_tests pytest
+	dev-python/sphinxcontrib-apidoc \
+	dev-python/sphinxcontrib-mermaid
 
 src_test() {
 	local redis_pid="${T}"/redis.pid
